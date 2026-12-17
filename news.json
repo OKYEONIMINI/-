@@ -1,0 +1,403 @@
+{
+  "updatedAt": "2026-12-17T10:50:19+09:00",
+  "refreshIntervalMinutes": 30,
+  "dates": [
+    "2026-12-17",
+    "2026-12-16",
+    "2026-12-09"
+  ],
+  "sources": [
+    {
+      "name": "투데이서경",
+      "url": "https://www.todayscs.com/",
+      "status": "partial",
+      "detail": "공개 RSS에서 최근 기사 50건을 확인했습니다. 원문 정보 확인 7건. 일별 전체 발행량은 아닙니다.",
+      "checked": "2026-12-17T10:02:19+09:00",
+      "lastSuccess": "2026-12-17T10:02:19+09:00",
+      "completeDate": null
+    },
+    {
+      "name": "경남일보",
+      "url": "https://www.gnnews.co.kr/",
+      "status": "partial",
+      "detail": "공개 RSS에서 최근 기사 50건을 확인했습니다. 원문 정보 확인 7건. 일별 전체 발행량은 아닙니다.",
+      "checked": "2026-12-17T10:02:18+09:00",
+      "lastSuccess": "2026-12-17T10:02:18+09:00",
+      "completeDate": null
+    },
+    {
+      "name": "경남신문",
+      "url": "https://www.knnews.co.kr/autoi/index.php",
+      "status": "partial",
+      "detail": "공개 기사 목록에서 최근 기사 12건을 확인했습니다. 원문 정보 확인 12건. 일별 전체 발행량은 아닙니다.",
+      "checked": "2026-12-17T10:02:21+09:00",
+      "lastSuccess": "2026-12-17T10:02:21+09:00",
+      "completeDate": null
+    },
+    {
+      "name": "경남도민신문",
+      "url": "http://www.gndomin.com/",
+      "status": "partial",
+      "detail": "공개 RSS에서 최근 기사 50건을 확인했습니다. 원문 정보 확인 7건. 일별 전체 발행량은 아닙니다.",
+      "checked": "2026-12-17T10:02:20+09:00",
+      "lastSuccess": "2026-12-17T10:02:20+09:00",
+      "completeDate": null
+    },
+    {
+      "name": "뉴스경남",
+      "url": "https://www.newsgn.com/",
+      "status": "partial",
+      "detail": "공개 RSS에서 최근 기사 50건을 확인했습니다. 원문 정보 확인 7건. 일별 전체 발행량은 아닙니다.",
+      "checked": "2026-12-17T10:02:22+09:00",
+      "lastSuccess": "2026-12-17T10:02:22+09:00",
+      "completeDate": null
+    },
+    {
+      "name": "경남미디어",
+      "url": "https://www.mediagn.co.kr/",
+      "status": "partial",
+      "detail": "공개 RSS에서 최근 기사 50건을 확인했습니다. 원문 정보 확인 7건. 일별 전체 발행량은 아닙니다.",
+      "checked": "2026-12-17T10:02:22+09:00",
+      "lastSuccess": "2026-12-17T10:02:22+09:00",
+      "completeDate": null
+    },
+    {
+      "name": "경남매일",
+      "url": "https://www.gnmaeil.com/",
+      "status": "partial",
+      "detail": "공개 RSS에서 최근 기사 50건을 확인했습니다. 원문 정보 확인 7건. 일별 전체 발행량은 아닙니다.",
+      "checked": "2026-12-17T10:02:24+09:00",
+      "lastSuccess": "2026-12-17T10:02:24+09:00",
+      "completeDate": null
+    },
+    {
+      "name": "경남도민일보",
+      "url": "https://www.idomin.com/",
+      "status": "partial",
+      "detail": "공개 웹페이지(idomin.com · 전체기사 목록)에서 2026.12.16~12.17 검증 기사 17건을 반영했습니다. (RSS 직접 접근은 제한됨)",
+      "checked": "2026-12-17T10:42:28+09:00",
+      "lastSuccess": "2026-12-17T10:42:28+09:00",
+      "completeDate": null
+    }
+  ],
+  "articles": [
+    {
+      "id": "idomin-2022433",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2022433",
+      "title": "합천소방서, 대병119지역대 신청사 개청식",
+      "published": "2026-12-17T10:09:00+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "합천군"
+      ]
+    },
+    {
+      "id": "idomin-2022432",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2022432",
+      "title": "원창단조, 희망2027나눔캠페인 성금 1000만 원 기탁",
+      "published": "2026-12-17T10:09:00+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "함안군"
+      ]
+    },
+    {
+      "id": "a155e9b1c9e3b7707aba951f",
+      "source": "뉴스경남",
+      "url": "https://www.newsgn.com/news/articleView.html?idxno=592702",
+      "title": "구명순 경남도의원, 대한민국시도의회의장협의회 우수의정대상 수상",
+      "published": "2026-12-17T09:50:00+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "idomin-2022427",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2022427",
+      "title": "지역구에 자가 없고 수도권엔 집 있는 경남 국회의원 누구",
+      "published": "2026-12-17T09:43:00+09:00",
+      "category": "정치",
+      "jinju": true,
+      "regions": [
+        "진주시",
+        "창원시",
+        "김해시",
+        "양산시",
+        "거제시",
+        "통영시",
+        "사천시",
+        "밀양시",
+        "의령군",
+        "함안군",
+        "창녕군",
+        "고성군",
+        "남해군",
+        "거창군"
+      ]
+    },
+    {
+      "id": "fd7eb1163391311fea52c9c8",
+      "source": "경남신문",
+      "url": "https://www.knnews.co.kr/news/articleView.php?idxno=1557731",
+      "title": "울산시, 52만㎡ 규모 친환경 자동차 일반산단 조성",
+      "published": "2026-12-17T09:38:16+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "01967d844fc2387611eb71a0",
+      "source": "경남신문",
+      "url": "https://www.knnews.co.kr/news/articleView.php?idxno=1557729",
+      "title": "경부고속도로 양산IC~통도사IC 왕복 8차로 확장사업, 제3차 고속도로 건설 계획에 반영",
+      "published": "2026-12-17T09:37:39+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "c330568bb9e3ef517c865eb6",
+      "source": "경남신문",
+      "url": "https://www.knnews.co.kr/news/articleView.php?idxno=1557730",
+      "title": "‘가족 체류형 워케이션’ 생활인구 증가 ‘효자손’",
+      "published": "2026-12-17T09:37:39+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": [
+        "남해군"
+      ]
+    },
+    {
+      "id": "c8a24242b1a6cd4102c7a1fa",
+      "source": "경남신문",
+      "url": "https://www.knnews.co.kr/news/articleView.php?idxno=1557728",
+      "title": "김해시, 올해 특별교부세 98억 원… 역대 최대",
+      "published": "2026-12-17T09:37:35+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": [
+        "김해시"
+      ]
+    },
+    {
+      "id": "idomin-2022430",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2022430",
+      "title": "밀양 건설현장 벌목작업 중 나무에 깔린 40대 작업자 숨져",
+      "published": "2026-12-17T09:01:00+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": [
+        "밀양시"
+      ]
+    },
+    {
+      "id": "ui-2026-12-16-601067",
+      "source": "경남매일",
+      "url": "https://www.gnmaeil.com/news/articleView.html?idxno=601067",
+      "title": "창원∼김해 비음산터널 추진 청신호 켰다",
+      "published": "2026-12-16T21:33:12+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "idomin-2022424",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2022424",
+      "title": "[아침을 열며] 새 선장 맞은 경남체육회, '독립과 책임' 균형을 기대하며",
+      "published": "2026-12-16T18:48:00+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "idomin-2022419",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2022419",
+      "title": "경남 체육의 미래 책임질 수장 결정…신석민 경남체육회장 당선",
+      "published": "2026-12-16T18:02:00+09:00",
+      "category": "스포츠",
+      "jinju": false,
+      "regions": [
+        "창원시"
+      ]
+    },
+    {
+      "id": "idomin-2022357",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2022357",
+      "title": "당신의 기억은 어디에 기록되는가 [기록이 숨 쉬는 경남, 삶을 잇다]",
+      "published": "2026-12-16T17:30:00+09:00",
+      "category": "문화",
+      "jinju": false,
+      "regions": [
+        "창원시"
+      ]
+    },
+    {
+      "id": "idomin-2022426",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2022426",
+      "title": "지방선거 끝난 지가 언젠데…도내 지방의회 4곳, 의원 겸직 신고 현황 공개 안 해",
+      "published": "2026-12-16T17:19:00+09:00",
+      "category": "정치",
+      "jinju": false,
+      "regions": [
+        "창원시",
+        "밀양시",
+        "창녕군",
+        "고성군"
+      ]
+    },
+    {
+      "id": "idomin-2022413",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2022413",
+      "title": "거창일반산업단지 입주 기업 '코션' 152만 달러 수출 성과",
+      "published": "2026-12-16T16:45:00+09:00",
+      "category": "경제",
+      "jinju": false,
+      "regions": [
+        "거창군"
+      ]
+    },
+    {
+      "id": "idomin-2022412",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2022412",
+      "title": "거제 어민들, 서울 한화그룹 찾아 “한화오션 독 증설 중단하라”",
+      "published": "2026-12-16T16:41:00+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": [
+        "거제시"
+      ]
+    },
+    {
+      "id": "idomin-2022407",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2022407",
+      "title": "함양군, 의료·돌봄 연계 강화 지역보건의료계획 수립",
+      "published": "2026-12-16T16:33:00+09:00",
+      "category": "정치",
+      "jinju": false,
+      "regions": [
+        "함양군"
+      ]
+    },
+    {
+      "id": "idomin-2022403",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2022403",
+      "title": "김해시 숙원사업 비음산터널, 국가도로망종합계획 반영 '청신호'",
+      "published": "2026-12-16T16:21:00+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "김해시",
+        "창원시",
+        "밀양시"
+      ]
+    },
+    {
+      "id": "idomin-2022400",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2022400",
+      "title": "경남혁신도시 산학연 클러스터 절반 미착공…공공기관 시설 수요 발굴 제안",
+      "published": "2026-12-16T16:14:00+09:00",
+      "category": "정치",
+      "jinju": true,
+      "regions": [
+        "진주시"
+      ]
+    },
+    {
+      "id": "idomin-2022397",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2022397",
+      "title": "이상기후에 경남 곶감 40％ 피해·피해액 201억 추산…도, 농가 지원대책 추진",
+      "published": "2026-12-16T16:09:00+09:00",
+      "category": "정치",
+      "jinju": false,
+      "regions": [
+        "산청군",
+        "함양군",
+        "함안군"
+      ]
+    },
+    {
+      "id": "idomin-2022429",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2022429",
+      "title": "경남개발공사 진해신항CC 장사 잘 됐다…빚 갚을 수익성은 과제",
+      "published": "2026-12-16T15:34:00+09:00",
+      "category": "정치",
+      "jinju": false,
+      "regions": [
+        "창원시"
+      ]
+    },
+    {
+      "id": "idomin-2022431",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2022431",
+      "title": "김해서 체험전시 <EARTH CODE : 물질의 파동과 마음의 공명> 개막",
+      "published": "2026-12-16T14:23:00+09:00",
+      "category": "문화",
+      "jinju": false,
+      "regions": [
+        "김해시"
+      ]
+    },
+    {
+      "id": "idomin-2022346",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2022346",
+      "title": "2026 양산시 장애인체육상 시상식 개최",
+      "published": "2026-12-16T11:19:00+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "양산시"
+      ]
+    },
+    {
+      "id": "ui-2026-12-09-20128",
+      "source": "투데이서경",
+      "url": "https://www.todayscs.com/news/articleView.html?idxno=20128",
+      "title": "\"사천공항 시설 현대화·CIQ 설치 검토\"..지역 대응은?",
+      "published": "2026-12-09T18:39:07+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "ui-2026-12-09-20129",
+      "source": "투데이서경",
+      "url": "https://www.todayscs.com/news/articleView.html?idxno=20129",
+      "title": "\"전입 이끄는 기본소득, 정착 돕는 주거기반\"",
+      "published": "2026-12-09T18:39:04+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "ui-2026-12-09-20130",
+      "source": "투데이서경",
+      "url": "https://www.todayscs.com/news/articleView.html?idxno=20130",
+      "title": "진주 북부 공영차고지 준공..\"대중교통 활성화\" 이어간다",
+      "published": "2026-12-09T18:39:00+09:00",
+      "category": "미분류",
+      "jinju": true,
+      "regions": [
+        "진주시"
+      ]
+    }
+  ]
+}
