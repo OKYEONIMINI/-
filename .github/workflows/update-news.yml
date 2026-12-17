@@ -1,21 +1,27 @@
 name: Update News Data
-Copy path
+
 on:
-Copy path
-schedule:
-Copy path
-0:1 key
-Copy path
-workflow_dispatch: null
-Copy path
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
 permissions:
-Copy path
-contents: write
-Copy path
+  contents: write
+
 jobs:
-Copy path
-update:
-Copy path
-runs-on: ubuntu-latest
-Copy path
-steps:4 items
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python3 scripts/fetch_news.py
+      - run: |
+          if [ -n "$(git status --porcelain data/news.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/news.json
+            git commit -m "Update news data"
+            git push
+          fi
