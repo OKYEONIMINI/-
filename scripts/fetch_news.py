@@ -53,10 +53,11 @@ NEWSPAPERS = [
         ["https://www.gnnews.co.kr/news/articleList.html"],
         r"articleView\.html\?idxno=\d+",
     ),
-    (
+        (
         "경남신문",
         "https://www.knnews.co.kr/autoi/index.php",
         [
+            "https://news.google.com/rss/search?q=site:knnews.co.kr&hl=ko&gl=KR&ceid=KR:ko",
             "https://www.knnews.co.kr/rss/rssknnews99.xml",
             "http://www.knnews.co.kr/rss/rssknnews99.xml",
         ],
@@ -66,6 +67,7 @@ NEWSPAPERS = [
         ],
         r"articleView\.php\?idxno=\d+",
     ),
+
     (
         "경남도민신문",
         "http://www.gndomin.com/",
