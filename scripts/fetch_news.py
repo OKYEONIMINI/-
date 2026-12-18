@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch latest Gyeongnam local news from 8 newspapers into data/news.json (stdlib only)."""
+"""Fetch latest Gyeongnam local news from 8 newspapers (Direct RSS + Google News RSS merge, stdlib only)."""
 
 from __future__ import annotations
 
@@ -38,10 +38,22 @@ BROWSER_HEADERS = {
     "Pragma": "no-cache",
 }
 
+def gnews_urls(domain: str) -> list[str]:
+    q_recent = urllib.parse.quote(f"site:{domain} when:7d")
+    q_jinju = urllib.parse.quote(f"site:{domain} 진주 when:7d")
+    q_west = urllib.parse.quote(f"site:{domain} (사천 OR 산청 OR 함양 OR 거창 OR 합천 OR 하동 OR 남해) when:7d")
+    q_major = urllib.parse.quote(f"site:{domain} (창원 OR 김해 OR 통영 OR 거제 OR 밀양 OR 양산) when:7d")
+    return [
+        f"https://news.google.com/rss/search?q={q}&hl=ko&gl=KR&ceid=KR:ko"
+        for q in (q_recent, q_jinju, q_west, q_major)
+    ]
+
+# (name, site_url, domain, direct_rss_urls, html_list_urls, href_pattern)
 NEWSPAPERS = [
     (
         "투데이서경",
         "https://www.todayscs.com/",
+        "todayscs.com",
         ["https://www.todayscs.com/rss/allArticle.xml"],
         ["https://www.todayscs.com/news/articleList.html"],
         r"articleView\.html\?idxno=\d+",
@@ -49,32 +61,23 @@ NEWSPAPERS = [
     (
         "경남일보",
         "https://www.gnnews.co.kr/",
+        "gnnews.co.kr",
         ["https://www.gnnews.co.kr/rss/allArticle.xml"],
         ["https://www.gnnews.co.kr/news/articleList.html"],
         r"articleView\.html\?idxno=\d+",
     ),
-                (
+    (
         "경남신문",
         "https://www.knnews.co.kr/autoi/index.php",
-        [
-            "https://news.google.com/rss/search?q=site:knnews.co.kr+when:2d&hl=ko&gl=KR&ceid=KR:ko",
-            "https://news.google.com/rss/search?q=site:knnews.co.kr+%EC%A7%84%EC%A3%BC+when:3d&hl=ko&gl=KR&ceid=KR:ko",
-            "https://news.google.com/rss/search?q=site:knnews.co.kr+%EC%82%AC%EC%B2%9C+OR+%EC%82%B0%EC%B2%AD+OR+%ED%95%A8%EC%96%91+OR+%EA%B1%B0%EC%B0%BD+OR+%ED%95%A9%EC%B2%9C+OR+%ED%95%98%EB%8F%99+OR+%EB%82%A8%ED%95%B4+when:3d&hl=ko&gl=KR&ceid=KR:ko",
-            "https://news.google.com/rss/search?q=site:knnews.co.kr+%EC%B0%BD%EC%9B%90+OR+%EA%B9%80%ED%95%B4+OR+%ED%86%B5%EC%98%81+OR+%EA%B1%B0%EC%A0%9C+when:3d&hl=ko&gl=KR&ceid=KR:ko",
-            "https://news.google.com/rss/search?q=site:knnews.co.kr+%EA%B2%BD%EB%82%A8+OR+%EC%A0%95%EC%B9%98+OR+%EA%B2%BD%EC%A0%9C+OR+%EC%82%AC%ED%9A%8C+when:3d&hl=ko&gl=KR&ceid=KR:ko",
-        ],
-        [
-            "https://www.knnews.co.kr/autoi/index.php",
-            "https://www.knnews.co.kr/news/articleList.php",
-        ],
+        "knnews.co.kr",
+        [],  # blocks overseas runner IPs; fetched via Google News RSS below
+        [],
         r"articleView\.php\?idxno=\d+",
     ),
-
-
-
     (
         "경남도민신문",
         "http://www.gndomin.com/",
+        "gndomin.com",
         [
             "http://www.gndomin.com/rss/allArticle.xml",
             "https://www.gndomin.com/rss/allArticle.xml",
@@ -88,6 +91,7 @@ NEWSPAPERS = [
     (
         "뉴스경남",
         "https://www.newsgn.com/",
+        "newsgn.com",
         ["https://www.newsgn.com/rss/allArticle.xml"],
         ["https://www.newsgn.com/news/articleList.html"],
         r"articleView\.html\?idxno=\d+",
@@ -95,6 +99,7 @@ NEWSPAPERS = [
     (
         "경남미디어",
         "https://www.mediagn.co.kr/",
+        "mediagn.co.kr",
         ["https://www.mediagn.co.kr/rss/allArticle.xml"],
         ["https://www.mediagn.co.kr/news/articleList.html"],
         r"articleView\.html\?idxno=\d+",
@@ -102,6 +107,7 @@ NEWSPAPERS = [
     (
         "경남매일",
         "https://www.gnmaeil.com/",
+        "gnmaeil.com",
         ["https://www.gnmaeil.com/rss/allArticle.xml"],
         ["https://www.gnmaeil.com/news/articleList.html"],
         r"articleView\.html\?idxno=\d+",
@@ -109,6 +115,7 @@ NEWSPAPERS = [
     (
         "경남도민일보",
         "https://www.idomin.com/",
+        "idomin.com",
         ["https://www.idomin.com/rss/allArticle.xml"],
         ["https://www.idomin.com/news/articleList.html"],
         r"articleView\.html\?idxno=\d+",
@@ -128,7 +135,7 @@ DATE_PATTERNS = (
     re.compile(r"(20\d{2})[-./](\d{1,2})[-./](\d{1,2})"),
 )
 
-MAX_ITEMS_PER_SOURCE = 50
+MAX_ITEMS_PER_SOURCE = 200
 REQUEST_TIMEOUT = 20
 
 
@@ -144,6 +151,21 @@ def clean_text(raw: str | None) -> str:
     text = re.sub(r"<[^>]+>", " ", text)
     text = re.sub(r"\s+", " ", text).strip()
     return text
+
+
+def strip_source_suffix(title: str, source_name: str) -> str:
+    """Remove trailing ' - 경남신문' style suffix added by Google News RSS."""
+    return re.sub(rf"\s*[-|]\s*{re.escape(source_name)}\s*$", "", title).strip()
+
+
+def title_key(source_name: str, title: str) -> tuple[str, str]:
+    base = strip_source_suffix(title, source_name)
+    norm = re.sub(r"[\s\"'“”‘’\[\](),.·…\-|!?:;]", "", base).lower()
+    return (source_name, norm)
+
+
+def is_gnews_url(url: str) -> bool:
+    return "news.google.com/" in (url or "")
 
 
 def normalize_category(raw: str | None, title: str = "") -> str:
@@ -281,7 +303,7 @@ def sanitize_xml(text: str) -> str:
     return text.lstrip("\ufeff \t\r\n")
 
 
-def parse_rss_items(xml_text: str, source_name: str, base_url: str) -> list[dict]:
+def parse_rss_items(xml_text: str, source_name: str, base_url: str, is_gnews: bool = False) -> list[dict]:
     items: list[dict] = []
     seen_urls: set[str] = set()
 
@@ -293,6 +315,8 @@ def parse_rss_items(xml_text: str, source_name: str, base_url: str) -> list[dict
         desc_raw: str | None,
     ) -> None:
         title = clean_text(title_raw)
+        if is_gnews:
+            title = strip_source_suffix(title, source_name)
         link = html.unescape((link_raw or "").strip())
         if not title or not link:
             return
@@ -301,7 +325,7 @@ def parse_rss_items(xml_text: str, source_name: str, base_url: str) -> list[dict
             return
         seen_urls.add(link)
         desc = clean_text(desc_raw)
-        regions = detect_regions(title, desc)
+        regions = detect_regions(title, "" if is_gnews else desc)
         items.append(
             {
                 "id": make_id(link),
@@ -401,56 +425,81 @@ def parse_html_list(html_text: str, source_name: str, base_url: str, href_patter
 def fetch_newspaper(
     name: str,
     site_url: str,
-    rss_urls: list[str],
+    domain: str,
+    direct_rss_urls: list[str],
     html_list_urls: list[str],
     href_pattern: str,
 ) -> tuple[list[dict], str, str]:
     errors: list[str] = []
-    merged_items: list[dict] = []
-    seen_urls: set[str] = set()
-    used_google_rss = False
+    direct_items: list[dict] = []
+    gnews_items: list[dict] = []
 
-    for rss_url in rss_urls:
-        is_google_rss = "news.google.com/rss/" in rss_url
+    # 1) Direct RSS (preferred for clean URLs and exact timestamps)
+    for rss_url in direct_rss_urls:
         try:
             body = http_get_text(rss_url, referer=site_url)
             if "<item" not in body.lower():
                 errors.append(f"RSS {rss_url}: no <item> tags")
                 continue
-            items = parse_rss_items(body, name, site_url)
+            items = parse_rss_items(body, name, site_url, is_gnews=False)
             if items:
-                if is_google_rss:
-                    used_google_rss = True
-                    for art in items:
-                        if art["url"] not in seen_urls:
-                            seen_urls.add(art["url"])
-                            merged_items.append(art)
-                    continue
-                return items, "rss", f"공개 RSS에서 최근 기사 {len(items)}건을 확인했습니다."
+                direct_items = items
+                break
             errors.append(f"RSS {rss_url}: parsed 0 items")
         except urllib.error.HTTPError as exc:
             errors.append(f"RSS {rss_url}: HTTP {exc.code} {exc.reason}")
         except Exception as exc:
             errors.append(f"RSS {rss_url}: {type(exc).__name__}: {exc}")
 
-    if used_google_rss and merged_items:
-        return (
-            merged_items,
-            "rss",
-            f"Google 뉴스 검색 RSS({len(rss_urls)}개 쿼리 병합)에서 {len(merged_items)}건을 확인했습니다.",
-        )
+    # 2) HTML fallback if direct RSS gave nothing
+    if not direct_items:
+        for list_url in html_list_urls:
+            try:
+                body = http_get_text(list_url, referer=site_url)
+                items = parse_html_list(body, name, site_url, href_pattern)
+                if items:
+                    direct_items = items
+                    break
+                errors.append(f"HTML {list_url}: parsed 0 items")
+            except urllib.error.HTTPError as exc:
+                errors.append(f"HTML {list_url}: HTTP {exc.code} {exc.reason}")
+            except Exception as exc:
+                errors.append(f"HTML {list_url}: {type(exc).__name__}: {exc}")
 
-    for list_url in html_list_urls:
+    # 3) Always merge Google News RSS queries to broaden archive & catch older articles
+    for gurl in gnews_urls(domain):
         try:
-            body = http_get_text(list_url, referer=site_url)
-            items = parse_html_list(body, name, site_url, href_pattern)
-            if items:
-                return items, "html", f"공개 기사 목록에서 최근 기사 {len(items)}건을 확인했습니다."
-            errors.append(f"HTML {list_url}: parsed 0 items")
-        except urllib.error.HTTPError as exc:
-            errors.append(f"HTML {list_url}: HTTP {exc.code} {exc.reason}")
+            body = http_get_text(gurl, referer="https://news.google.com/")
+            if "<item" not in body.lower():
+                continue
+            items = parse_rss_items(body, name, site_url, is_gnews=True)
+            gnews_items.extend(items)
         except Exception as exc:
-            errors.append(f"HTML {list_url}: {type(exc).__name__}: {exc}")
+            errors.append(f"GNews: {type(exc).__name__}: {exc}")
+
+    # Deduplicate inside this source (prefer direct URLs over Google News URLs)
+    combined: list[dict] = []
+    seen_url: set[str] = set()
+    seen_title: set[tuple[str, str]] = set()
+    for art in direct_items + gnews_items:
+        u = art["url"]
+        tk = title_key(name, art["title"])
+        if u in seen_url or (tk[1] and tk in seen_title):
+            continue
+        seen_url.add(u)
+        if tk[1]:
+            seen_title.add(tk)
+        combined.append(art)
+
+    if combined:
+        parts = []
+        if direct_items:
+            parts.append(f"원문 {len(direct_items)}건")
+        if gnews_items:
+            parts.append(f"구글뉴스 보강 {len(gnews_items)}건")
+        detail = f"{' + '.join(parts)} 병합 (중복 제거 후 {len(combined)}건)"
+        mode = "both" if (direct_items and gnews_items) else ("rss" if direct_items else "gnews")
+        return combined, mode, detail
 
     return [], "error", " | ".join(errors) if errors else "No data returned"
 
@@ -475,7 +524,29 @@ def load_existing_data() -> dict:
 def main() -> int:
     data = load_existing_data()
     existing_articles: list[dict] = data.get("articles") or []
-    by_url: dict[str, dict] = {a["url"]: a for a in existing_articles if a.get("url")}
+
+    # Index existing articles by URL and (source, normalized_title); prefer direct URLs
+    by_url: dict[str, dict] = {}
+    by_title: dict[tuple[str, str], str] = {}
+    for a in existing_articles:
+        u = a.get("url")
+        if not u:
+            continue
+        src = a.get("source", "")
+        title = strip_source_suffix(a.get("title", ""), src)
+        a["title"] = title
+        tk = title_key(src, title)
+        if tk[1] and tk in by_title:
+            old_u = by_title[tk]
+            if is_gnews_url(old_u) and not is_gnews_url(u):
+                by_url.pop(old_u, None)
+                by_url[u] = a
+                by_title[tk] = u
+            continue
+        by_url[u] = a
+        if tk[1]:
+            by_title[tk] = u
+
     sources_by_name: dict[str, dict] = {
         s["name"]: s for s in (data.get("sources") or []) if s.get("name")
     }
@@ -488,8 +559,10 @@ def main() -> int:
     print(f"[START] Fetching {len(NEWSPAPERS)} Gyeongnam newspapers at {now_iso}")
     print("-" * 72)
 
-    for name, site_url, rss_urls, html_list_urls, href_pattern in NEWSPAPERS:
-        items, mode, detail = fetch_newspaper(name, site_url, rss_urls, html_list_urls, href_pattern)
+    for name, site_url, domain, direct_rss_urls, html_list_urls, href_pattern in NEWSPAPERS:
+        items, mode, detail = fetch_newspaper(
+            name, site_url, domain, direct_rss_urls, html_list_urls, href_pattern
+        )
         prev_src = sources_by_name.get(name, {})
 
         if items:
@@ -497,10 +570,22 @@ def main() -> int:
             total_fetched += len(items)
             added_here = 0
             for art in items:
-                url = art["url"]
-                if url not in by_url:
-                    by_url[url] = art
-                    added_here += 1
+                u = art["url"]
+                tk = title_key(name, art["title"])
+                if u in by_url:
+                    continue
+                if tk[1] and tk in by_title:
+                    old_u = by_title[tk]
+                    # Upgrade Google News redirect link to direct newspaper link if found
+                    if is_gnews_url(old_u) and not is_gnews_url(u):
+                        by_url.pop(old_u, None)
+                        by_url[u] = art
+                        by_title[tk] = u
+                    continue
+                by_url[u] = art
+                if tk[1]:
+                    by_title[tk] = u
+                added_here += 1
             total_added += added_here
             sources_by_name[name] = {
                 "name": name,
@@ -511,7 +596,7 @@ def main() -> int:
                 "lastSuccess": now_iso,
                 "completeDate": None,
             }
-            print(f"[OK]   {name:<8} | mode={mode:<4} | fetched={len(items):>2} | new={added_here:>2} | {detail}")
+            print(f"[OK]   {name:<8} | mode={mode:<5} | fetched={len(items):>3} | new={added_here:>3} | {detail}")
         else:
             sources_by_name[name] = {
                 "name": name,
@@ -522,13 +607,13 @@ def main() -> int:
                 "lastSuccess": prev_src.get("lastSuccess"),
                 "completeDate": prev_src.get("completeDate"),
             }
-            print(f"[FAIL] {name:<8} | fetched= 0 | {detail}")
+            print(f"[FAIL] {name:<8} | fetched=  0 | {detail}")
 
     print("-" * 72)
     print(
         f"[SUMMARY] Sources OK: {succeeded_sources}/{len(NEWSPAPERS)} | "
         f"Total fetched this run: {total_fetched} | Newly added: {total_added} | "
-        f"Existing stored: {len(existing_articles)}"
+        f"Total stored: {len(by_url)}"
     )
 
     if total_fetched == 0:
