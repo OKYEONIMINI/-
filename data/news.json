@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T10:26:59+09:00",
+  "updatedAt": "2026-12-18T11:37:21+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
     "2026-12-18",
@@ -56,8 +56,8 @@
       "url": "https://www.todayscs.com/",
       "status": "partial",
       "detail": "공개 RSS에서 최근 기사 50건을 확인했습니다.",
-      "checked": "2026-12-18T10:26:59+09:00",
-      "lastSuccess": "2026-12-18T10:26:59+09:00",
+      "checked": "2026-12-18T11:37:21+09:00",
+      "lastSuccess": "2026-12-18T11:37:21+09:00",
       "completeDate": null
     },
     {
@@ -65,17 +65,17 @@
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
       "detail": "공개 RSS에서 최근 기사 50건을 확인했습니다.",
-      "checked": "2026-12-18T10:26:59+09:00",
-      "lastSuccess": "2026-12-18T10:26:59+09:00",
+      "checked": "2026-12-18T11:37:21+09:00",
+      "lastSuccess": "2026-12-18T11:37:21+09:00",
       "completeDate": null
     },
     {
       "name": "경남신문",
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
-      "detail": "Google 뉴스 검색 RSS(5개 쿼리 병합)에서 179건을 확인했습니다.",
-      "checked": "2026-12-18T10:26:59+09:00",
-      "lastSuccess": "2026-12-18T10:26:59+09:00",
+      "detail": "Google 뉴스 검색 RSS(5개 쿼리 병합)에서 175건을 확인했습니다.",
+      "checked": "2026-12-18T11:37:21+09:00",
+      "lastSuccess": "2026-12-18T11:37:21+09:00",
       "completeDate": null
     },
     {
@@ -83,8 +83,8 @@
       "url": "http://www.gndomin.com/",
       "status": "partial",
       "detail": "공개 RSS에서 최근 기사 50건을 확인했습니다.",
-      "checked": "2026-12-18T10:26:59+09:00",
-      "lastSuccess": "2026-12-18T10:26:59+09:00",
+      "checked": "2026-12-18T11:37:21+09:00",
+      "lastSuccess": "2026-12-18T11:37:21+09:00",
       "completeDate": null
     },
     {
@@ -92,8 +92,8 @@
       "url": "https://www.newsgn.com/",
       "status": "partial",
       "detail": "공개 RSS에서 최근 기사 50건을 확인했습니다.",
-      "checked": "2026-12-18T10:26:59+09:00",
-      "lastSuccess": "2026-12-18T10:26:59+09:00",
+      "checked": "2026-12-18T11:37:21+09:00",
+      "lastSuccess": "2026-12-18T11:37:21+09:00",
       "completeDate": null
     },
     {
@@ -101,8 +101,8 @@
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
       "detail": "공개 RSS에서 최근 기사 50건을 확인했습니다.",
-      "checked": "2026-12-18T10:26:59+09:00",
-      "lastSuccess": "2026-12-18T10:26:59+09:00",
+      "checked": "2026-12-18T11:37:21+09:00",
+      "lastSuccess": "2026-12-18T11:37:21+09:00",
       "completeDate": null
     },
     {
@@ -110,8 +110,8 @@
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
       "detail": "공개 RSS에서 최근 기사 50건을 확인했습니다.",
-      "checked": "2026-12-18T10:26:59+09:00",
-      "lastSuccess": "2026-12-18T10:26:59+09:00",
+      "checked": "2026-12-18T11:37:21+09:00",
+      "lastSuccess": "2026-12-18T11:37:21+09:00",
       "completeDate": null
     },
     {
@@ -119,12 +119,106 @@
       "url": "https://www.idomin.com/",
       "status": "partial",
       "detail": "공개 RSS에서 최근 기사 50건을 확인했습니다.",
-      "checked": "2026-12-18T10:26:59+09:00",
-      "lastSuccess": "2026-12-18T10:26:59+09:00",
+      "checked": "2026-12-18T11:37:21+09:00",
+      "lastSuccess": "2026-12-18T11:37:21+09:00",
       "completeDate": null
     }
   ],
   "articles": [
+    {
+      "id": "bf0deeb3986013727d90",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvTGFjVjc3YVdXNTRwZmFvT1dtMUN1aDFMd25icUQxUHFoU0RZSnFuWkZlX1U5Sk82T0ljV05LaENpZndHdTUyckdkMWxlQ0ROWUE1NHRiM0RiQQ?oc=5",
+      "title": "남해서 진로 변경 차량 피하려다 덤프트럭 추돌… 60대 운전자 숨져 - 경남신문",
+      "published": "2026-12-18T11:21:03+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "남해군"
+      ]
+    },
+    {
+      "id": "dda5904d43273e7091f4",
+      "source": "경남미디어",
+      "url": "https://www.mediagn.co.kr/news/articleView.html?idxno=31842",
+      "title": "의령군의회, 수박·양상추 피해 농가서 지원책 논의",
+      "published": "2026-12-18T11:07:12+09:00",
+      "category": "정치",
+      "jinju": false,
+      "regions": [
+        "의령군"
+      ]
+    },
+    {
+      "id": "9f088b43e6d1f57d89de",
+      "source": "경남미디어",
+      "url": "https://www.mediagn.co.kr/news/articleView.html?idxno=31841",
+      "title": "창녕군·한국관광공사, 우포늪 열린관광지 조성 협약 체결",
+      "published": "2026-12-18T11:07:06+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "창녕군"
+      ]
+    },
+    {
+      "id": "a41658a1e2840dd982ab",
+      "source": "경남미디어",
+      "url": "https://www.mediagn.co.kr/news/articleView.html?idxno=31840",
+      "title": "함안군, ‘법수 스테이’로 한국관광의 샛별 우수상",
+      "published": "2026-12-18T11:07:00+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "함안군"
+      ]
+    },
+    {
+      "id": "075b58a35718136337a0",
+      "source": "경남미디어",
+      "url": "https://www.mediagn.co.kr/news/articleView.html?idxno=31839",
+      "title": "거제시 적극행정위원회 첫 출범…공무원 보호·지원 심의",
+      "published": "2026-12-18T10:30:30+09:00",
+      "category": "정치",
+      "jinju": false,
+      "regions": [
+        "거제시"
+      ]
+    },
+    {
+      "id": "87c8a2c4b82f78bd7f81",
+      "source": "경남미디어",
+      "url": "https://www.mediagn.co.kr/news/articleView.html?idxno=31838",
+      "title": "삼천포용궁시장 상인회, 연말 맞아 성금 150만원 전달",
+      "published": "2026-12-18T10:30:24+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "a51c4b06a9754b1bc1e2",
+      "source": "경남미디어",
+      "url": "https://www.mediagn.co.kr/news/articleView.html?idxno=31837",
+      "title": "양산의 매력을 영상에 담다…‘컷! 양산’ 수상작 발표",
+      "published": "2026-12-18T10:30:18+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "양산시"
+      ]
+    },
+    {
+      "id": "7f1e8847f8617c65b1d7",
+      "source": "경남미디어",
+      "url": "https://www.mediagn.co.kr/news/articleView.html?idxno=31836",
+      "title": "남해 해안 절경 품은 다랭이바닷길…대한민국 관광도로 2호 선정",
+      "published": "2026-12-18T10:30:11+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "남해군"
+      ]
+    },
     {
       "id": "294d4c6f5e036d1e0fe0",
       "source": "경남신문",
@@ -1016,6 +1110,16 @@
       "id": "9ab0cd6f51a63f667798",
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05dVFscFJjMFRnX0dYWmFpeHVDVDNfcER2eUE5V0pCcTRwSzh6UXpsUnBTVUNlb01VYmQ0bmFNZmNMbnlQUUFCcGR2Y2Y1UHFiWnByUlh3MTF0UQ?oc=5",
+      "title": "캔트비블루·원위·체리필터 ‘뜨거운 로큰롤’ - 경남신문",
+      "published": "2026-12-17T18:36:43+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "849fbb54c41a120f1cfe",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1VUjMzbGZxMFZxaTMwT0VoQUsyTkpfT204aEdUdHVBZHI5MEFfSld0UklyYzByOHhROHJhMGtCcHpucUlTOTEwWG5YcXJZSjlfemN6XzRvanZZUk04Umg5enBDSEp6WEMwb3dn?oc=5",
       "title": "캔트비블루·원위·체리필터 ‘뜨거운 로큰롤’ - 경남신문",
       "published": "2026-12-17T18:36:43+09:00",
       "category": "미분류",
@@ -3952,6 +4056,18 @@
       "id": "209242e8c5ddff2602d5",
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54QktLRThuWWhWYWVMZjhiNnhyNS1DcEhmRnVDNkdhVDZ6Q0FiTHgzd0dKOWJXTHhsTzhSb0c2a2dPcExIZTBMMlVzRUZHdkNjdzJrVEI4U3U?oc=5",
+      "title": "창원 국민보도연맹 사건 피해자 21명 ‘진실 규명’ - 경남신문",
+      "published": "2026-12-16T20:33:11+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": [
+        "창원시"
+      ]
+    },
+    {
+      "id": "0dd7fede5a3351df19f9",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13QjNnZ0NMa0dBZkJrbWFyNGVTOHFvRWxhYkdTZHducnVzeU1XOWtnbGZlV0Nwc0pIdGgzbllVRmxaU3FPNnQ0d1RJekRLb1lSS014MEEyTnB5WlZpTXNEZTNtelUyblNESXBr?oc=5",
       "title": "창원 국민보도연맹 사건 피해자 21명 ‘진실 규명’ - 경남신문",
       "published": "2026-12-16T20:33:11+09:00",
       "category": "사회",
