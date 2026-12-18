@@ -2703,6 +2703,9 @@
 
           state.dataSource = "live-json";
           state.updatedAt = payload.updatedAt || state.updatedAt;
+                    const lu = document.getElementById("last-updated-label");
+          if (lu && state.updatedAt) lu.textContent = "최종 업데이트 " + state.updatedAt.slice(5, 16).replace("-", ".").replace("T", " ");
+
           renderAll();
           if (isManual) showToast(`data/news.json에서 총 ${payload.articles.length}건을 새로고침했습니다.`);
         } catch (_err) {
