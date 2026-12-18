@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:35:00+09:00",
+  "updatedAt": "2026-12-18T21:37:40+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
     "2026-12-18",
@@ -59,44 +59,44 @@
       "url": "https://www.todayscs.com/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 228건 병합 (중복 제거 후 95건)",
-      "checked": "2026-12-18T19:35:00+09:00",
-      "lastSuccess": "2026-12-18T19:35:00+09:00",
+      "checked": "2026-12-18T21:37:40+09:00",
+      "lastSuccess": "2026-12-18T21:37:40+09:00",
       "completeDate": null
     },
     {
       "name": "경남일보",
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 270건)",
-      "checked": "2026-12-18T19:35:00+09:00",
-      "lastSuccess": "2026-12-18T19:35:00+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 267건)",
+      "checked": "2026-12-18T21:37:40+09:00",
+      "lastSuccess": "2026-12-18T21:37:40+09:00",
       "completeDate": null
     },
     {
       "name": "경남신문",
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
-      "detail": "구글뉴스 보강 300건 병합 (중복 제거 후 229건)",
-      "checked": "2026-12-18T19:35:00+09:00",
-      "lastSuccess": "2026-12-18T19:35:00+09:00",
+      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 271건)",
+      "checked": "2026-12-18T21:37:40+09:00",
+      "lastSuccess": "2026-12-18T21:37:40+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민신문",
       "url": "http://www.gndomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 288건)",
-      "checked": "2026-12-18T19:35:00+09:00",
-      "lastSuccess": "2026-12-18T19:35:00+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 287건)",
+      "checked": "2026-12-18T21:37:40+09:00",
+      "lastSuccess": "2026-12-18T21:37:40+09:00",
       "completeDate": null
     },
     {
       "name": "뉴스경남",
       "url": "https://www.newsgn.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 319건 병합 (중복 제거 후 228건)",
-      "checked": "2026-12-18T19:35:00+09:00",
-      "lastSuccess": "2026-12-18T19:35:00+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 320건 병합 (중복 제거 후 226건)",
+      "checked": "2026-12-18T21:37:40+09:00",
+      "lastSuccess": "2026-12-18T21:37:40+09:00",
       "completeDate": null
     },
     {
@@ -104,30 +104,40 @@
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 288건 병합 (중복 제거 후 73건)",
-      "checked": "2026-12-18T19:35:00+09:00",
-      "lastSuccess": "2026-12-18T19:35:00+09:00",
+      "checked": "2026-12-18T21:37:40+09:00",
+      "lastSuccess": "2026-12-18T21:37:40+09:00",
       "completeDate": null
     },
     {
       "name": "경남매일",
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 322건 병합 (중복 제거 후 239건)",
-      "checked": "2026-12-18T19:35:00+09:00",
-      "lastSuccess": "2026-12-18T19:35:00+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 323건 병합 (중복 제거 후 240건)",
+      "checked": "2026-12-18T21:37:40+09:00",
+      "lastSuccess": "2026-12-18T21:37:40+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민일보",
       "url": "https://www.idomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 341건 병합 (중복 제거 후 263건)",
-      "checked": "2026-12-18T19:35:00+09:00",
-      "lastSuccess": "2026-12-18T19:35:00+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 341건 병합 (중복 제거 후 262건)",
+      "checked": "2026-12-18T21:37:40+09:00",
+      "lastSuccess": "2026-12-18T21:37:40+09:00",
       "completeDate": null
     }
   ],
   "articles": [
+    {
+      "id": "8f5d67df8bac56e91aa1",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2022560",
+      "title": "차기 경남은행장 최종 후보에 김태한 현 행장 선정",
+      "published": "2026-12-18T20:27:27+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
     {
       "id": "c76d41b2ba15473bbc0a",
       "source": "경남도민일보",
@@ -839,6 +849,16 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBelhZay1odjZWalJ2RFVtTU1IV3MzVS1Db25wa09wSy1yN2Q4SHZ2X0ZuU0lJdnVVMVVuU1h0VjQ2cDExVHhrWTFmVTN0YU81RjdWQ1h2MkNaUQ?oc=5",
       "title": "경남농협 인사",
       "published": "2026-12-18T15:12:34+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "51b0017acc3f18d9dff0",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mZGoyTmJrcE9iUFVQWkxLYzd6SldiY0I3NnZoSUFRTlpMT2pqaDVjRDBwN2QzR3lPQ1FrbHpKSk5JOUhDU3M3U2NBRGVsMTg3V0sxb3cxbko1eTI2dGFYQm1TcDJwNEZndWcw?oc=5",
+      "title": "창원LG ‘벌떼작전’으로 동부에 첫승",
+      "published": "2026-12-18T12:45:04+09:00",
       "category": "지역",
       "jinju": false,
       "regions": []
@@ -8535,6 +8555,16 @@
       "regions": []
     },
     {
+      "id": "1d687e5fa1d006955c2c",
+      "source": "경남도민신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1oTHVIdmMwWnlETEt1N1lQeWQ1QXliY1F0NVBOdG13d1N3cHIteDNIeHpVeXNHckJnNE5mNjk5MGdtcGxGRHJHRS1NUUM3T2RkLXg2V1dPTUE4ZG5BM3owdWNYYkdCWWhx?oc=5",
+      "title": "경남도 내년 총 20억원 규모 관광기업 지원",
+      "published": "2026-12-16T17:55:40+09:00",
+      "category": "경제",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "699c84d9ad067ed9084e",
       "source": "경남도민신문",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5VNVFmeVFjX1M4ZmVEcG1OR3FyU2tfdTNTaVhKYVVQVzVmRUhzT2xQYXAyeHB2RDg3TUV1VWxHc0NxU0xYbFVIOWNyVTBOaVVYZFJxVkt1NjZQWjFnUnI0bmNzY3QwaWcz?oc=5",
@@ -11712,6 +11742,18 @@
       "category": "지역",
       "jinju": false,
       "regions": []
+    },
+    {
+      "id": "239caa965ff235c06e54",
+      "source": "경남매일",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWQ0JHQ3hCSUFqTVZZR2l3bmwtY0JWTVc4aF9XQVhORndySEtIYmw2LWxQekg1b2U3S0p4VF9POGsxTDIzMTd5Y1dvY2hKWWZnbkZxcTlhXzNNXzhBNWlYdWJKM0JhOWRYaXc?oc=5",
+      "title": "양산시 고속도 휴게소 2곳 식품 안심 구역 추진",
+      "published": "2026-12-15T22:48:38+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "양산시"
+      ]
     },
     {
       "id": "9ee100dcd1d387966fd5",
@@ -17311,6 +17353,18 @@
       "regions": []
     },
     {
+      "id": "9c8805c12ef2db04d6f2",
+      "source": "경남도민일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vY3Z4cnF4M1YtUzBYUmp3ZXlwZWN6S1IzN1NubnBaaFNFUHVKNHBQVURiQnhQdGs5OUdZaFFQMTQ0dlFmbnRWZHNZbUNXQnpXdUJqSTNxMm0yNFJ2Z00tMmx3NHUzMzlROXc?oc=5",
+      "title": "산골 누비는 함양 만물 트럭 ‘행복점빵’ 행안부 장관상",
+      "published": "2026-12-14T14:25:10+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "함양군"
+      ]
+    },
+    {
       "id": "37d50a1eb423a88dc737",
       "source": "뉴스경남",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE82U0tLc1FmXzVtclB4R01kMmoyVjdRNlVnblNucFkxdkVOeVdURFV4SXYzYTBiQUNLSTBCOGdLb2NLeGItUk44aXJ1MkdRU2ZaZEhzN0lmV19CTzF0OWRLQ0ZVazVZZnRm?oc=5",
@@ -19775,6 +19829,18 @@
       ]
     },
     {
+      "id": "96a52bbfe63de51b4200",
+      "source": "경남도민신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96S1YwR1FFQS0wWHlNYW5BMGxlcnhkaU5pRWN4QlFHWk5kOVFvU3Y5UDRzcG9TWE81UDY0RjhxNk9XZkNzN011WnM2YVdiY19mOGpXLU92ZGxaSHgyQ0wzRzlSVk0xWTYz?oc=5",
+      "title": "진주시파크골프협회, 대한파크골프협회 ‘2026년 우수협회상’ 수상",
+      "published": "2026-12-13T15:12:27+09:00",
+      "category": "지역",
+      "jinju": true,
+      "regions": [
+        "진주시"
+      ]
+    },
+    {
       "id": "768b3680e9b752c7e7a7",
       "source": "경남도민신문",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EOVZGWnlYdU5TTkFYRG1xNWx5eDU0TWFQcThxdjg3WllEOHBLUllIaE5CMzNjelZZMG9UdUxZZF9fQnhJVXJJb3FSZ25wN3dtaXhLWjNvTXdDV0NpWm5KVE9md1ZXVm5X?oc=5",
@@ -20171,6 +20237,18 @@
       "category": "미분류",
       "jinju": false,
       "regions": []
+    },
+    {
+      "id": "a1c169348fb669f96269",
+      "source": "경남일보",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4tOC1IejdOck1JNmhaWDV2UFRjRWNsYXUzMmhGaTVoLTVqelhQVWJnNWk4c2xQSElVNnpENmtTek9KTWNJemFraHdYLUR0RF9NTGRUWWIzbFJKYk9JaEYtUmszS29aXy1rSWpJ?oc=5",
+      "title": "이양재 창원시파크골프협회장,대한파크골프협회 공로상",
+      "published": "2026-12-12T16:40:00+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "창원시"
+      ]
     },
     {
       "id": "1620fc8c4cceab2f4a70",
