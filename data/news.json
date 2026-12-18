@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T10:14:03+09:00",
+  "updatedAt": "2026-12-18T10:26:59+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
     "2026-12-18",
@@ -56,8 +56,8 @@
       "url": "https://www.todayscs.com/",
       "status": "partial",
       "detail": "공개 RSS에서 최근 기사 50건을 확인했습니다.",
-      "checked": "2026-12-18T10:14:03+09:00",
-      "lastSuccess": "2026-12-18T10:14:03+09:00",
+      "checked": "2026-12-18T10:26:59+09:00",
+      "lastSuccess": "2026-12-18T10:26:59+09:00",
       "completeDate": null
     },
     {
@@ -65,17 +65,17 @@
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
       "detail": "공개 RSS에서 최근 기사 50건을 확인했습니다.",
-      "checked": "2026-12-18T10:14:03+09:00",
-      "lastSuccess": "2026-12-18T10:14:03+09:00",
+      "checked": "2026-12-18T10:26:59+09:00",
+      "lastSuccess": "2026-12-18T10:26:59+09:00",
       "completeDate": null
     },
     {
       "name": "경남신문",
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
-      "detail": "Google 뉴스 검색 RSS(5개 쿼리 병합)에서 175건을 확인했습니다.",
-      "checked": "2026-12-18T10:14:03+09:00",
-      "lastSuccess": "2026-12-18T10:14:03+09:00",
+      "detail": "Google 뉴스 검색 RSS(5개 쿼리 병합)에서 179건을 확인했습니다.",
+      "checked": "2026-12-18T10:26:59+09:00",
+      "lastSuccess": "2026-12-18T10:26:59+09:00",
       "completeDate": null
     },
     {
@@ -83,8 +83,8 @@
       "url": "http://www.gndomin.com/",
       "status": "partial",
       "detail": "공개 RSS에서 최근 기사 50건을 확인했습니다.",
-      "checked": "2026-12-18T10:14:03+09:00",
-      "lastSuccess": "2026-12-18T10:14:03+09:00",
+      "checked": "2026-12-18T10:26:59+09:00",
+      "lastSuccess": "2026-12-18T10:26:59+09:00",
       "completeDate": null
     },
     {
@@ -92,8 +92,8 @@
       "url": "https://www.newsgn.com/",
       "status": "partial",
       "detail": "공개 RSS에서 최근 기사 50건을 확인했습니다.",
-      "checked": "2026-12-18T10:14:03+09:00",
-      "lastSuccess": "2026-12-18T10:14:03+09:00",
+      "checked": "2026-12-18T10:26:59+09:00",
+      "lastSuccess": "2026-12-18T10:26:59+09:00",
       "completeDate": null
     },
     {
@@ -101,8 +101,8 @@
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
       "detail": "공개 RSS에서 최근 기사 50건을 확인했습니다.",
-      "checked": "2026-12-18T10:14:03+09:00",
-      "lastSuccess": "2026-12-18T10:14:03+09:00",
+      "checked": "2026-12-18T10:26:59+09:00",
+      "lastSuccess": "2026-12-18T10:26:59+09:00",
       "completeDate": null
     },
     {
@@ -110,8 +110,8 @@
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
       "detail": "공개 RSS에서 최근 기사 50건을 확인했습니다.",
-      "checked": "2026-12-18T10:14:03+09:00",
-      "lastSuccess": "2026-12-18T10:14:03+09:00",
+      "checked": "2026-12-18T10:26:59+09:00",
+      "lastSuccess": "2026-12-18T10:26:59+09:00",
       "completeDate": null
     },
     {
@@ -119,12 +119,22 @@
       "url": "https://www.idomin.com/",
       "status": "partial",
       "detail": "공개 RSS에서 최근 기사 50건을 확인했습니다.",
-      "checked": "2026-12-18T10:14:03+09:00",
-      "lastSuccess": "2026-12-18T10:14:03+09:00",
+      "checked": "2026-12-18T10:26:59+09:00",
+      "lastSuccess": "2026-12-18T10:26:59+09:00",
       "completeDate": null
     }
   ],
   "articles": [
+    {
+      "id": "294d4c6f5e036d1e0fe0",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pRkU5aWw0dWRlUjdQY2JyNFBXUzh0cG5oN1FzSDRsQmQzdjA0NHA2ZXdSRnlrQ2tqTDNCRUdkMmlSZDU5dy1TYkZRd2pfRzU4cFNRYXp2aFRfQQ?oc=5",
+      "title": "NC 다이노스, 외국인 투수 제이슨 알렉산더 영입 - 경남신문",
+      "published": "2026-12-18T10:16:05+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
     {
       "id": "136f251d7f2bf0ff92f3",
       "source": "뉴스경남",
@@ -738,6 +748,16 @@
       "regions": []
     },
     {
+      "id": "75e760c6d075550d80a3",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Nd1Bzd2EwMXlidHVNZ1diS3VQcVVndlVyY0lydFF0emNUVmpiZUlkaGNqQk01aU5TaUJJVEdpd0VYU2dmZ2RiT0owMlBaMURSaXBVckJXRGc4SXFhTTB2S3lDc0RkZFFxQnVz?oc=5",
+      "title": "“청정연료 이름 뗀 LNG, 사업 줄여야” - 경남신문",
+      "published": "2026-12-17T20:30:06+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "6f14ac086581b06549c6",
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtcjFCV24xNDhwQlEwMXdMTUwwc2JfMVY5ZFoyOTBIMHlnQVVTM21LbVdEQmc5SnVIS3JZazM2NGRxMmR3TUktRFM2LWVKNHhwVk9aQlBzWS04bWhxQnkzOTNYR1FkMWRMWU1R?oc=5",
@@ -751,6 +771,18 @@
       "id": "e2e241bab27051838ea5",
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tZ1JHR1AwRVczd19VRUNiUEF0Q1lCQkx5cmw2YXdtcjBsbzJsYzhscGJEbnNCNnhMTVkxYkMtNjYwZzhYY3dXcjYwREJabGFNMkpEMXJYd2dzQQ?oc=5",
+      "title": "창원시- 국립창원대 진해 항만물류대 설립 첫발 - 경남신문",
+      "published": "2026-12-17T20:21:44+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "창원시"
+      ]
+    },
+    {
+      "id": "8e0fb836c97964006731",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5iWHF5OWt4OTlCRFNUYXpDakZpZFdSNUVhLWhvSWNzME5NQ2t1al82b0lpZUxJOHdBVmVTQjA5S0c3SDNTMDJqSUJjZ1FXVUhTQ2w0VTJlb2lBQkUybkVubkl1cWJKZ2phbXJJ?oc=5",
       "title": "창원시- 국립창원대 진해 항만물류대 설립 첫발 - 경남신문",
       "published": "2026-12-17T20:21:44+09:00",
       "category": "지역",
@@ -1179,6 +1211,16 @@
       "title": "정용대씨, 사천문화원에 ‘매향비’ 탁본 기증 - 경남신문",
       "published": "2026-12-17T18:22:21+09:00",
       "category": "문화",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "85383d8cbb55f98e31e7",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56QThUSzNRamxKU3NZRFdMTkZiMFFTRjg5WnFhNVRud0lYUFhzQXFXeS1YalgwQ0lrM2F3WkQtRHZieGhLbzJURkg0c0l6eVZ4UldmU051aEdodl9lc1pCY0hlVlc5ZXNYYmp3?oc=5",
+      "title": "[인사] 경남교육청 - 경남신문",
+      "published": "2026-12-17T18:22:18+09:00",
+      "category": "사회",
       "jinju": false,
       "regions": []
     },
@@ -4316,6 +4358,18 @@
       ]
     },
     {
+      "id": "1168fa98fe0ff5810587",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YdW05VDdLSDU2eHZ2MzlyMkVDdTZGMGlqSGhNWXl4NHpEYW12NXM2VXhTbVBKVG5Rb0RFanpXV201OXdKMUtrWFNVN1g0MFJKMkJ0OWE3WE9TM0hsc210VHVEVnJaLUxvbzJr?oc=5",
+      "title": "합천 바른윤내과의원, 어려운 이웃에 성금 1000만원 - 경남신문",
+      "published": "2026-12-16T18:12:01+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "합천군"
+      ]
+    },
+    {
       "id": "1d40411133490eec73bd",
       "source": "투데이서경",
       "url": "https://www.todayscs.com/news/articleView.html?idxno=20243",
@@ -5008,6 +5062,16 @@
       "regions": [
         "김해시"
       ]
+    },
+    {
+      "id": "5fd2eb2c6d026fcc0eac",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XVXRqZGZpMS0zYU1EOV9IVlZBMEIwRkVOaXJiM3NldThjOUFRRDNQTWo1dnZHUzVKT3dmaDBDd3ZTdm1wVnhmd3dlMnV2b1AzQzhicXZFQkJBdDFlVUdHWVZlcGRSRG0tN3JV?oc=5",
+      "title": "통영해경, 신형 연안구조정 장승포항에 배치 운용 - 경남신문",
+      "published": "2026-12-16T16:11:14+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": []
     },
     {
       "id": "26c0d7098455ffd66536",
@@ -5820,6 +5884,18 @@
       ]
     },
     {
+      "id": "f38365b6d3d102f883ce",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CMGhkY0x5U2lwZVBaUnl3YVhqVUI5dGtjV1I0b3E1VFlxckxhSDB1bXRlUmJQSGZZLXRJcDR3czlEZGszWFZjc3FrVGxxNEp3UWs2ZnpzcjRXUQ?oc=5",
+      "title": "김해 인제대 베트남 유학생 2명, 항공우주기업 나란히 취업 - 경남신문",
+      "published": "2026-12-15T13:33:27+09:00",
+      "category": "경제",
+      "jinju": false,
+      "regions": [
+        "김해시"
+      ]
+    },
+    {
       "id": "7ed660264dd66efb55e4",
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTRTh2R2VZa2QyUGtkaTIzb2l6U2ZUN0ZDYjBuajl4OHUzWTRvamlWa2VmdTJnQi1qRG91Mkc1OVJsaUJYM0wyQmo2T2ROb3FJdjZfLUhKZUtSZw?oc=5",
@@ -5933,6 +6009,16 @@
       ]
     },
     {
+      "id": "d2798802c01b744a0c4e",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBlcW45WTQ5ZFNtR2RjSzl3a09tOEJlNk1xcnNiODQwSFdtNV9lanhHbEhVcTZ0Y09qSWo2VnNvYjYyVDJzZzRQdTZNeWxvTG9YV2ZHem41REVKM1k2WDZTRFpmRE13RlgwWmkw?oc=5",
+      "title": "경남 석탄화력 14기 중 10기 폐지 예정…도, 고용·세수 대책 건의 - 경남신문",
+      "published": "2026-12-15T13:10:28+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "1b1ed4d1d9ef5029eceb",
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iOFFZdUtxOVJ5SzgzSERkV3VKQWVqandfcm1wQkdaaUxwYU5YeEg5SXU3UDRPOXh5VVRvWE5DWnp6ZXJ4amJld2ZzWlRCaGZ5V0ctbTNfVmxvdw?oc=5",
@@ -5948,6 +6034,18 @@
       "id": "8fa4cd56ad427a9cded1",
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82MXV1cjgxM2JrRUpHcXo2dkpfUlYzNVV0cFlYeUVWTVZNZERobTc2MnEzU01saXU3czhZNnZyc3JDWTFfY2dLckU4STRXTFFIczZ4UVM4YThJdw?oc=5",
+      "title": "진주시, 시민안전·생활안정 ‘동절기 종합대책’ 추진 - 경남신문",
+      "published": "2026-12-15T13:09:15+09:00",
+      "category": "지역",
+      "jinju": true,
+      "regions": [
+        "진주시"
+      ]
+    },
+    {
+      "id": "cd58916395004a407f4e",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxUVNJTVlma1ZYMXNCXzFmLTd0eGg0RklWNTR0S0tTS1Y3OTNqbVN4ZmowVlJXNktrQmtMVTJMdDh5RnllaWlHdHhiRlVhUm11S0I1WGdHQU5mQ1ZnWWhFWmtIT1cybHpWeU9j?oc=5",
       "title": "진주시, 시민안전·생활안정 ‘동절기 종합대책’ 추진 - 경남신문",
       "published": "2026-12-15T13:09:15+09:00",
       "category": "지역",
