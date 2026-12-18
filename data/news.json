@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T01:28:05+09:00",
+  "updatedAt": "2026-12-19T03:33:41+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
     "2026-12-18",
@@ -58,72 +58,72 @@
       "name": "투데이서경",
       "url": "https://www.todayscs.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 227건 병합 (중복 제거 후 95건)",
-      "checked": "2026-12-19T01:28:05+09:00",
-      "lastSuccess": "2026-12-19T01:28:05+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 233건 병합 (중복 제거 후 96건)",
+      "checked": "2026-12-19T03:33:41+09:00",
+      "lastSuccess": "2026-12-19T03:33:41+09:00",
       "completeDate": null
     },
     {
       "name": "경남일보",
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 264건)",
-      "checked": "2026-12-19T01:28:05+09:00",
-      "lastSuccess": "2026-12-19T01:28:05+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 261건)",
+      "checked": "2026-12-19T03:33:41+09:00",
+      "lastSuccess": "2026-12-19T03:33:41+09:00",
       "completeDate": null
     },
     {
       "name": "경남신문",
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 275건)",
-      "checked": "2026-12-19T01:28:05+09:00",
-      "lastSuccess": "2026-12-19T01:28:05+09:00",
+      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 273건)",
+      "checked": "2026-12-19T03:33:41+09:00",
+      "lastSuccess": "2026-12-19T03:33:41+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민신문",
       "url": "http://www.gndomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 275건)",
-      "checked": "2026-12-19T01:28:05+09:00",
-      "lastSuccess": "2026-12-19T01:28:05+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 268건)",
+      "checked": "2026-12-19T03:33:41+09:00",
+      "lastSuccess": "2026-12-19T03:33:41+09:00",
       "completeDate": null
     },
     {
       "name": "뉴스경남",
       "url": "https://www.newsgn.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 320건 병합 (중복 제거 후 223건)",
-      "checked": "2026-12-19T01:28:05+09:00",
-      "lastSuccess": "2026-12-19T01:28:05+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 320건 병합 (중복 제거 후 222건)",
+      "checked": "2026-12-19T03:33:41+09:00",
+      "lastSuccess": "2026-12-19T03:33:41+09:00",
       "completeDate": null
     },
     {
       "name": "경남미디어",
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 284건 병합 (중복 제거 후 72건)",
-      "checked": "2026-12-19T01:28:05+09:00",
-      "lastSuccess": "2026-12-19T01:28:05+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 272건 병합 (중복 제거 후 70건)",
+      "checked": "2026-12-19T03:33:41+09:00",
+      "lastSuccess": "2026-12-19T03:33:41+09:00",
       "completeDate": null
     },
     {
       "name": "경남매일",
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 322건 병합 (중복 제거 후 240건)",
-      "checked": "2026-12-19T01:28:05+09:00",
-      "lastSuccess": "2026-12-19T01:28:05+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 322건 병합 (중복 제거 후 236건)",
+      "checked": "2026-12-19T03:33:41+09:00",
+      "lastSuccess": "2026-12-19T03:33:41+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민일보",
       "url": "https://www.idomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 341건 병합 (중복 제거 후 264건)",
-      "checked": "2026-12-19T01:28:05+09:00",
-      "lastSuccess": "2026-12-19T01:28:05+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 340건 병합 (중복 제거 후 264건)",
+      "checked": "2026-12-19T03:33:41+09:00",
+      "lastSuccess": "2026-12-19T03:33:41+09:00",
       "completeDate": null
     }
   ],
@@ -7176,6 +7176,16 @@
       "regions": []
     },
     {
+      "id": "a0f09efd817a6ac7b930",
+      "source": "경남매일",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MMFB4RE1jbHBNdDRQQUF4T3B0d3ZITHJzMVFoakk3WWQ0RTk1bkoyTVlOdVRfSFFmUVlUWkMyeVFsOHp4NUZlYTdITjk2NEV0cVdMLU1yOHBRV1BhcU8zb0I0QlVhMGFKUnc?oc=5",
+      "title": "신석민 경남체육회장 당선… 김상석 104표 차 꺾어",
+      "published": "2026-12-16T21:32:00+09:00",
+      "category": "스포츠",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "9947ed3192f965d2b4b4",
       "source": "경남매일",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KekQ0eEJza0VYMnlFWlFFQ3FEeExtczBXWFRSS1FTM2ozMW41S2MzcmFKZlRpd1dEUnNTSi1LQ09JcTZSZzJuQkdiLWlvNXdFZjJ0MHZleW5fZXNKcDU4TDNmc2F3ZmJrcVE?oc=5",
@@ -12379,6 +12389,18 @@
       ]
     },
     {
+      "id": "3cbd1a7d61825ab9ac7b",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kSktUUzZlQ1htc21oOWQ2UmpWUEFFdlc4UkNpOXVaTVpPd3o4NGwzZzBvLUhEcEhBREVHWHZtdEpGZDhmTjAxcVN0TDN5ajg4b0lyX3A5bW12QVhWMFpsWXA1NFR4bDJIbklV?oc=5",
+      "title": "창원 양곡중 맞춤형 돌봄 ‘따뜻한 아침 한 끼’ 눈길",
+      "published": "2026-12-15T18:17:49+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "창원시"
+      ]
+    },
+    {
       "id": "fe0db470a9aa7a991526",
       "source": "뉴스경남",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JdGdOczh3dE10Z0Nqd1JyUnZRLVhTdUgyZS1qRkZ4QndCdHFJSmZ0MHpVUWN1VW1URnNQTmowSUdXcDY3XzFyY1ZPMkJzSlIxemxValY5WlZmazFMY2ZGU0JxdFFXRk9Z?oc=5",
@@ -15604,6 +15626,16 @@
       "regions": []
     },
     {
+      "id": "3946880f113809ab766b",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04RnA3Q2FxVURzOWNvMURWV0FESWUwbmRoaHRod0Z4c3RDZU9ZTzdWbUNIRUN0UXVaZmNjek5fSWpEekg4SU01NWhFc3c4QTVyT0Y4UmR6Yjh5eGdxOGRtWnBTd0N3Z2RDbHJn?oc=5",
+      "title": "수소 연료 가스터빈용 코팅 기술 국산화 속도",
+      "published": "2026-12-14T18:58:07+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "7b957dafc143834ae606",
       "source": "경남일보",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wczlYMlBLQ3FfRHBHelBOdmh3VWp2WElZSjc5d3N6V1JLYndBNEl3WGJZR1ZNdVo5TWRBSnlhTDVxR2JKNWFCZHcwR3VjY28xY19wVUpOdXUtcm01dkJnRVVjNk9qT3hEUWg0?oc=5",
@@ -15981,6 +16013,18 @@
       "jinju": true,
       "regions": [
         "진주시"
+      ]
+    },
+    {
+      "id": "f4b52b9a8972608cb081",
+      "source": "경남도민신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sODNfY2gwZ1JVWktfX0xuX0tRaUFkSS03SmlFZUlNcmltdS0xUkJ2Q3I4cTU5T2FfZGhKbGQ3TU1COTlsNkx1eGF6UXpYYjJmemhUcWdKZEs4dzBVSllPNXNES1hPWDNX?oc=5",
+      "title": "양산시 겨울철 축산농가 피해 예방 강화",
+      "published": "2026-12-14T18:07:23+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "양산시"
       ]
     },
     {
@@ -16699,6 +16743,18 @@
       "regions": []
     },
     {
+      "id": "35bb100d2c9f082fb299",
+      "source": "투데이서경",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tQW5RU0tJU0owZjFUTlU1R2h6UVpmX1hLYUNUSi1DS29heHhRQ2gxWWQtbHY3WEIxYjR4RnZmQThRaHczUjhwTzd3ZVZ2Z1FGOU5uY0VxUUpFRTA2d2ZPTjNpUGZBLVhNX3c?oc=5",
+      "title": "남해군, '남해 먹거리 계획 실행' 포럼 개최",
+      "published": "2026-12-14T16:58:52+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "남해군"
+      ]
+    },
+    {
       "id": "1fcd20aea40e08d0112e",
       "source": "경남도민신문",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QY3Y2QktKMzl0ZWg4U0NWTVBOMm1HRm5MQ1ZxSkxuMzQwX3NUcENzODBFM2paQXZHMFR5T3hUSFpCZmlzbm5iSmVGRWZuOUJoMGt6T2xlRjJIMHR2WkUzUHRsdjdqN3Vr?oc=5",
@@ -16992,6 +17048,18 @@
       "jinju": false,
       "regions": [
         "김해시"
+      ]
+    },
+    {
+      "id": "19a8d7eed2c0ce30f79f",
+      "source": "뉴스경남",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5od3dtTFlYNWtJbzhSeV80MTUxSEsteDFfTEw2RFh2YldBZWRDZWljYk9xcmZyZTZwMEY0S1JzaWRZZGpVbHdoWUluQXl6TGhxNERaclhfTWlTOEprXzNQWUd0enJuTmtU?oc=5",
+      "title": "창녕군청소년수련관, ‘온(溫)동네 김장체험’ 성료",
+      "published": "2026-12-14T16:25:00+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "창녕군"
       ]
     },
     {
@@ -18430,6 +18498,16 @@
       ]
     },
     {
+      "id": "361ffd880777e2456d0f",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GSDlSV2NueWdOY0xBMWItV0kzdFU3RnJJZWxORmV6ZFdPVFN5MEwyQWE0cERZZDRRSGh4Z1hzVFJYdWpIWFN3Y1BEWUFFcVlKT2ZEQ0wzcndrU25PQ2VnS0s5M3hObjdQRDd3?oc=5",
+      "title": "‘AI 비서’ 민원 전화에 도내 지자체 진땀",
+      "published": "2026-12-13T20:33:03+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "3a1f45da369f210f83f9",
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1OXZJaEpteVQ0NmZrTnF5RkZTZVAxRENsdWNJRVVMeGVma1hzdmVfb2RCeGtUTzRiSVZqc3VKcnZmMlVKcDZhb1FuRG05dmF1YlhXRkV1VDJTVkFhRlpMcTRTX3l0RVdtLVc4?oc=5",
@@ -19426,6 +19504,16 @@
       "regions": []
     },
     {
+      "id": "7e9199047c87128da587",
+      "source": "경남도민신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5qVTVCa3l1aDJpZU51THQ3anFaQUxMTEZoWm1rSUJNV0xEU04zTWp5V0UzdkUzWnBnb1RkVVVNaFI4dmFXb29Qa0wyQ1NMVnhWS0tKX19TQ0RfV0p3aVJCUnNodTZBZmdi?oc=5",
+      "title": "사설-연말연시 음주운전 단속 강화를",
+      "published": "2026-12-13T17:15:27+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "6e46cfac0c144f8b2532",
       "source": "경남도민신문",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9leVpZb1lPaDhjMXVSUDJhNFJla3BtQ1BvZ1BvVW01SjJhZmY1OUljSkpnLWZpYWEtMkRfOF9Tc0xmN1lPM0VBcXFUU1EzSjQtMU9qNTJ3WTFNcW96MEJLNGdORGlpYkF4?oc=5",
@@ -20021,6 +20109,16 @@
       "title": "부산-경남은행 합병에 정치권도 반발",
       "published": "2026-12-13T14:45:00+09:00",
       "category": "정치",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "0d978b53267b0fa525cb",
+      "source": "경남도민일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuQnlyVGpXTWNmZV9PbzhtS2hpOHJpQkFCTGhad1J1eHBGQVphcjJqVVBpb1BqR0JzZUNBQUpVdG9GV0JHRzNveThQX1IzcFlEdVlwWm9oQk5IZ05tWENnb19ERjB6YjZaaVE?oc=5",
+      "title": "아시아1인극제 내년 참가작 공모…전통예술 기반 1인 공연 모집",
+      "published": "2026-12-13T14:19:04+09:00",
+      "category": "문화",
       "jinju": false,
       "regions": []
     },
