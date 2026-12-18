@@ -53,14 +53,15 @@ NEWSPAPERS = [
         ["https://www.gnnews.co.kr/news/articleList.html"],
         r"articleView\.html\?idxno=\d+",
     ),
-            (
+                (
         "경남신문",
         "https://www.knnews.co.kr/autoi/index.php",
         [
             "https://news.google.com/rss/search?q=site:knnews.co.kr+when:2d&hl=ko&gl=KR&ceid=KR:ko",
-            "https://news.google.com/rss/search?q=site:knnews.co.kr&hl=ko&gl=KR&ceid=KR:ko",
-            "https://www.knnews.co.kr/rss/rssknnews99.xml",
-            "http://www.knnews.co.kr/rss/rssknnews99.xml",
+            "https://news.google.com/rss/search?q=site:knnews.co.kr+%EC%A7%84%EC%A3%BC+when:3d&hl=ko&gl=KR&ceid=KR:ko",
+            "https://news.google.com/rss/search?q=site:knnews.co.kr+%EC%82%AC%EC%B2%9C+OR+%EC%82%B0%EC%B2%AD+OR+%ED%95%A8%EC%96%91+OR+%EA%B1%B0%EC%B0%BD+OR+%ED%95%A9%EC%B2%9C+OR+%ED%95%98%EB%8F%99+OR+%EB%82%A8%ED%95%B4+when:3d&hl=ko&gl=KR&ceid=KR:ko",
+            "https://news.google.com/rss/search?q=site:knnews.co.kr+%EC%B0%BD%EC%9B%90+OR+%EA%B9%80%ED%95%B4+OR+%ED%86%B5%EC%98%81+OR+%EA%B1%B0%EC%A0%9C+when:3d&hl=ko&gl=KR&ceid=KR:ko",
+            "https://news.google.com/rss/search?q=site:knnews.co.kr+%EA%B2%BD%EB%82%A8+OR+%EC%A0%95%EC%B9%98+OR+%EA%B2%BD%EC%A0%9C+OR+%EC%82%AC%ED%9A%8C+when:3d&hl=ko&gl=KR&ceid=KR:ko",
         ],
         [
             "https://www.knnews.co.kr/autoi/index.php",
@@ -68,6 +69,7 @@ NEWSPAPERS = [
         ],
         r"articleView\.php\?idxno=\d+",
     ),
+
 
 
     (
