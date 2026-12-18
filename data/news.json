@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:29:00+09:00",
+  "updatedAt": "2026-12-18T17:42:15+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
     "2026-12-18",
@@ -58,9 +58,9 @@
       "name": "투데이서경",
       "url": "https://www.todayscs.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 127건 병합 (중복 제거 후 65건)",
-      "checked": "2026-12-18T17:29:00+09:00",
-      "lastSuccess": "2026-12-18T17:29:00+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 187건 병합 (중복 제거 후 65건)",
+      "checked": "2026-12-18T17:42:15+09:00",
+      "lastSuccess": "2026-12-18T17:42:15+09:00",
       "completeDate": null
     },
     {
@@ -68,8 +68,8 @@
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 268건)",
-      "checked": "2026-12-18T17:29:00+09:00",
-      "lastSuccess": "2026-12-18T17:29:00+09:00",
+      "checked": "2026-12-18T17:42:15+09:00",
+      "lastSuccess": "2026-12-18T17:42:15+09:00",
       "completeDate": null
     },
     {
@@ -77,26 +77,26 @@
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
       "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 270건)",
-      "checked": "2026-12-18T17:29:00+09:00",
-      "lastSuccess": "2026-12-18T17:29:00+09:00",
+      "checked": "2026-12-18T17:42:15+09:00",
+      "lastSuccess": "2026-12-18T17:42:15+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민신문",
       "url": "http://www.gndomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 290건)",
-      "checked": "2026-12-18T17:29:00+09:00",
-      "lastSuccess": "2026-12-18T17:29:00+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 289건)",
+      "checked": "2026-12-18T17:42:15+09:00",
+      "lastSuccess": "2026-12-18T17:42:15+09:00",
       "completeDate": null
     },
     {
       "name": "뉴스경남",
       "url": "https://www.newsgn.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 319건 병합 (중복 제거 후 227건)",
-      "checked": "2026-12-18T17:29:00+09:00",
-      "lastSuccess": "2026-12-18T17:29:00+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 320건 병합 (중복 제거 후 228건)",
+      "checked": "2026-12-18T17:42:15+09:00",
+      "lastSuccess": "2026-12-18T17:42:15+09:00",
       "completeDate": null
     },
     {
@@ -104,17 +104,17 @@
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 288건 병합 (중복 제거 후 73건)",
-      "checked": "2026-12-18T17:29:00+09:00",
-      "lastSuccess": "2026-12-18T17:29:00+09:00",
+      "checked": "2026-12-18T17:42:15+09:00",
+      "lastSuccess": "2026-12-18T17:42:15+09:00",
       "completeDate": null
     },
     {
       "name": "경남매일",
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 323건 병합 (중복 제거 후 238건)",
-      "checked": "2026-12-18T17:29:00+09:00",
-      "lastSuccess": "2026-12-18T17:29:00+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 322건 병합 (중복 제거 후 237건)",
+      "checked": "2026-12-18T17:42:15+09:00",
+      "lastSuccess": "2026-12-18T17:42:15+09:00",
       "completeDate": null
     },
     {
@@ -122,8 +122,8 @@
       "url": "https://www.idomin.com/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 342건 병합 (중복 제거 후 266건)",
-      "checked": "2026-12-18T17:29:00+09:00",
-      "lastSuccess": "2026-12-18T17:29:00+09:00",
+      "checked": "2026-12-18T17:42:15+09:00",
+      "lastSuccess": "2026-12-18T17:42:15+09:00",
       "completeDate": null
     }
   ],
@@ -11608,6 +11608,16 @@
       "regions": []
     },
     {
+      "id": "364be76dbcbd2cb1c8f1",
+      "source": "뉴스경남",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DeEZua3U5MkZabHZzdjlwSDVyT3hESkdyTTJaSVRkbjgxbG1lMTVRZkVLSV9iNGNEb21sT1RBQjlGMEthUUJsN0txcTBsQnUtSS1tNDlCMk1zQ3lMaEtYY3NaamxSU0RL?oc=5",
+      "title": "도의회·민주당 “경남은행 통합 중단하라”",
+      "published": "2026-12-15T18:29:26+09:00",
+      "category": "정치",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "a5f354b31d30b2c041f6",
       "source": "경남일보",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sUkE2cklHR1VqdDMybTg3T0ZYUkYxYnkzbXc0REVycmxsNTlmcHhIeDBMRXpveTF6OXliLXVMQXkzRkVWWmVsZzV5d2ZRYkZfMmVLWXVEQW5GQS1rT3BtOWFMQnJyUFdZU0Y0?oc=5",
@@ -18023,6 +18033,16 @@
       "regions": [
         "김해시"
       ]
+    },
+    {
+      "id": "917e4c26d4fee58efa09",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hdFBrTnV4dkh4RmF1dFRuUm5FZlRYU0ljUW5TREFxVmNzVWh2M2hCVWtSRG1wWG94Qmw2OHRBMUJhemRSVmJ6Vl90TVdvUlByZTgxQUpoZFdfa2FDTUc0bEo2aU5fbzl0Qmc0?oc=5",
+      "title": "[희망나눔 프로젝트] (125) 엄마의 빈자리 딛고 꿈 키우는 민서",
+      "published": "2026-12-13T17:31:39+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": []
     },
     {
       "id": "ed9471ebf91c1ca07247",
