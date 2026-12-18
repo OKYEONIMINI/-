@@ -406,8 +406,12 @@ def fetch_newspaper(
     href_pattern: str,
 ) -> tuple[list[dict], str, str]:
     errors: list[str] = []
+    merged_items: list[dict] = []
+    seen_urls: set[str] = set()
+    used_google_rss = False
 
     for rss_url in rss_urls:
+        is_google_rss = "news.google.com/rss/" in rss_url
         try:
             body = http_get_text(rss_url, referer=site_url)
             if "<item" not in body.lower():
@@ -415,12 +419,26 @@ def fetch_newspaper(
                 continue
             items = parse_rss_items(body, name, site_url)
             if items:
+                if is_google_rss:
+                    used_google_rss = True
+                    for art in items:
+                        if art["url"] not in seen_urls:
+                            seen_urls.add(art["url"])
+                            merged_items.append(art)
+                    continue
                 return items, "rss", f"공개 RSS에서 최근 기사 {len(items)}건을 확인했습니다."
             errors.append(f"RSS {rss_url}: parsed 0 items")
         except urllib.error.HTTPError as exc:
             errors.append(f"RSS {rss_url}: HTTP {exc.code} {exc.reason}")
         except Exception as exc:
             errors.append(f"RSS {rss_url}: {type(exc).__name__}: {exc}")
+
+    if used_google_rss and merged_items:
+        return (
+            merged_items,
+            "rss",
+            f"Google 뉴스 검색 RSS({len(rss_urls)}개 쿼리 병합)에서 {len(merged_items)}건을 확인했습니다.",
+        )
 
     for list_url in html_list_urls:
         try:
