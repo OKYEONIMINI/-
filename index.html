@@ -2306,15 +2306,17 @@
       function renderFilterRails() {
         const articles = getActiveArticles();
         const sources = getActiveSources();
+        const articlesForPress = state.selectedRegion === "ALL" ? articles : articles.filter((a) => (Array.isArray(a.regions) ? a.regions : []).includes(state.selectedRegion) || (state.selectedRegion === "진주시" && a.jinju === true));
+        const articlesForRegion = state.selectedSource === "ALL" ? articles : articles.filter((a) => a.source === state.selectedSource);
 
         const pressCounts = {};
         sources.forEach((s) => { pressCounts[s.name] = 0; });
-        articles.forEach((a) => {
+        articlesForPress.forEach((a) => {
           pressCounts[a.source] = (pressCounts[a.source] || 0) + 1;
         });
 
         const pressPillsEl = document.getElementById("press-pills");
-        let pressHtml = `<button type="button" class="pill${state.selectedSource === "ALL" ? " active" : ""}" data-press="ALL">전체 <span class="pill-count">${articles.length}</span></button>`;
+        let pressHtml = `<button type="button" class="pill${state.selectedSource === "ALL" ? " active" : ""}" data-press="ALL">전체 <span class="pill-count">${articlesForPress.length}</span></button>`;
         sources.forEach((s) => {
           const c = pressCounts[s.name] || 0;
           const active = state.selectedSource === s.name ? " active" : "";
@@ -2325,7 +2327,7 @@
 
         const regionCounts = {};
         GYEONGNAM_REGIONS.forEach((r) => { regionCounts[r] = 0; });
-        articles.forEach((a) => {
+        articlesForRegion.forEach((a) => {
           const regions = Array.isArray(a.regions) ? a.regions : [];
           regions.forEach((r) => {
             if (regionCounts[r] !== undefined) regionCounts[r] += 1;
