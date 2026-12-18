@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:12:01+09:00",
+  "updatedAt": "2026-12-18T17:29:00+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
     "2026-12-18",
@@ -58,18 +58,18 @@
       "name": "투데이서경",
       "url": "https://www.todayscs.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 188건 병합 (중복 제거 후 65건)",
-      "checked": "2026-12-18T17:12:01+09:00",
-      "lastSuccess": "2026-12-18T17:12:01+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 127건 병합 (중복 제거 후 65건)",
+      "checked": "2026-12-18T17:29:00+09:00",
+      "lastSuccess": "2026-12-18T17:29:00+09:00",
       "completeDate": null
     },
     {
       "name": "경남일보",
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 269건)",
-      "checked": "2026-12-18T17:12:01+09:00",
-      "lastSuccess": "2026-12-18T17:12:01+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 268건)",
+      "checked": "2026-12-18T17:29:00+09:00",
+      "lastSuccess": "2026-12-18T17:29:00+09:00",
       "completeDate": null
     },
     {
@@ -77,8 +77,8 @@
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
       "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 270건)",
-      "checked": "2026-12-18T17:12:01+09:00",
-      "lastSuccess": "2026-12-18T17:12:01+09:00",
+      "checked": "2026-12-18T17:29:00+09:00",
+      "lastSuccess": "2026-12-18T17:29:00+09:00",
       "completeDate": null
     },
     {
@@ -86,8 +86,8 @@
       "url": "http://www.gndomin.com/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 290건)",
-      "checked": "2026-12-18T17:12:01+09:00",
-      "lastSuccess": "2026-12-18T17:12:01+09:00",
+      "checked": "2026-12-18T17:29:00+09:00",
+      "lastSuccess": "2026-12-18T17:29:00+09:00",
       "completeDate": null
     },
     {
@@ -95,8 +95,8 @@
       "url": "https://www.newsgn.com/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 319건 병합 (중복 제거 후 227건)",
-      "checked": "2026-12-18T17:12:01+09:00",
-      "lastSuccess": "2026-12-18T17:12:01+09:00",
+      "checked": "2026-12-18T17:29:00+09:00",
+      "lastSuccess": "2026-12-18T17:29:00+09:00",
       "completeDate": null
     },
     {
@@ -104,17 +104,17 @@
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 288건 병합 (중복 제거 후 73건)",
-      "checked": "2026-12-18T17:12:01+09:00",
-      "lastSuccess": "2026-12-18T17:12:01+09:00",
+      "checked": "2026-12-18T17:29:00+09:00",
+      "lastSuccess": "2026-12-18T17:29:00+09:00",
       "completeDate": null
     },
     {
       "name": "경남매일",
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 323건 병합 (중복 제거 후 239건)",
-      "checked": "2026-12-18T17:12:01+09:00",
-      "lastSuccess": "2026-12-18T17:12:01+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 323건 병합 (중복 제거 후 238건)",
+      "checked": "2026-12-18T17:29:00+09:00",
+      "lastSuccess": "2026-12-18T17:29:00+09:00",
       "completeDate": null
     },
     {
@@ -122,8 +122,8 @@
       "url": "https://www.idomin.com/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 342건 병합 (중복 제거 후 266건)",
-      "checked": "2026-12-18T17:12:01+09:00",
-      "lastSuccess": "2026-12-18T17:12:01+09:00",
+      "checked": "2026-12-18T17:29:00+09:00",
+      "lastSuccess": "2026-12-18T17:29:00+09:00",
       "completeDate": null
     }
   ],
@@ -15649,6 +15649,16 @@
       "regions": []
     },
     {
+      "id": "63c3697e3becea1614a3",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UZ3ZDREVVcldCNjdqc2lIeWszZHlkWVNUWjJQYkZCN0E2YUdRM056VFliRWNWNUlkSGZWRi0wUnJxNFI1a1ZzTmZEa1pXb1daaTFNSXZzZkpCWnJvb1ozNzVDOVZkVlQySlZr?oc=5",
+      "title": "경남농기원 ‘2026년 농업기계교육훈련 우수기관상’",
+      "published": "2026-12-14T17:21:19+09:00",
+      "category": "경제",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "e69018de3a560253a1ba",
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91dy16VTJ4Q3JFNmgtaE1aWWVGczJLLUNXMEFMNVVHWDFBRVlqdlFRaWlraGFESlZqd1M5Y1Brajd5Ml9NR3FhSDZJU1Jmblh4T0xoWFdYR1F1Z1hGVDlocnkxeEplX1M2Y3o0?oc=5",
@@ -19238,6 +19248,16 @@
       "title": "경남청년 한 자리에...청년네트워크 성과공유회 개최",
       "published": "2026-12-13T11:25:00+09:00",
       "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "9387710e9a6564823e77",
+      "source": "경남도민신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hNVQ0Y00zT2NtOUlGMjJCZ2tfN09RYUpzUF83WGtCeW91VkdoVm94ZFVIdmZYOVlVT2ZZUjBoaHVIelhxOWdvMFhXRWtqTERPeWFZalZyMFVjOFZZSHdhZWFSRUV2b2pv?oc=5",
+      "title": "EBTS협동조합 진주강남지국, 경서대로주유소에서 나눔 봉사활동 펼쳐",
+      "published": "2026-12-13T11:20:58+09:00",
+      "category": "지역",
       "jinju": false,
       "regions": []
     },
