@@ -1,15 +1,19 @@
 #!/usr/bin/env python3
-"""Fetch latest Gyeongnam local news and merge into data/news.json (stdlib only)."""
+"""Fetch latest Gyeongnam local news from 8 newspapers into data/news.json (stdlib only)."""
 
 from __future__ import annotations
 
 import datetime as dt
 import email.utils
 import hashlib
+import html
 import json
 import pathlib
 import re
+import ssl
+import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 
@@ -17,11 +21,92 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT / "data" / "news.json"
 
 KST = dt.timezone(dt.timedelta(hours=9))
-USER_AGENT = "Mozilla/5.0 (compatible; GyeongnamNewsboardBot/1.0; +https://github.com)"
+REFRESH_INTERVAL_MINUTES = 120  # 2-hour cron ("0 */2 * * *")
 
-API_URL = "https://vibe.aitestbed.kr/v2/preview/96a1a7cf-e4d2-4633-a98e-6f2b47123423/api/news"
-RSS_FEEDS = [
-    ("경남도민일보", "https://www.idomin.com/rss/allArticle.xml", "https://www.idomin.com/"),
+BROWSER_HEADERS = {
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) "
+        "Chrome/124.0.0.0 Safari/537.36"
+    ),
+    "Accept": (
+        "application/rss+xml, application/xml, text/xml;q=0.9, "
+        "text/html, application/xhtml+xml;q=0.8, */*;q=0.5"
+    ),
+    "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7",
+    "Cache-Control": "no-cache",
+    "Pragma": "no-cache",
+}
+
+NEWSPAPERS = [
+    (
+        "투데이서경",
+        "https://www.todayscs.com/",
+        ["https://www.todayscs.com/rss/allArticle.xml"],
+        ["https://www.todayscs.com/news/articleList.html"],
+        r"articleView\.html\?idxno=\d+",
+    ),
+    (
+        "경남일보",
+        "https://www.gnnews.co.kr/",
+        ["https://www.gnnews.co.kr/rss/allArticle.xml"],
+        ["https://www.gnnews.co.kr/news/articleList.html"],
+        r"articleView\.html\?idxno=\d+",
+    ),
+    (
+        "경남신문",
+        "https://www.knnews.co.kr/autoi/index.php",
+        [
+            "https://www.knnews.co.kr/rss/rssknnews99.xml",
+            "http://www.knnews.co.kr/rss/rssknnews99.xml",
+        ],
+        [
+            "https://www.knnews.co.kr/autoi/index.php",
+            "https://www.knnews.co.kr/news/articleList.php",
+        ],
+        r"articleView\.php\?idxno=\d+",
+    ),
+    (
+        "경남도민신문",
+        "http://www.gndomin.com/",
+        [
+            "http://www.gndomin.com/rss/allArticle.xml",
+            "https://www.gndomin.com/rss/allArticle.xml",
+        ],
+        [
+            "http://www.gndomin.com/news/articleList.html",
+            "https://www.gndomin.com/news/articleList.html",
+        ],
+        r"articleView\.html\?idxno=\d+",
+    ),
+    (
+        "뉴스경남",
+        "https://www.newsgn.com/",
+        ["https://www.newsgn.com/rss/allArticle.xml"],
+        ["https://www.newsgn.com/news/articleList.html"],
+        r"articleView\.html\?idxno=\d+",
+    ),
+    (
+        "경남미디어",
+        "https://www.mediagn.co.kr/",
+        ["https://www.mediagn.co.kr/rss/allArticle.xml"],
+        ["https://www.mediagn.co.kr/news/articleList.html"],
+        r"articleView\.html\?idxno=\d+",
+    ),
+    (
+        "경남매일",
+        "https://www.gnmaeil.com/",
+        ["https://www.gnmaeil.com/rss/allArticle.xml"],
+        ["https://www.gnmaeil.com/news/articleList.html"],
+        r"articleView\.html\?idxno=\d+",
+    ),
+    (
+        "경남도민일보",
+        "https://www.idomin.com/",
+        ["https://www.idomin.com/rss/allArticle.xml"],
+        ["https://www.idomin.com/news/articleList.html"],
+        r"articleView\.html\?idxno=\d+",
+    ),
 ]
 
 GYEONGNAM_REGIONS = [
@@ -32,24 +117,42 @@ GYEONGNAM_REGIONS = [
 
 REGION_ALIASES = {r[:-1]: r for r in GYEONGNAM_REGIONS}
 
+DATE_PATTERNS = (
+    re.compile(r"(20\d{2})[-./](\d{1,2})[-./](\d{1,2})[T\s]+(\d{1,2}):(\d{2})(?::(\d{2}))?"),
+    re.compile(r"(20\d{2})[-./](\d{1,2})[-./](\d{1,2})"),
+)
+
+MAX_ITEMS_PER_SOURCE = 50
+REQUEST_TIMEOUT = 20
+
 
 def make_id(url: str) -> str:
     return hashlib.sha1(url.encode("utf-8")).hexdigest()[:20]
 
 
-def normalize_category(raw: str | None) -> str:
-    text = (raw or "").strip()
-    if any(k in text for k in ("정치", "자치", "의회", "행정", "선거")):
+def clean_text(raw: str | None) -> str:
+    if not raw:
+        return ""
+    text = html.unescape(raw)
+    text = re.sub(r"<!\[CDATA\[(.*?)\]\]>", r"\1", text, flags=re.S)
+    text = re.sub(r"<[^>]+>", " ", text)
+    text = re.sub(r"\s+", " ", text).strip()
+    return text
+
+
+def normalize_category(raw: str | None, title: str = "") -> str:
+    text = f"{raw or ''} {title}".strip()
+    if any(k in text for k in ("정치", "자치", "의회", "행정", "선거", "도의회", "시의회", "군의회")):
         return "정치"
-    if any(k in text for k in ("경제", "산업", "기업", "금융", "부동산")):
+    if any(k in text for k in ("경제", "산업", "기업", "금융", "부동산", "농업", "수산", "투자", "수출")):
         return "경제"
-    if any(k in text for k in ("사회", "사건", "사고", "교육", "노동")):
+    if any(k in text for k in ("사회", "사건", "사고", "교육", "노동", "경찰", "소방", "재판", "검찰")):
         return "사회"
-    if any(k in text for k in ("문화", "예술", "전시", "공연", "시민기자")):
+    if any(k in text for k in ("문화", "예술", "전시", "공연", "시민기자", "축제", "도서", "문학", "영화")):
         return "문화"
-    if any(k in text for k in ("스포츠", "체육", "야구", "축구", "농구")):
+    if any(k in text for k in ("스포츠", "체육", "야구", "축구", "농구", "배구", "마라톤", "대회")):
         return "스포츠"
-    if any(k in text for k in ("지역", "정보", "행사", "나눔")) or any(
+    if any(k in text for k in ("지역", "정보", "행사", "나눔", "동정", "인사", "기탁", "장학")) or any(
         alias in text for alias in REGION_ALIASES
     ):
         return "지역"
@@ -61,7 +164,17 @@ def detect_regions(title: str, desc: str = "") -> list[str]:
     found: list[str] = []
     for full in GYEONGNAM_REGIONS:
         short = full[:-1]
-        if full in hay or re.search(rf"(?<![가-힣]){re.escape(short)}(?:시|군|에서|에|의|로|과|와|서|은|는|이|가|도|을|를|\s|,|\.|$)", hay):
+        if (
+            short == "고성"
+            and re.search(r"강원(?:도|특별자치도)?\s*고성", hay)
+            and not re.search(r"경남\s*고성|경상남도\s*고성", hay)
+        ):
+            continue
+        pattern = (
+            rf"(?<![가-힣]){re.escape(short)}"
+            r"(?:시|군|에서|에|의|로|과|와|서|은|는|이|가|도|을|를|·|,|\.|\s|\]|\)|$)"
+        )
+        if full in hay or re.search(pattern, hay):
             found.append(full)
     return found
 
@@ -70,47 +183,118 @@ def parse_pubdate(raw: str | None) -> str:
     now_iso = dt.datetime.now(KST).isoformat(timespec="seconds")
     if not raw:
         return now_iso
-    text = raw.strip()
-    if re.match(r"^\d{4}-\d{2}-\d{2}T", text):
-        return text
-    try:
-        parsed = email.utils.parsedate_to_datetime(text)
-        if parsed.tzinfo is None:
-            parsed = parsed.replace(tzinfo=KST)
-        return parsed.astimezone(KST).isoformat(timespec="seconds")
-    except Exception:
+    text = clean_text(raw)
+    if not text:
         return now_iso
 
+    if re.match(r"^\d{4}-\d{2}-\d{2}T", text):
+        try:
+            iso = text.replace("Z", "+00:00")
+            parsed = dt.datetime.fromisoformat(iso)
+            if parsed.tzinfo is None:
+                parsed = parsed.replace(tzinfo=KST)
+            return parsed.astimezone(KST).isoformat(timespec="seconds")
+        except ValueError:
+            pass
 
-def http_get(url: str, timeout: int = 20) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return resp.read()
+    try:
+        parsed = email.utils.parsedate_to_datetime(text)
+        if parsed is not None:
+            if parsed.tzinfo is None:
+                parsed = parsed.replace(tzinfo=KST)
+            return parsed.astimezone(KST).isoformat(timespec="seconds")
+    except Exception:
+        pass
 
-
-def fetch_api_news() -> tuple[list[dict], list[dict]]:
-    print(f"[INFO] Fetching API: {API_URL}")
-    raw = http_get(API_URL)
-    payload = json.loads(raw.decode("utf-8"))
-    sources = payload.get("sources") or []
-    articles = payload.get("articles") or []
-    print(f"[INFO] API returned {len(articles)} articles, {len(sources)} sources")
-    return articles, sources
-
-
-def fetch_rss_feed(source_name: str, rss_url: str) -> list[dict]:
-    print(f"[INFO] Fetching RSS ({source_name}): {rss_url}")
-    raw = http_get(rss_url)
-    root = ET.fromstring(raw)
-    items: list[dict] = []
-    for item in root.findall(".//item"):
-        title = (item.findtext("title") or "").strip()
-        link = (item.findtext("link") or "").strip()
-        pub_raw = item.findtext("pubDate")
-        cat_raw = item.findtext("category")
-        desc = (item.findtext("description") or "").strip()
-        if not title or not link:
+    for pat in DATE_PATTERNS:
+        m = pat.search(text)
+        if not m:
             continue
+        parts = [int(p) if p is not None else 0 for p in m.groups()]
+        year, month, day = parts[0], parts[1], parts[2]
+        hour = parts[3] if len(parts) > 3 else 0
+        minute = parts[4] if len(parts) > 4 else 0
+        second = parts[5] if len(parts) > 5 else 0
+        try:
+            return dt.datetime(year, month, day, hour, minute, second, tzinfo=KST).isoformat(
+                timespec="seconds"
+            )
+        except ValueError:
+            continue
+
+    return now_iso
+
+
+def decode_bytes(raw: bytes, content_type: str = "") -> str:
+    candidates: list[str] = []
+    m = re.search(r"charset=([A-Za-z0-9_\-]+)", content_type, flags=re.I)
+    if m:
+        candidates.append(m.group(1).lower())
+    head = raw[:1024].decode("ascii", errors="ignore")
+    m2 = re.search(r'encoding=["\']([A-Za-z0-9_\-]+)["\']', head, flags=re.I)
+    if m2:
+        candidates.append(m2.group(1).lower())
+    candidates.extend(["utf-8", "cp949", "euc-kr"])
+
+    seen: set[str] = set()
+    for enc in candidates:
+        if enc in seen:
+            continue
+        seen.add(enc)
+        try:
+            return raw.decode(enc)
+        except (LookupError, UnicodeDecodeError):
+            continue
+    return raw.decode("utf-8", errors="replace")
+
+
+def http_get_text(url: str, referer: str, timeout: int = REQUEST_TIMEOUT) -> str:
+    headers = dict(BROWSER_HEADERS)
+    headers["Referer"] = referer
+    req = urllib.request.Request(url, headers=headers)
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            raw = resp.read()
+            ctype = resp.headers.get("Content-Type", "")
+            return decode_bytes(raw, ctype)
+    except urllib.error.URLError as exc:
+        if isinstance(exc.reason, ssl.SSLError):
+            ctx = ssl.create_default_context()
+            ctx.check_hostname = False
+            ctx.verify_mode = ssl.CERT_NONE
+            with urllib.request.urlopen(req, timeout=timeout, context=ctx) as resp:
+                raw = resp.read()
+                ctype = resp.headers.get("Content-Type", "")
+                return decode_bytes(raw, ctype)
+        raise
+
+
+def sanitize_xml(text: str) -> str:
+    text = re.sub(r"[\x00-\x08\x0B\x0C\x0E-\x1F]", "", text)
+    text = re.sub(r"&(?!amp;|lt;|gt;|quot;|apos;|#\d+;|#x[0-9a-fA-F]+;)", "&amp;", text)
+    return text.lstrip("\ufeff \t\r\n")
+
+
+def parse_rss_items(xml_text: str, source_name: str, base_url: str) -> list[dict]:
+    items: list[dict] = []
+    seen_urls: set[str] = set()
+
+    def add_item(
+        title_raw: str,
+        link_raw: str,
+        pub_raw: str | None,
+        cat_raw: str | None,
+        desc_raw: str | None,
+    ) -> None:
+        title = clean_text(title_raw)
+        link = html.unescape((link_raw or "").strip())
+        if not title or not link:
+            return
+        link = urllib.parse.urljoin(base_url, link)
+        if link in seen_urls:
+            return
+        seen_urls.add(link)
+        desc = clean_text(desc_raw)
         regions = detect_regions(title, desc)
         items.append(
             {
@@ -119,77 +303,242 @@ def fetch_rss_feed(source_name: str, rss_url: str) -> list[dict]:
                 "url": link,
                 "title": title,
                 "published": parse_pubdate(pub_raw),
-                "category": normalize_category(cat_raw),
+                "category": normalize_category(clean_text(cat_raw), title),
                 "jinju": "진주시" in regions,
                 "regions": regions,
             }
         )
-    print(f"[INFO] RSS ({source_name}) parsed {len(items)} items")
+
+    cleaned = sanitize_xml(xml_text)
+    parsed_ok = False
+    try:
+        root = ET.fromstring(cleaned)
+        for item in root.findall(".//item"):
+            add_item(
+                item.findtext("title") or "",
+                item.findtext("link") or "",
+                item.findtext("pubDate") or item.findtext("{http://purl.org/dc/elements/1.1/}date"),
+                item.findtext("category"),
+                item.findtext("description"),
+            )
+            if len(items) >= MAX_ITEMS_PER_SOURCE:
+                break
+        parsed_ok = True
+    except ET.ParseError:
+        parsed_ok = False
+
+    if not parsed_ok or not items:
+        for block in re.findall(r"<item\b[^>]*>(.*?)</item>", xml_text, flags=re.S | re.I):
+            def tag(name: str) -> str:
+                m = re.search(rf"<{name}\b[^>]*>(.*?)</{name}>", block, flags=re.S | re.I)
+                return m.group(1) if m else ""
+
+            add_item(
+                tag("title"),
+                tag("link"),
+                tag("pubDate") or tag("dc:date"),
+                tag("category"),
+                tag("description"),
+            )
+            if len(items) >= MAX_ITEMS_PER_SOURCE:
+                break
+
     return items
 
 
-def main() -> None:
-    if DATA_FILE.exists():
-        data = json.loads(DATA_FILE.read_text(encoding="utf-8"))
-    else:
-        data = {"updatedAt": "", "refreshIntervalMinutes": 30, "dates": [], "sources": [], "articles": []}
-
-    existing_articles: list[dict] = data.get("articles") or []
-    by_url: dict[str, dict] = {a["url"]: a for a in existing_articles if a.get("url")}
-    added = 0
-
-    sources_by_name: dict[str, dict] = {s["name"]: s for s in (data.get("sources") or []) if s.get("name")}
+def parse_html_list(html_text: str, source_name: str, base_url: str, href_pattern: str) -> list[dict]:
+    items: list[dict] = []
+    seen_urls: set[str] = set()
+    link_re = re.compile(
+        rf'<a\b[^>]*href=["\']([^"\']*{href_pattern}[^"\']*)["\'][^>]*>(.*?)</a>',
+        flags=re.S | re.I,
+    )
     now_iso = dt.datetime.now(KST).isoformat(timespec="seconds")
 
-    # 1. Try public API source
-    try:
-        api_articles, api_sources = fetch_api_news()
-        for src in api_sources:
-            if src.get("name"):
-                sources_by_name[src["name"]] = src
-        for art in api_articles:
-            url = (art.get("url") or "").strip()
-            if not url or url in by_url:
-                continue
-            by_url[url] = art
-            added += 1
-    except Exception as exc:
-        print(f"[WARN] API fetch skipped ({exc})")
+    for m in link_re.finditer(html_text):
+        href = html.unescape(m.group(1).strip())
+        title = clean_text(m.group(2))
+        if len(title) < 6 or title in ("전체기사", "더보기", "기사보기", "이전", "다음"):
+            continue
+        link = urllib.parse.urljoin(base_url, href)
+        if link in seen_urls:
+            continue
+        seen_urls.add(link)
 
-    # 2. Try RSS feeds
-    for name, rss_url, site_url in RSS_FEEDS:
+        snippet = html_text[m.start() : min(len(html_text), m.end() + 400)]
+        pub_iso = now_iso
+        for pat in DATE_PATTERNS:
+            dm = pat.search(clean_text(snippet))
+            if dm:
+                pub_iso = parse_pubdate(dm.group(0))
+                break
+
+        regions = detect_regions(title, "")
+        items.append(
+            {
+                "id": make_id(link),
+                "source": source_name,
+                "url": link,
+                "title": title,
+                "published": pub_iso,
+                "category": normalize_category("", title),
+                "jinju": "진주시" in regions,
+                "regions": regions,
+            }
+        )
+        if len(items) >= MAX_ITEMS_PER_SOURCE:
+            break
+
+    return items
+
+
+def fetch_newspaper(
+    name: str,
+    site_url: str,
+    rss_urls: list[str],
+    html_list_urls: list[str],
+    href_pattern: str,
+) -> tuple[list[dict], str, str]:
+    errors: list[str] = []
+
+    for rss_url in rss_urls:
         try:
-            items = fetch_rss_feed(name, rss_url)
+            body = http_get_text(rss_url, referer=site_url)
+            if "<item" not in body.lower():
+                errors.append(f"RSS {rss_url}: no <item> tags")
+                continue
+            items = parse_rss_items(body, name, site_url)
+            if items:
+                return items, "rss", f"공개 RSS에서 최근 기사 {len(items)}건을 확인했습니다."
+            errors.append(f"RSS {rss_url}: parsed 0 items")
+        except urllib.error.HTTPError as exc:
+            errors.append(f"RSS {rss_url}: HTTP {exc.code} {exc.reason}")
+        except Exception as exc:
+            errors.append(f"RSS {rss_url}: {type(exc).__name__}: {exc}")
+
+    for list_url in html_list_urls:
+        try:
+            body = http_get_text(list_url, referer=site_url)
+            items = parse_html_list(body, name, site_url, href_pattern)
+            if items:
+                return items, "html", f"공개 기사 목록에서 최근 기사 {len(items)}건을 확인했습니다."
+            errors.append(f"HTML {list_url}: parsed 0 items")
+        except urllib.error.HTTPError as exc:
+            errors.append(f"HTML {list_url}: HTTP {exc.code} {exc.reason}")
+        except Exception as exc:
+            errors.append(f"HTML {list_url}: {type(exc).__name__}: {exc}")
+
+    return [], "error", " | ".join(errors) if errors else "No data returned"
+
+
+def load_existing_data() -> dict:
+    if DATA_FILE.exists():
+        try:
+            loaded = json.loads(DATA_FILE.read_text(encoding="utf-8"))
+            if isinstance(loaded, dict):
+                return loaded
+        except Exception as exc:
+            print(f"[WARN] Failed to read existing {DATA_FILE}: {exc}")
+    return {
+        "updatedAt": "",
+        "refreshIntervalMinutes": REFRESH_INTERVAL_MINUTES,
+        "dates": [],
+        "sources": [],
+        "articles": [],
+    }
+
+
+def main() -> int:
+    data = load_existing_data()
+    existing_articles: list[dict] = data.get("articles") or []
+    by_url: dict[str, dict] = {a["url"]: a for a in existing_articles if a.get("url")}
+    sources_by_name: dict[str, dict] = {
+        s["name"]: s for s in (data.get("sources") or []) if s.get("name")
+    }
+
+    now_iso = dt.datetime.now(KST).isoformat(timespec="seconds")
+    total_fetched = 0
+    total_added = 0
+    succeeded_sources = 0
+
+    print(f"[START] Fetching {len(NEWSPAPERS)} Gyeongnam newspapers at {now_iso}")
+    print("-" * 72)
+
+    for name, site_url, rss_urls, html_list_urls, href_pattern in NEWSPAPERS:
+        items, mode, detail = fetch_newspaper(name, site_url, rss_urls, html_list_urls, href_pattern)
+        prev_src = sources_by_name.get(name, {})
+
+        if items:
+            succeeded_sources += 1
+            total_fetched += len(items)
+            added_here = 0
+            for art in items:
+                url = art["url"]
+                if url not in by_url:
+                    by_url[url] = art
+                    added_here += 1
+            total_added += added_here
             sources_by_name[name] = {
                 "name": name,
                 "url": site_url,
                 "status": "partial",
-                "detail": f"RSS 피드에서 최근 기사 {len(items)}건을 확인했습니다.",
+                "detail": detail,
                 "checked": now_iso,
                 "lastSuccess": now_iso,
                 "completeDate": None,
             }
-            for art in items:
-                url = art["url"]
-                if url in by_url:
-                    continue
-                by_url[url] = art
-                added += 1
-        except Exception as exc:
-            print(f"[WARN] RSS fetch skipped for {name} ({exc})")
+            print(f"[OK]   {name:<8} | mode={mode:<4} | fetched={len(items):>2} | new={added_here:>2} | {detail}")
+        else:
+            sources_by_name[name] = {
+                "name": name,
+                "url": site_url,
+                "status": prev_src.get("status", "error"),
+                "detail": prev_src.get("detail") or f"수집 실패: {detail[:180]}",
+                "checked": now_iso,
+                "lastSuccess": prev_src.get("lastSuccess"),
+                "completeDate": prev_src.get("completeDate"),
+            }
+            print(f"[FAIL] {name:<8} | fetched= 0 | {detail}")
 
-    merged = sorted(by_url.values(), key=lambda a: str(a.get("published") or ""), reverse=True)
-    dates = sorted({str(a.get("published") or "")[:10] for a in merged if len(str(a.get("published") or "")) >= 10}, reverse=True)
+    print("-" * 72)
+    print(
+        f"[SUMMARY] Sources OK: {succeeded_sources}/{len(NEWSPAPERS)} | "
+        f"Total fetched this run: {total_fetched} | Newly added: {total_added} | "
+        f"Existing stored: {len(existing_articles)}"
+    )
+
+    if total_fetched == 0:
+        print("[GUARD] Total fetched articles == 0. Leaving data/news.json untouched.")
+        return 0
+
+    merged = sorted(
+        by_url.values(),
+        key=lambda a: str(a.get("published") or ""),
+        reverse=True,
+    )
+    dates = sorted(
+        {
+            str(a.get("published") or "")[:10]
+            for a in merged
+            if re.match(r"^\d{4}-\d{2}-\d{2}", str(a.get("published") or ""))
+        },
+        reverse=True,
+    )
 
     data["updatedAt"] = now_iso
+    data["refreshIntervalMinutes"] = REFRESH_INTERVAL_MINUTES
     data["dates"] = dates
-    data["sources"] = list(sources_by_name.values())
+    data["sources"] = [sources_by_name[name] for name, *_ in NEWSPAPERS if name in sources_by_name]
     data["articles"] = merged
 
     DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
-    DATA_FILE.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"[DONE] Added {added} new articles. Total stored: {len(merged)} across {len(dates)} dates.")
+    DATA_FILE.write_text(
+        json.dumps(data, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+    print(f"[DONE] Saved {len(merged)} articles across {len(dates)} dates to {DATA_FILE}")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
