@@ -2804,7 +2804,9 @@
         if (e.target.closest("#empty-reset-btn")) {
           resetFilters();
         } else if (e.target.closest("#empty-go-today-btn")) {
-          state.selectedDate = INITIAL_SNAPSHOT.date;
+                    state.selectedDate = getLatestDate();
+
+
           state.page = 1;
           renderAll();
         }
