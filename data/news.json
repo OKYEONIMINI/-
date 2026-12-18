@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T13:39:09+09:00",
+  "updatedAt": "2026-12-18T15:40:52+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
     "2026-12-18",
@@ -56,8 +56,8 @@
       "url": "https://www.todayscs.com/",
       "status": "partial",
       "detail": "공개 RSS에서 최근 기사 50건을 확인했습니다.",
-      "checked": "2026-12-18T13:39:09+09:00",
-      "lastSuccess": "2026-12-18T13:39:09+09:00",
+      "checked": "2026-12-18T15:40:52+09:00",
+      "lastSuccess": "2026-12-18T15:40:52+09:00",
       "completeDate": null
     },
     {
@@ -65,8 +65,8 @@
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
       "detail": "공개 RSS에서 최근 기사 50건을 확인했습니다.",
-      "checked": "2026-12-18T13:39:09+09:00",
-      "lastSuccess": "2026-12-18T13:39:09+09:00",
+      "checked": "2026-12-18T15:40:52+09:00",
+      "lastSuccess": "2026-12-18T15:40:52+09:00",
       "completeDate": null
     },
     {
@@ -74,8 +74,8 @@
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
       "detail": "Google 뉴스 검색 RSS(5개 쿼리 병합)에서 164건을 확인했습니다.",
-      "checked": "2026-12-18T13:39:09+09:00",
-      "lastSuccess": "2026-12-18T13:39:09+09:00",
+      "checked": "2026-12-18T15:40:52+09:00",
+      "lastSuccess": "2026-12-18T15:40:52+09:00",
       "completeDate": null
     },
     {
@@ -83,8 +83,8 @@
       "url": "http://www.gndomin.com/",
       "status": "partial",
       "detail": "공개 RSS에서 최근 기사 50건을 확인했습니다.",
-      "checked": "2026-12-18T13:39:09+09:00",
-      "lastSuccess": "2026-12-18T13:39:09+09:00",
+      "checked": "2026-12-18T15:40:52+09:00",
+      "lastSuccess": "2026-12-18T15:40:52+09:00",
       "completeDate": null
     },
     {
@@ -92,8 +92,8 @@
       "url": "https://www.newsgn.com/",
       "status": "partial",
       "detail": "공개 RSS에서 최근 기사 50건을 확인했습니다.",
-      "checked": "2026-12-18T13:39:09+09:00",
-      "lastSuccess": "2026-12-18T13:39:09+09:00",
+      "checked": "2026-12-18T15:40:52+09:00",
+      "lastSuccess": "2026-12-18T15:40:52+09:00",
       "completeDate": null
     },
     {
@@ -101,8 +101,8 @@
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
       "detail": "공개 RSS에서 최근 기사 50건을 확인했습니다.",
-      "checked": "2026-12-18T13:39:09+09:00",
-      "lastSuccess": "2026-12-18T13:39:09+09:00",
+      "checked": "2026-12-18T15:40:52+09:00",
+      "lastSuccess": "2026-12-18T15:40:52+09:00",
       "completeDate": null
     },
     {
@@ -110,8 +110,8 @@
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
       "detail": "공개 RSS에서 최근 기사 50건을 확인했습니다.",
-      "checked": "2026-12-18T13:39:09+09:00",
-      "lastSuccess": "2026-12-18T13:39:09+09:00",
+      "checked": "2026-12-18T15:40:52+09:00",
+      "lastSuccess": "2026-12-18T15:40:52+09:00",
       "completeDate": null
     },
     {
@@ -119,12 +119,34 @@
       "url": "https://www.idomin.com/",
       "status": "partial",
       "detail": "공개 RSS에서 최근 기사 50건을 확인했습니다.",
-      "checked": "2026-12-18T13:39:09+09:00",
-      "lastSuccess": "2026-12-18T13:39:09+09:00",
+      "checked": "2026-12-18T15:40:52+09:00",
+      "lastSuccess": "2026-12-18T15:40:52+09:00",
       "completeDate": null
     }
   ],
   "articles": [
+    {
+      "id": "276b655e28451c75583b",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2022553",
+      "title": "아라가야 정치·문화 중심지 경남 함안, 여섯번째 '고도' 된다",
+      "published": "2026-12-18T15:16:32+09:00",
+      "category": "정치",
+      "jinju": false,
+      "regions": [
+        "함안군"
+      ]
+    },
+    {
+      "id": "a1e52babe97cc91727eb",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBelhZay1odjZWalJ2RFVtTU1IV3MzVS1Db25wa09wSy1yN2Q4SHZ2X0ZuU0lJdnVVMVVuU1h0VjQ2cDExVHhrWTFmVTN0YU81RjdWQ1h2MkNaUQ?oc=5",
+      "title": "경남농협 인사 - 경남신문",
+      "published": "2026-12-18T15:12:34+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": []
+    },
     {
       "id": "0b3d42841ed59b7f5bd2",
       "source": "경남일보",
@@ -900,6 +922,19 @@
       ]
     },
     {
+      "id": "bb63975d6257dc48052c",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE43QWVIYUVJNHQwOXYzT0VodG5fUlEwVzZGNS1NcDZqdDVpdUx6Q2JNNVh0S0Y1Y1lHdTBRQnBmUzBEOVByQk9HODk4NTJRbUptOERtVGFUc2UtX190WDBfcTh0SUdwNHBEcGVN?oc=5",
+      "title": "함안 흡연·통영 고위험음주율 ‘전국 상위’ - 경남신문",
+      "published": "2026-12-17T20:38:40+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "통영시",
+        "함안군"
+      ]
+    },
+    {
       "id": "f3a3128dff67d9f42c7a",
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85UjVqUlpsQXJ3Ml9NUWVHdHBrdHFZLTdaOFJQN0NLZGFwWGdTazVGQzFzUzlubGNEUFZ3WjNmT0JvbEFFRFcxenRqUDY0WVpZTE9md00zenFIeWxsVmhNV01qWWVGWF9lZ1Y0?oc=5",
@@ -1337,6 +1372,18 @@
       ]
     },
     {
+      "id": "982ce10b9376dae348ad",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vc21XRWtxbDZabjdaTEVPeV92bm1ZTnJQYkZ4VnZrYi01VmxjYll2Y1k3WDJKQmpBZVQ4VDdtcVRvdmV3clZpUGpnZ05iYkhrd1VXTlo2VmttVHVQVXhrY1gzZHRHblNJVXlF?oc=5",
+      "title": "민주당 경남도당, 창원시의원 제명 - 경남신문",
+      "published": "2026-12-17T18:25:08+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "창원시"
+      ]
+    },
+    {
       "id": "ec3cda7e3ed9ac889084",
       "source": "경남도민일보",
       "url": "https://www.idomin.com/news/articleView.html?idxno=2022545",
@@ -1521,6 +1568,26 @@
       "regions": []
     },
     {
+      "id": "a793e91e72fe306bdc19",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1PNDJvd0c0aU5pelNtdmRlLUcxY1VOZU1TekNETDBpTWNmMjBrZy15UzItZ1NGdUdGU3puR2pBTFd2RGYyXzZqY0FIbmg5a2w3WEJkWEJ4QVItWXhwN2hfdG5ud1VMaXJYc0Vn?oc=5",
+      "title": "진주교육대, 초등돌봄 우수 ‘교육부장관 표창’ - 경남신문",
+      "published": "2026-12-17T18:22:16+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "b0033de69286d6acd7ab",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9vd0J3bDhSd2NpWTJMWnZfYzVUTEtwOWFXYWVNN21fM0lSWmk3dTE1YVZNV3JFYUo4MHRZSjVCQUVGWThfV2c4ZXRTZ3Z6SG4xZnVUNXRKb3JHdkdFN0Z3Q2RiSUdQRlNjclRj?oc=5",
+      "title": "대한불교조계종, 제16대 종정에 대원스님 - 경남신문",
+      "published": "2026-12-17T18:22:15+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "bd5f04ab3ed1d88d1fc3",
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2ZmRNbmFWaHlFNVlOajdpUkF5NGdGa09tRGU1cXNidmhZd2tST0VzVGdsY1g3WXVxaG11azMxT25zNl9Gc3BwTlJnYkU4LTVyam1NZFJJS19Idw?oc=5",
@@ -1567,6 +1634,18 @@
       ]
     },
     {
+      "id": "297c5506af1dc086b198",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KZUZRbkZ5Tm92RFF3dmJkRVczazlkQWtzU2dpUDNSYWY5d2Znd1Y5cmpzeXVuSWpNQ3dLUFRwTmRiRTgwNHNsUDBUSnJ1WFBwVlN6Zk1HcThQT1lYZ01hdWNnYllYYjNYVXFV?oc=5",
+      "title": "통영 환경자원화센터 위탁 운영사, 행복펀드에 2000만원 - 경남신문",
+      "published": "2026-12-17T18:22:01+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "통영시"
+      ]
+    },
+    {
       "id": "d8dc806fe41c475cc25b",
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00WXJDQWlxYkV6Q0RZTk9Va0hxZGFWcmhoV25Wc2p6QzdoMGp6aTNsWnUxTDdWOWVVU3ZZMGlQSHp3bmhIYXNrcVJwX0FVYWpQOWpMWUVwajRDUQ?oc=5",
@@ -1582,6 +1661,18 @@
       "id": "e50ad8d0657cc3c07a75",
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VX2l0UTdqZFhSLXhYYy1DR3ZydjhjOXZBdER1WV9lalFQaDFJOWdJV0FERHNDMHB3a3ZLV2FYYlhWNDNBUFBVUDR5WFFoU3NmN2ZBNERRSHg?oc=5",
+      "title": "김해서부경찰서, 다문화·체류 외국인 가정에 방한용품 - 경남신문",
+      "published": "2026-12-17T18:22:00+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": [
+        "김해시"
+      ]
+    },
+    {
+      "id": "7809eadd71dec3135cb4",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYOEF6MENiZkpKSTI2M2tBd09pUTdJdmlnM1RPV1l4LVg3WUE4SnZuZGcxeHVlWEtLcnVkcjlCRlFNU2VYRDRJTTZUakpmZ0JqbnV6dHYteWFoLXZFcTI3M2F0ejc2TUY2X0dv?oc=5",
       "title": "김해서부경찰서, 다문화·체류 외국인 가정에 방한용품 - 경남신문",
       "published": "2026-12-17T18:22:00+09:00",
       "category": "사회",
@@ -1618,6 +1709,16 @@
       "id": "a03104fa5977ce6e91fe",
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JVVRiSTNwY1lKOXRCdGRIbG91Vl9HX3dfWmduYlFIZmpvcnJJbzQyNGZ6M3pjbFJsMHNvR0dNV2lyVDFjeElZZjY5RC1WdFp3U25LVU1DXzFadw?oc=5",
+      "title": "대한한돈협회 거창지부, 군장학회에 400만원 - 경남신문",
+      "published": "2026-12-17T18:21:54+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "51696aa6f0125b4e5cd4",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOclplRlMxOVRpUFF0Y1lFS040ektiRDhyVmI1aDFwRklFVXJxajBkNmdGMGxSdzViNEktbXh6RjFZMUdkOGJyWFpvUmFKZmh6R3JMR1RDVHNLWFYwUGtfWE13QkNCTmNNVTRJ?oc=5",
       "title": "대한한돈협회 거창지부, 군장학회에 400만원 - 경남신문",
       "published": "2026-12-17T18:21:54+09:00",
       "category": "지역",
@@ -3296,6 +3397,16 @@
       ]
     },
     {
+      "id": "9cd5881cad47d8fc4234",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FRlpjY25sSGxkeUVGdjVJRjBNUlBMOFNPSTc2VHNnQ1pqeE5hbUJfaE5oUklzQ19BU0RYQXNMWUstZVBzZ0l1emV4YzktN2lDWG1QN1BIWm5wUQ?oc=5",
+      "title": "진해신항고 이달말 준공…27년 3월 개교 - 경남신문",
+      "published": "2026-12-17T16:31:11+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "97577c090de0e0878ef9",
       "source": "경남도민일보",
       "url": "https://www.idomin.com/news/articleView.html?idxno=2022512",
@@ -4159,6 +4270,18 @@
       ]
     },
     {
+      "id": "421f6217d4e8b1694e0b",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uaUg1UlJNWDBNV2xUQUZtYm16aTc4eGw0ckhISURjdlV2NkgtVjRTVjFOT2tkd0xiRjQwZ29rUGRTYW5MTXI3eHdQOVdrUWhDSUQ0ZGIwTFlPTklfV2FkRk5wMjU0em94UEFN?oc=5",
+      "title": "함안군보건소, 경남 건강증진사업 최우수기관상 수상 - 경남신문",
+      "published": "2026-12-17T11:15:26+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "함안군"
+      ]
+    },
+    {
       "id": "0fff9ef0b147df6c41e3",
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DUVp2dTFNRV81alhCRV9qZGhsOE13MEJXa1JJN0k3RlR5TklzazVwOEMxNElxc0NROUR4RzlfM2p1UzhJanpHTG0tRHZtb3p6WHVLTHlVWTlERWtBRnZoR3VSVFdaQWVnZWt3?oc=5",
@@ -4635,6 +4758,18 @@
       "id": "014778b8b8c402ac6713",
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13UTB6aklKMXN0M21vMmdJMElwV1pjUGx3eGZuWjJkVjlHZ0RDSHZucTFmV24tUkxFSzltT2xIME1TX24yU2w4Z0JTMm12SFFjbnRIYXloclFvdw?oc=5",
+      "title": "김해시·경남하키협회 ‘경남하키인의 밤’ - 경남신문",
+      "published": "2026-12-16T18:12:27+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "김해시"
+      ]
+    },
+    {
+      "id": "8678f7d4d5b43dbb2fdf",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9IakFsVGhwWUZMM0h5V2h6UUxFNzJrZmtRN3NqNm9KeVRTM3I2TDR1SnJBLVYweEVjOHpoOUREVmNBZWZaNHkwNHQySjJRaEZjSkx6XzVjRkRUZm1qcWRQLXI3RHc1dUVsTnBj?oc=5",
       "title": "김해시·경남하키협회 ‘경남하키인의 밤’ - 경남신문",
       "published": "2026-12-16T18:12:27+09:00",
       "category": "지역",
@@ -6067,6 +6202,16 @@
       "id": "1dea2bacfe3409eb23ab",
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVU3FoWlBFc0wxV0gzZUxIWFVuUkk1M1VqWnFNTExKcVdYYUNUanFxdWFSZDBvc3FKcndoOTdIR0VpdC1lY2NySUQyRTFEby10QzZCcnVsX3hqZw?oc=5",
+      "title": "경남대 최고위과정, 신창환 고려대 교수 초청 특강 - 경남신문",
+      "published": "2026-12-15T17:50:35+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "cd8f09c4a5990cffd69e",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxUUF3cjZjM2UwSnVGVFc4a0tvWi1taHZiYXlOc3NwMTZVclQxOEw5cm5LVGxKT3pSWGZyTjgxLUVWRTA3Yy1NbThDbTVvMU9wc3lTckVkYkVITEN6TnZFTGtLM1pfdnY3czZJ?oc=5",
       "title": "경남대 최고위과정, 신창환 고려대 교수 초청 특강 - 경남신문",
       "published": "2026-12-15T17:50:35+09:00",
       "category": "미분류",
