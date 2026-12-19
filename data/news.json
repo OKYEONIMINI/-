@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:30:31+09:00",
+  "updatedAt": "2026-12-19T19:23:41+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
     "2026-12-19",
@@ -59,18 +59,18 @@
       "name": "투데이서경",
       "url": "https://www.todayscs.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 236건 병합 (중복 제거 후 95건)",
-      "checked": "2026-12-19T17:30:31+09:00",
-      "lastSuccess": "2026-12-19T17:30:31+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 238건 병합 (중복 제거 후 93건)",
+      "checked": "2026-12-19T19:23:41+09:00",
+      "lastSuccess": "2026-12-19T19:23:41+09:00",
       "completeDate": null
     },
     {
       "name": "경남일보",
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 233건)",
-      "checked": "2026-12-19T17:30:31+09:00",
-      "lastSuccess": "2026-12-19T17:30:31+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 231건)",
+      "checked": "2026-12-19T19:23:41+09:00",
+      "lastSuccess": "2026-12-19T19:23:41+09:00",
       "completeDate": null
     },
     {
@@ -78,35 +78,35 @@
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
       "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 257건)",
-      "checked": "2026-12-19T17:30:31+09:00",
-      "lastSuccess": "2026-12-19T17:30:31+09:00",
+      "checked": "2026-12-19T19:23:41+09:00",
+      "lastSuccess": "2026-12-19T19:23:41+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민신문",
       "url": "http://www.gndomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 243건)",
-      "checked": "2026-12-19T17:30:31+09:00",
-      "lastSuccess": "2026-12-19T17:30:31+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 244건)",
+      "checked": "2026-12-19T19:23:41+09:00",
+      "lastSuccess": "2026-12-19T19:23:41+09:00",
       "completeDate": null
     },
     {
       "name": "뉴스경남",
       "url": "https://www.newsgn.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 318건 병합 (중복 제거 후 210건)",
-      "checked": "2026-12-19T17:30:31+09:00",
-      "lastSuccess": "2026-12-19T17:30:31+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 318건 병합 (중복 제거 후 207건)",
+      "checked": "2026-12-19T19:23:41+09:00",
+      "lastSuccess": "2026-12-19T19:23:41+09:00",
       "completeDate": null
     },
     {
       "name": "경남미디어",
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 245건 병합 (중복 제거 후 68건)",
-      "checked": "2026-12-19T17:30:31+09:00",
-      "lastSuccess": "2026-12-19T17:30:31+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 244건 병합 (중복 제거 후 67건)",
+      "checked": "2026-12-19T19:23:41+09:00",
+      "lastSuccess": "2026-12-19T19:23:41+09:00",
       "completeDate": null
     },
     {
@@ -114,21 +114,33 @@
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 320건 병합 (중복 제거 후 227건)",
-      "checked": "2026-12-19T17:30:31+09:00",
-      "lastSuccess": "2026-12-19T17:30:31+09:00",
+      "checked": "2026-12-19T19:23:41+09:00",
+      "lastSuccess": "2026-12-19T19:23:41+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민일보",
       "url": "https://www.idomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 346건 병합 (중복 제거 후 274건)",
-      "checked": "2026-12-19T17:30:31+09:00",
-      "lastSuccess": "2026-12-19T17:30:31+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 346건 병합 (중복 제거 후 272건)",
+      "checked": "2026-12-19T19:23:41+09:00",
+      "lastSuccess": "2026-12-19T19:23:41+09:00",
       "completeDate": null
     }
   ],
   "articles": [
+    {
+      "id": "cf9eec1479efb0271480",
+      "source": "뉴스경남",
+      "url": "https://www.newsgn.com/news/articleView.html?idxno=592890",
+      "title": "함안 아라가야, 경남 첫 법정 고도지정 확정... 국내 여섯 번째",
+      "published": "2026-12-19T19:07:29+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "함안군"
+      ]
+    },
     {
       "id": "22ea246bdb8cddd605a1",
       "source": "경남도민일보",
@@ -682,6 +694,16 @@
       "regions": [
         "양산시"
       ]
+    },
+    {
+      "id": "cfae86bd420aa0858b8b",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCWmFSLUhfWGFJWVg0ZzZSM0szY241dkdpd3FqQnlmekJrVFk4VFlnZW92b3ptN0o2Ymd4M2FhYkRvUGdJelJjc3pOVC1tSkxXbnVpaTZrem03WGxEWnhna0NFR183dFBVRFZN?oc=5",
+      "title": "김오영의원 \"도시계획도로 전면 재검토\"",
+      "published": "2026-12-19T10:41:25+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
     },
     {
       "id": "2887badbf6bf8a667220",
@@ -6649,6 +6671,18 @@
       "regions": []
     },
     {
+      "id": "4bb2c466574c7bc1f4cf",
+      "source": "경남도민일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsaXNHOHZsYlZpbWtkTXpCZ1NtOW1Fa3Rha3pQTHZPRXZmRVRVaGRJU2lKNURseGhUWUtYTmVSTkNDUkRTN1VwU1RfdlZxMkFLcjk0ckJoRWxCeGE3dVdoTEhBMGI3NFBaX1E?oc=5",
+      "title": "진주시 ‘주거복지대상’ 국토부장관상",
+      "published": "2026-12-17T14:29:16+09:00",
+      "category": "지역",
+      "jinju": true,
+      "regions": [
+        "진주시"
+      ]
+    },
+    {
       "id": "5dfa68d53f65417e1bd7",
       "source": "경남미디어",
       "url": "https://www.mediagn.co.kr/news/articleView.html?idxno=31817",
@@ -11718,6 +11752,16 @@
       "regions": []
     },
     {
+      "id": "89cced5f88d305ab8aa7",
+      "source": "뉴스경남",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xY0dleGpvQmNyWE4tekRIMFNCRmlwUnNaczBuQVN6Wl9RM19qd0FVdmthdjBJeC1GcGZGeGlhTWlwSmxFYkFPTWExTXl4RnNpSTVIeEs5NDJIOTVfWW9oTTRHUF9aM1pM?oc=5",
+      "title": "경상국립대 박정준, 과학기술전문사관 제13기 학사 후보생 선발",
+      "published": "2026-12-16T11:52:00+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "654c0d32b4f845823c44",
       "source": "뉴스경남",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBWHV2WGJ3QWlEaHNxZ1c1VlVxODdfa3BXbmMzR1JfN0lvTzBabFFRQWczRE5PMktQZGJJSGdfZ2hDeDJwWXBod0ZxbWNTTkZ1Y1pocm4zbVdqU0hKN1JuWlFISlFNU2k4?oc=5",
@@ -16674,6 +16718,16 @@
       ]
     },
     {
+      "id": "8056512d5d5e0bd26ee1",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxcm5rUjdkWkRsX1NOLVdkZUx6c3ZWb1I4bTBhR3RoNUtQOHJUb3VSNjRrb0JzLU1hQUplUURETlRPekpWdVc5VlE0NmxKWWdPZHJsNHJhQ0V6bFNXWkUyQXVUZmVWOVkxd2dqZjk1cjhYcFU?oc=5",
+      "title": "‘美 순방’ 이 대통령 한준호 임명 강행",
+      "published": "2026-12-14T20:28:54+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "bdf0f5f98346e8e2ef76",
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1veUF0dzIzQ1Q0NUdYV0tKUGJrc3JxOVlLOGdxR0ZONHFpRmRESFlaNGF6S05VTU14aGo5cUNjX2RmSlRQWWxLMDQ2Z01vbW9YX0ItMWFGaWFoc29FY2plRldvaGhfMUI5VzB3?oc=5",
@@ -19779,6 +19833,18 @@
       ]
     },
     {
+      "id": "231f6a6800fd0a328740",
+      "source": "경남매일",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Cc3VvT3A5WkNhcVNIenhNcURQRDlnXzh6aXFSd0JvMEJiTEhpSlZWRm84Qmp1RTZ5MFlVTHo2S2lBaERZVUdxSEtkSTNsOFN1RklFcEN2dnBzME9LajFtQ3ZrOGM1MWY0d0E?oc=5",
+      "title": "거창 아시아1인극제, 전통예술 새 무대 연다",
+      "published": "2026-12-13T21:08:31+09:00",
+      "category": "문화",
+      "jinju": false,
+      "regions": [
+        "거창군"
+      ]
+    },
+    {
       "id": "81b88be9a61c519dc3b0",
       "source": "경남매일",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Edi1fbWhvOWNKcnZJZUkzM3F3b1ZyOS11T19DNzY5YVdrWEZfenFNeEJGVjB1RkZWRjRJaHJfdFcwOFFHaXctX0ZQUWhpYWJxdTJMN1phUzU4dThMS2h3ZG9yNVJzN1VfbUE?oc=5",
@@ -20183,6 +20249,16 @@
       ]
     },
     {
+      "id": "092a602cff05a7281369",
+      "source": "경남일보",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFTEtZMkQyenFUb3NLUS1BdnphN0xiWXFSMDM2UDItOXJwYzBqM0xXV2FLV3dEcE5wd2FyNDBBV3B0cnJTTXd0a0VORE4zNjh5VUp3cUN2SXdUZ0htNjNTNFVKVjJQVW1pUUVv?oc=5",
+      "title": "경남도의회 교육청 예결특위, 내년 아이북 관련 25억 삭감",
+      "published": "2026-12-13T18:17:45+09:00",
+      "category": "정치",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "7c77428ebd5dedfe9f0d",
       "source": "경남일보",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fQ1JBMGVwX1ZxMV8yckdPN21VMDBxWEhRZzlFSEkxRlFGSEJWZ0FHRGx0aEtFOXJHMVlIcEJOaGVGQk9WdE1UbmtWS3FldkJDYVdVb25VRmxPdVNMUVp0cmhxYk5DajNYMEdr?oc=5",
@@ -20241,6 +20317,16 @@
       "regions": [
         "함안군"
       ]
+    },
+    {
+      "id": "6bf6cd3e612ed21f6293",
+      "source": "경남일보",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wUWpMdy1NWkprZ2ZqWnB6akNOTGk4U1lsellCZ2VIeFVDZGhEeWxKdDQwaUlYWXpPWW1rbnhaNVo0NnNiZkI5UEMwbXhfajdZRGwwZjhNdWJORTdYQzQ3VFZXa08xNVl3T0xB?oc=5",
+      "title": "한화오션 노조, 금속노조 탈퇴안 부결",
+      "published": "2026-12-13T18:15:26+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
     },
     {
       "id": "b2380cb7df6bde88968e",
@@ -20315,6 +20401,18 @@
       "category": "지역",
       "jinju": false,
       "regions": []
+    },
+    {
+      "id": "83911ddc4adc7016f407",
+      "source": "경남일보",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xS04xNU16YkU2ajBmT0N6c0dGOV82UjNSWG9xbHZHMFBWNEhfSF9WendVdV9VellyUVlEdHhxbERsSDZ5VE9ZR3VxcnNQeHd0V01IWWdVMlljYldDU2J6Znk2c0N3WE9jd3N3?oc=5",
+      "title": "산청군, 꿀벌 스마트 월동기술 전국 첫 실증",
+      "published": "2026-12-13T17:54:38+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "산청군"
+      ]
     },
     {
       "id": "de65f731d9de20c5de53",
@@ -20589,6 +20687,16 @@
       "title": "진주경찰서 하대지구대 2026년 하반기 베스트 지역경찰관서 선정",
       "published": "2026-12-13T17:24:37+09:00",
       "category": "사회",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "5a3340996852b46f8951",
+      "source": "경남도민신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pUkVjSUd1c3ZSTElFeTRCdXh2bWN0NDJBcHZDdGZXOGJFLWN0d2JGZUFEVG8zN0s5SXpJb3RnVkFWTk1rTE9PaUNmSmlneXBwYmFnU0dGemtxOVVxZy1BdEZqcnpLOTNL?oc=5",
+      "title": "창원경상국립대병원 2026년 응급의료기관 평가 A등급",
+      "published": "2026-12-13T17:24:35+09:00",
+      "category": "지역",
       "jinju": false,
       "regions": []
     },
@@ -21232,6 +21340,18 @@
       "category": "미분류",
       "jinju": false,
       "regions": []
+    },
+    {
+      "id": "72c21f7c469e20a9f048",
+      "source": "경남도민신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA5OVNBWmJod0hOSG00VGc0dkk3WU1pS0hVYkZnRGdXNjdTaDVyNmtBOFlqTU5adDFXUlRlVzNJUzdjb2J5ZGJSZjFqVkN3WVFtU2g3V3BMc1NwaDdHTVlQUkxJLTdJeWZh?oc=5",
+      "title": "‘대통령상 3관왕’ 진주시 미래도시 위상 드높이다",
+      "published": "2026-12-13T16:33:01+09:00",
+      "category": "지역",
+      "jinju": true,
+      "regions": [
+        "진주시"
+      ]
     },
     {
       "id": "fc1e5a8af338173f17ce",
@@ -22146,6 +22266,18 @@
       "regions": []
     },
     {
+      "id": "a275eeb579aacb85d802",
+      "source": "뉴스경남",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13LThtSnB3UmxBTktrb0JKVGd6ckJtOUtGUk1EQ1dIcVVjOTJoWnZBRm90RmlveHpDRWFZLTdCT0ZiN1ktZWhycHRJQVNfR0NKekkweWZoZ2lPN01rQkhmZVdncEoxd19X?oc=5",
+      "title": "사천시, 팔포그린웨이 도로개선사업 완료",
+      "published": "2026-12-13T10:33:00+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "사천시"
+      ]
+    },
+    {
       "id": "1118154a17207b7d7257",
       "source": "뉴스경남",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sdVZoaVZFNEllbE9sdllZaW5yZGdpVEptcDF2RkFDMy12eGVMdnFjZ2NxendZWGZYaEtaWHNWV1FkRHBQOXNUR1dTYVFmSGJRbTRNQTlOR0NiN18yMlRGS0xvZGFyTkNQ?oc=5",
@@ -22165,6 +22297,18 @@
       "jinju": false,
       "regions": [
         "창원시"
+      ]
+    },
+    {
+      "id": "6bdf00c6c62a52a3c736",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0tWFY0YWcyQlhEVlJtejZsYnBPNkNDMTUzQ2FDVk9Za2JpZHlqR1h3akRzRWRxaEVKNnUzeGZrcTNzeXd2dU9od2lPMWNkZmh6STY1MFpodWVpWnBNUU0zWE81THdmekVQSlRr?oc=5",
+      "title": "거제 로컬크리에이터 9개 팀, 지역자원 활용 사업성과 공유",
+      "published": "2026-12-13T10:04:03+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "거제시"
       ]
     },
     {
