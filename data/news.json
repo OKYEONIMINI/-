@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:22:51+09:00",
+  "updatedAt": "2026-12-20T07:21:46+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
     "2026-12-19",
@@ -59,72 +59,72 @@
       "name": "투데이서경",
       "url": "https://www.todayscs.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 262건 병합 (중복 제거 후 93건)",
-      "checked": "2026-12-20T05:22:51+09:00",
-      "lastSuccess": "2026-12-20T05:22:51+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 270건 병합 (중복 제거 후 93건)",
+      "checked": "2026-12-20T07:21:46+09:00",
+      "lastSuccess": "2026-12-20T07:21:46+09:00",
       "completeDate": null
     },
     {
       "name": "경남일보",
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 223건)",
-      "checked": "2026-12-20T05:22:51+09:00",
-      "lastSuccess": "2026-12-20T05:22:51+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 224건)",
+      "checked": "2026-12-20T07:21:46+09:00",
+      "lastSuccess": "2026-12-20T07:21:46+09:00",
       "completeDate": null
     },
     {
       "name": "경남신문",
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 250건)",
-      "checked": "2026-12-20T05:22:51+09:00",
-      "lastSuccess": "2026-12-20T05:22:51+09:00",
+      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 253건)",
+      "checked": "2026-12-20T07:21:46+09:00",
+      "lastSuccess": "2026-12-20T07:21:46+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민신문",
       "url": "http://www.gndomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 228건)",
-      "checked": "2026-12-20T05:22:51+09:00",
-      "lastSuccess": "2026-12-20T05:22:51+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 223건)",
+      "checked": "2026-12-20T07:21:46+09:00",
+      "lastSuccess": "2026-12-20T07:21:46+09:00",
       "completeDate": null
     },
     {
       "name": "뉴스경남",
       "url": "https://www.newsgn.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 319건 병합 (중복 제거 후 206건)",
-      "checked": "2026-12-20T05:22:51+09:00",
-      "lastSuccess": "2026-12-20T05:22:51+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 319건 병합 (중복 제거 후 209건)",
+      "checked": "2026-12-20T07:21:46+09:00",
+      "lastSuccess": "2026-12-20T07:21:46+09:00",
       "completeDate": null
     },
     {
       "name": "경남미디어",
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 260건 병합 (중복 제거 후 71건)",
-      "checked": "2026-12-20T05:22:51+09:00",
-      "lastSuccess": "2026-12-20T05:22:51+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 250건 병합 (중복 제거 후 71건)",
+      "checked": "2026-12-20T07:21:46+09:00",
+      "lastSuccess": "2026-12-20T07:21:46+09:00",
       "completeDate": null
     },
     {
       "name": "경남매일",
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 317건 병합 (중복 제거 후 220건)",
-      "checked": "2026-12-20T05:22:51+09:00",
-      "lastSuccess": "2026-12-20T05:22:51+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 318건 병합 (중복 제거 후 220건)",
+      "checked": "2026-12-20T07:21:46+09:00",
+      "lastSuccess": "2026-12-20T07:21:46+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민일보",
       "url": "https://www.idomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 341건 병합 (중복 제거 후 265건)",
-      "checked": "2026-12-20T05:22:51+09:00",
-      "lastSuccess": "2026-12-20T05:22:51+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 341건 병합 (중복 제거 후 264건)",
+      "checked": "2026-12-20T07:21:46+09:00",
+      "lastSuccess": "2026-12-20T07:21:46+09:00",
       "completeDate": null
     }
   ],
@@ -6297,6 +6297,16 @@
       ]
     },
     {
+      "id": "551c17d2aa782283524b",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1yNGY1S1RBSE0yUjQyRDU4WkpoRkQtejJwdE5zckVlWVBfOWRVUFJiVG1DcmFKUEtJemNzTHRPTmtteU5SR1pEMi1NZGtqTkRnYUhUUlVrVjRleDBIWm92SkNWTUJpbldwX20w?oc=5",
+      "title": "경남도, 국무총리에 우주항공·방산 ‘동남권 1호 메가특구’ 지정 건의",
+      "published": "2026-12-17T15:42:13+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "1f9674e094da4f0f6a9d",
       "source": "뉴스경남",
       "url": "https://www.newsgn.com/news/articleView.html?idxno=592866",
@@ -6349,6 +6359,18 @@
       "category": "미분류",
       "jinju": false,
       "regions": []
+    },
+    {
+      "id": "cc35c482ef5841450045",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZbWFDckZ1VHBNY0dPd3l0Q1ViWDZJSmVLRW5WNVZHVWdtb0tROXNiMkxqU04zRWs5LUQtczhWVXh4MjRlUEpZTzg2Yy1kR0hTY1VKLVBham5pb2ZwUFd4OUtZNWxRNEhZcVE?oc=5",
+      "title": "강효철 씨, 밀양시에 이웃돕기 성금 500만 원 기탁",
+      "published": "2026-12-17T15:24:02+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "밀양시"
+      ]
     },
     {
       "id": "5ac1591f8a487d10f1bb",
@@ -13660,6 +13682,16 @@
       "regions": []
     },
     {
+      "id": "98add7d4f9ac6f8d4b8a",
+      "source": "경남도민신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sWHFuNTRvSUh1N1pvdWJOUlNfOXR3UW41UFM2ZWp5QmlCUGdCVXlaaV82cEJkVlA4bDdsZ0F5dGJXQm1qY1RKeVIyZWlobUhsQkRMYjlWaG9rTFJGdEc0ZGd1dVp0OHRO?oc=5",
+      "title": "한화오션, 한전기술과 ‘바다 위 원전’ 띄운다",
+      "published": "2026-12-15T18:03:50+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "abbe31b7ebb3add7e066",
       "source": "경남도민신문",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aNkZqU01SSGhhck9XM3hRNXpQMXNKcjgyenVvREREWXk4MFdueU56WExob1RnNVVRR1FrSDRlM21zdmw5cWxKTm1wOGxjZlBodTNXYXlEOW12ZzNhZDZrZjFfdGFpbVJK?oc=5",
@@ -13968,6 +14000,16 @@
       "regions": [
         "진주시"
       ]
+    },
+    {
+      "id": "f08560d70d8aac3c42ae",
+      "source": "경남도민신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPM1RKdUU5Q0FlUC04M25aazlpdWd6SE9semx4eXZqa282WnpFT1NOVUJHWDVVV3d5VjdsVzM0ell0dkNTQ04zNXcyTlNRWEUyTC1ubGJhZXBxVVJBQjhxX0wzZmQxZ2l6?oc=5",
+      "title": "수요디카시광장-독주(獨奏)",
+      "published": "2026-12-15T17:39:44+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
     },
     {
       "id": "3e776400bf1cfa3a923a",
@@ -14718,6 +14760,16 @@
       "source": "경남도민신문",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3RERIUko3NFJGa2dWRXA4djIyMjktUHJvYTk5NmEwQ0tjVV9pa0lja0NFbTVxRHZuWXJJbWZ0Q1g1UHFYc2JOTWdGLVN4OG00cllzM2ZZR1o2WGswVXBNeTFQOG9pQ25r?oc=5",
       "title": "2026~2027년 혹한기에 62개 골프장 정상 운영",
+      "published": "2026-12-15T16:01:41+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "a571f67a049af130ce94",
+      "source": "경남도민신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wbzVIOFBIY0MtSDlwUWJMTnJ6eXRPOUhoaW5pcEJSRklPV0pWZW05NTNyYWZySWpuWTk5UlFub2J3X1hMQ3NyREVESXludnZHQWpSU0plNnAwcHZzQkRJZHc2c1FOc1JM?oc=5",
+      "title": "우승상금 4억 세계기선전 17일 개막…박정환·신진서 우승 도전",
       "published": "2026-12-15T16:01:41+09:00",
       "category": "미분류",
       "jinju": false,
@@ -19084,6 +19136,18 @@
       ]
     },
     {
+      "id": "ade5a8e59cd8e6dc258d",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBycHJoY2p2dDIzb0lMLTIxR3JneTJzeGIyN3hES0k4THh3QnhBM19sR1FPMV9PVTBNdHZoWGJhMFM0cmt2Nms4bUFUOXRVSGtQQ3ZIZU90YzVwUlMyUm01RXVNOWR3SlN0QWc?oc=5",
+      "title": "밀양시, 제40회 경상남도지사기 생활체육 전국배드민턴대회 성료",
+      "published": "2026-12-14T15:16:01+09:00",
+      "category": "스포츠",
+      "jinju": false,
+      "regions": [
+        "밀양시"
+      ]
+    },
+    {
       "id": "9e39c034199e69c3a25d",
       "source": "뉴스경남",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NeDFQOGEydzFvOXpldjJXbVJPN1NOR1NKQkZUWWZtR3pUYkROSFJ0dkRHV1ZFUUVJaHg4QTZObVRMRXhXbGhoZGJfblhpdXlvQ2FyQUFmaUdjaE9YOFNDOVVTUjZXT0hS?oc=5",
@@ -19813,6 +19877,18 @@
       "regions": []
     },
     {
+      "id": "bcf678d21e69aebe4105",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00aE1ySnB4QnJMaGI2NjZ0LVlaN0hfUHZKRlNsUjhjV2xiMndoQTY4VlpveUpBQW1sZVRlb0E4TklHM18wTXFyZl9reDc4cVFoSmxEUVpBY3VER1JVeWhMbkpQQ19KaUZOekJr?oc=5",
+      "title": "창원시의원 일동 경남은행 통합 논의 중단 촉구 집단행동",
+      "published": "2026-12-14T11:05:31+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "창원시"
+      ]
+    },
+    {
       "id": "cde9b0f761ce13848cdf",
       "source": "경남도민일보",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iMmpWdU9wbWVJUTc2WmUxMDU1ZC1PVmJWZ2ZvWkJGZ1N2UVlLdW1pMzNhNEp3ZzVQb2lxQV9jdzFYM3JlSUNlUERFaU5nZGVaaEJiTE9DaXlKMWM5eFBmdmtrQS1nUGpIM2c?oc=5",
@@ -20209,6 +20285,16 @@
       "regions": []
     },
     {
+      "id": "56c7a469ba99e49d3392",
+      "source": "경남매일",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sYUZYSV9aU1lsdmhmY2g5N0d6ZDB0eHV6TXM2Wm1ZN2dOanI2bzlOMGFkc2JqeXlJSjNLbVVuSE1hSW4zcFdpajNNRlVFakM1VGdtaXE5VGRnV19WVHYxVkFwU00wTm05bFE?oc=5",
+      "title": "김해한옥체험관 '명월' 재정 자립 시험대",
+      "published": "2026-12-13T21:06:53+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "6007344da7233898969e",
       "source": "경남매일",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IdXRkaGF0LXpQVDlhZ2dETUJEcllqNzNDc2RzUGpibWJieEFRWF9sbFdMYTBXdEItYm9ZX2JmaG9BNjNpRWpvTC1HNnY1NzdPcnNGWXFJUmZMalNEOGxLUlNPbEFVTmI3SUE?oc=5",
@@ -20267,6 +20353,18 @@
       "category": "미분류",
       "jinju": false,
       "regions": []
+    },
+    {
+      "id": "eaa9d020b2af12c1f914",
+      "source": "경남매일",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mejczem9OTTAwX01ONWFhVkoyMzNzSEtnNy1HTHduZ1JaYl9INWg5NHpmZEotSTMxdjZWSWJmYXhzTU5SMnRGbTRaRkIxUHJ3OUFwTGZWV1hBRDRkbDZWRTJXZ211SEhTOUE?oc=5",
+      "title": "창원 시내버스 내년부터 초등생 '무료화'",
+      "published": "2026-12-13T21:02:17+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "창원시"
+      ]
     },
     {
       "id": "bc5adcb0dd3db0334340",
