@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T01:25:52+09:00",
+  "updatedAt": "2026-12-20T03:26:45+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
     "2026-12-19",
@@ -59,72 +59,72 @@
       "name": "투데이서경",
       "url": "https://www.todayscs.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 250건 병합 (중복 제거 후 93건)",
-      "checked": "2026-12-20T01:25:52+09:00",
-      "lastSuccess": "2026-12-20T01:25:52+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 259건 병합 (중복 제거 후 93건)",
+      "checked": "2026-12-20T03:26:45+09:00",
+      "lastSuccess": "2026-12-20T03:26:45+09:00",
       "completeDate": null
     },
     {
       "name": "경남일보",
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 224건)",
-      "checked": "2026-12-20T01:25:52+09:00",
-      "lastSuccess": "2026-12-20T01:25:52+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 225건)",
+      "checked": "2026-12-20T03:26:45+09:00",
+      "lastSuccess": "2026-12-20T03:26:45+09:00",
       "completeDate": null
     },
     {
       "name": "경남신문",
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 252건)",
-      "checked": "2026-12-20T01:25:52+09:00",
-      "lastSuccess": "2026-12-20T01:25:52+09:00",
+      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 253건)",
+      "checked": "2026-12-20T03:26:45+09:00",
+      "lastSuccess": "2026-12-20T03:26:45+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민신문",
       "url": "http://www.gndomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 300건 병합 (중복 제거 후 213건)",
-      "checked": "2026-12-20T01:25:52+09:00",
-      "lastSuccess": "2026-12-20T01:25:52+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 233건)",
+      "checked": "2026-12-20T03:26:45+09:00",
+      "lastSuccess": "2026-12-20T03:26:45+09:00",
       "completeDate": null
     },
     {
       "name": "뉴스경남",
       "url": "https://www.newsgn.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 319건 병합 (중복 제거 후 205건)",
-      "checked": "2026-12-20T01:25:52+09:00",
-      "lastSuccess": "2026-12-20T01:25:52+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 319건 병합 (중복 제거 후 208건)",
+      "checked": "2026-12-20T03:26:45+09:00",
+      "lastSuccess": "2026-12-20T03:26:45+09:00",
       "completeDate": null
     },
     {
       "name": "경남미디어",
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 189건 병합 (중복 제거 후 69건)",
-      "checked": "2026-12-20T01:25:52+09:00",
-      "lastSuccess": "2026-12-20T01:25:52+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 253건 병합 (중복 제거 후 70건)",
+      "checked": "2026-12-20T03:26:45+09:00",
+      "lastSuccess": "2026-12-20T03:26:45+09:00",
       "completeDate": null
     },
     {
       "name": "경남매일",
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 317건 병합 (중복 제거 후 222건)",
-      "checked": "2026-12-20T01:25:52+09:00",
-      "lastSuccess": "2026-12-20T01:25:52+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 317건 병합 (중복 제거 후 221건)",
+      "checked": "2026-12-20T03:26:45+09:00",
+      "lastSuccess": "2026-12-20T03:26:45+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민일보",
       "url": "https://www.idomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 342건 병합 (중복 제거 후 269건)",
-      "checked": "2026-12-20T01:25:52+09:00",
-      "lastSuccess": "2026-12-20T01:25:52+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 342건 병합 (중복 제거 후 267건)",
+      "checked": "2026-12-20T03:26:45+09:00",
+      "lastSuccess": "2026-12-20T03:26:45+09:00",
       "completeDate": null
     }
   ],
@@ -809,6 +809,16 @@
       "url": "https://www.idomin.com/news/articleView.html?idxno=2022560",
       "title": "차기 경남은행장 최종 후보에 김태한 현 행장 선정",
       "published": "2026-12-18T20:27:27+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "079df5872263b015515e",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE04VmhsOERoN09IVU5MU3Y4dTF6MkF4UEROeUU4OFA1UTlfU1dpaWU1WnhQQjZSQlAycldKcWdUYlliYmlmaVdodmpXS0pNekNsMVJYRWhPc09FbndtVFRjLTNjUldJcVp3WW1B?oc=5",
+      "title": "김태한 BNK경남은행장 연임",
+      "published": "2026-12-18T20:08:38+09:00",
       "category": "미분류",
       "jinju": false,
       "regions": []
@@ -6695,6 +6705,16 @@
       "regions": []
     },
     {
+      "id": "a4c528773284c99c2259",
+      "source": "경남도민일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1dERrbkRzOXVJNXlSZzlCSUo4aWZJTklWUy1Oc29DS3J4N1N3VU9zUkpkYVZoYVJxWm44aE01c28zcUI1aXB5UmRyUzNhVk4tRXFkUmNwT2NuUHZRbzJGLTRjeVFFQWlPVVE?oc=5",
+      "title": "[구주모의 역사 살롱] 부동산 불평등과 그라쿠스 형제",
+      "published": "2026-12-17T14:29:44+09:00",
+      "category": "경제",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "4bb2c466574c7bc1f4cf",
       "source": "경남도민일보",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsaXNHOHZsYlZpbWtkTXpCZ1NtOW1Fa3Rha3pQTHZPRXZmRVRVaGRJU2lKNURseGhUWUtYTmVSTkNDUkRTN1VwU1RfdlZxMkFLcjk0ckJoRWxCeGE3dVdoTEhBMGI3NFBaX1E?oc=5",
@@ -12362,6 +12382,18 @@
       ]
     },
     {
+      "id": "d17babb096fb4b565871",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtZWJZdFB2MWlRMktzbExpd3ZERDR4M1FqZl9UZWxFa29WQTRMZC1ja0xHaG9vYXFSWE1FNFc5aE4za09fUnhHZUZTRjZyUGdQY0p2dWJzVWx4Z181ZlZES0FDbnFXNFVoLTdF?oc=5",
+      "title": "양산시, 2027년 신년 화두 ‘승풍파랑(乘風破浪)’",
+      "published": "2026-12-16T09:50:49+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "양산시"
+      ]
+    },
+    {
       "id": "cce8b1ba95743087155b",
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Fa0J3amJnelJpZlBIUUtpU0dIdkxVTmV2QUFxa2dLd2RWcTRaTi0xMjFWS0RXUy1qeS1XOFFILUtSck5QWkpkMFVmMGlmMl9qZGxFcHlDckloeU02eGNBYktrd1hpNldZSVcw?oc=5",
@@ -12754,6 +12786,18 @@
       "category": "문화",
       "jinju": false,
       "regions": []
+    },
+    {
+      "id": "5dfc6d697e57c36c32dc",
+      "source": "경남매일",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13NmI4OENFRFVhcDhYSVkzeUwyazRtUVJQOC1ubk5VUDJHZzk4a3RJSkhHNHNaSEhTbWVtN0xaN1JvU0liS1o4T0JvMnd0VzRvT0VscDI2RF95cHZBSkhwdWFVUGp2cHFkS0E?oc=5",
+      "title": "남해군, 건강증진사업 표창 수상 '3관왕'",
+      "published": "2026-12-15T22:48:56+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "남해군"
+      ]
     },
     {
       "id": "67457ba13482feb51b70",
@@ -14509,6 +14553,18 @@
       "jinju": false,
       "regions": [
         "거창군"
+      ]
+    },
+    {
+      "id": "d36dacbaf8e5a6b546c0",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NQldmNDdPNmIzZW1uRFFaWUJPa05Wc3QwQVByZGFXanFqNVZYdV82ZmhIckVRV1RyVFgwZ2R5elZrUFJrMTczd3JvZFlyNU4zVGY0YnVtcXhLUG9falZ2cFNtd3pfQ0g2UkJF?oc=5",
+      "title": "한국솔라뱅크 대표, 고향 함안에 도서 1150권 기부",
+      "published": "2026-12-15T16:29:51+09:00",
+      "category": "문화",
+      "jinju": false,
+      "regions": [
+        "함안군"
       ]
     },
     {
@@ -17763,6 +17819,16 @@
       "regions": []
     },
     {
+      "id": "3cfeaad4f622061764a6",
+      "source": "경남도민신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBIM1VNSVdEeVdlNmwwUmJXSVFCRkIxZzJQcUVMS0U4cHVYdXVaeGNWWEhab1BkN19GNjZ5bDdXT2lJTHBxVHdrVnBfaTYtRHBYQjYtQzN1NXdDM1l3UnkwNGdZSHdoY0R1?oc=5",
+      "title": "사설-소나무재선충 국가 차원 대응해야",
+      "published": "2026-12-14T17:35:28+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "6d420cdaecbda912e96d",
       "source": "경남도민신문",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80ZjNTaUdlTGxvQUU5ZUhWMW1oSTNHYXRfMW80bEk2ZnRzd25PenpWXzhoRy1JUHpnTzZJcGt5WjRYeG5CR3dnV2ZIcVl0dEcyeUt1RXF2UGRkZlQzVGp5MG0zQXM4cmdx?oc=5",
@@ -18182,6 +18248,18 @@
       "title": "합천군 대양면 의용소방대 산불예방 캠페인 실시",
       "published": "2026-12-14T16:52:34+09:00",
       "category": "사회",
+      "jinju": false,
+      "regions": [
+        "합천군"
+      ]
+    },
+    {
+      "id": "0da130c1a6acdddc2c50",
+      "source": "경남도민신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjdWdDQ1o1dzBJVlNHcnFCUFJickVncGJwUG5PQnpaY194cldjS0xDSy1iTHFKM3FuS1NlNHJFd0dDSEk1OEQwQUVtMk11OS01azJnajZXZVFfMUY4TG9YNmRIaDRGR1Qw?oc=5",
+      "title": "㈜마송, 합천군에 300만원 기부 따뜻한 나눔 실천",
+      "published": "2026-12-14T16:52:25+09:00",
+      "category": "지역",
       "jinju": false,
       "regions": [
         "합천군"
@@ -19195,6 +19273,18 @@
       "jinju": false,
       "regions": [
         "합천군"
+      ]
+    },
+    {
+      "id": "f7d74e5cbf8209d128b3",
+      "source": "경남도민일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQZi1HMnJXU3cxa21TRmtIZThXYi1lelRmMFZyTG5LYXp4SFktMk9tc093OG1HMW5WX2lZOTRwNk1rQUI4QkNrNVIyWlAxTzViV3B3M2lxWEdjcVF0OFNPUmZHb1A1cERMZlE?oc=5",
+      "title": "‘다양한 축제’로 하동 군민이 한 가족",
+      "published": "2026-12-14T13:53:32+09:00",
+      "category": "문화",
+      "jinju": false,
+      "regions": [
+        "하동군"
       ]
     },
     {
@@ -21255,6 +21345,16 @@
       "regions": [
         "함안군"
       ]
+    },
+    {
+      "id": "2f00ae151ec09f686c80",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mNllXY1diR0NJc1RvNm5MQk9WdFNzeF9zOUhqYXctMXVnQU9OZlMyWVhVM1VEZ0syUFdJOS1qNVZBdDRLbmdMUUc5T0xTbGlhcXFxc09udWFZQQ?oc=5",
+      "title": "[인사] 두산에너빌리티",
+      "published": "2026-12-13T17:20:08+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": []
     },
     {
       "id": "0b929fd7a3f330a1e395",
