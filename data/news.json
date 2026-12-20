@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:33:45+09:00",
+  "updatedAt": "2026-12-20T23:40:29+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
     "2026-12-20",
@@ -61,75 +61,297 @@
       "url": "https://www.todayscs.com/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 280건 병합 (중복 제거 후 94건)",
-      "checked": "2026-12-20T21:33:45+09:00",
-      "lastSuccess": "2026-12-20T21:33:45+09:00",
+      "checked": "2026-12-20T23:40:29+09:00",
+      "lastSuccess": "2026-12-20T23:40:29+09:00",
       "completeDate": null
     },
     {
       "name": "경남일보",
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 265건)",
-      "checked": "2026-12-20T21:33:45+09:00",
-      "lastSuccess": "2026-12-20T21:33:45+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 263건)",
+      "checked": "2026-12-20T23:40:29+09:00",
+      "lastSuccess": "2026-12-20T23:40:29+09:00",
       "completeDate": null
     },
     {
       "name": "경남신문",
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 257건)",
-      "checked": "2026-12-20T21:33:45+09:00",
-      "lastSuccess": "2026-12-20T21:33:45+09:00",
+      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 256건)",
+      "checked": "2026-12-20T23:40:29+09:00",
+      "lastSuccess": "2026-12-20T23:40:29+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민신문",
       "url": "http://www.gndomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 293건)",
-      "checked": "2026-12-20T21:33:45+09:00",
-      "lastSuccess": "2026-12-20T21:33:45+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 290건)",
+      "checked": "2026-12-20T23:40:29+09:00",
+      "lastSuccess": "2026-12-20T23:40:29+09:00",
       "completeDate": null
     },
     {
       "name": "뉴스경남",
       "url": "https://www.newsgn.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 220건 병합 (중복 제거 후 193건)",
-      "checked": "2026-12-20T21:33:45+09:00",
-      "lastSuccess": "2026-12-20T21:33:45+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 320건 병합 (중복 제거 후 211건)",
+      "checked": "2026-12-20T23:40:29+09:00",
+      "lastSuccess": "2026-12-20T23:40:29+09:00",
       "completeDate": null
     },
     {
       "name": "경남미디어",
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 257건 병합 (중복 제거 후 73건)",
-      "checked": "2026-12-20T21:33:45+09:00",
-      "lastSuccess": "2026-12-20T21:33:45+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 256건 병합 (중복 제거 후 73건)",
+      "checked": "2026-12-20T23:40:29+09:00",
+      "lastSuccess": "2026-12-20T23:40:29+09:00",
       "completeDate": null
     },
     {
       "name": "경남매일",
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 307건 병합 (중복 제거 후 207건)",
-      "checked": "2026-12-20T21:33:45+09:00",
-      "lastSuccess": "2026-12-20T21:33:45+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 316건 병합 (중복 제거 후 217건)",
+      "checked": "2026-12-20T23:40:29+09:00",
+      "lastSuccess": "2026-12-20T23:40:29+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민일보",
       "url": "https://www.idomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 342건 병합 (중복 제거 후 275건)",
-      "checked": "2026-12-20T21:33:45+09:00",
-      "lastSuccess": "2026-12-20T21:33:45+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 343건 병합 (중복 제거 후 275건)",
+      "checked": "2026-12-20T23:40:29+09:00",
+      "lastSuccess": "2026-12-20T23:40:29+09:00",
       "completeDate": null
     }
   ],
   "articles": [
+    {
+      "id": "bf55f3022d3513911b4c",
+      "source": "경남매일",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ua3BkeHZSSXAtUFd6MW1EZHA5VEZqZTZVYWVDTjlqSXN0aE1jczFIcG1MaERSQkNIV1ZpRUx0N0dUSG9SclRobWxNUk5pdEdVRURrYmVyNWxYakF3SEQxWXZudngwWFQ5TVE?oc=5",
+      "title": "경남 올해 113개 기업 회생절차… 제조업 65%",
+      "published": "2026-12-20T23:34:58+09:00",
+      "category": "경제",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "807bed0db794a37b32fa",
+      "source": "경남매일",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE41dWFKUUNkNG9HUng3NlBHclo0YWx6TUNlLTZBZktNU2NQWHVNd2d0SlRCWnFkQVRJQU5mNDFnN05oOWp1TUFsYUc3Nl9JLV9FaFNoSVZtZmw2VU90TmUzSzNpRnNKS2dyb1E?oc=5",
+      "title": "마산항, 개항 127년 최대 물동량 기록 세우나",
+      "published": "2026-12-20T23:34:56+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "4a5f53db6144a8b6ecc8",
+      "source": "경남매일",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHbkhvYzNaclVQQ1Brb3M3WERZUEFrQUZzVjVpUW1XdGd2Nk9FVFAtcmVIRW5XazlndG1QTzF3R0RBeUd5SUs1MjRkaTFPSUFpV093aV82TTBpVU8zcmZHNEZwZ2JIQW5IRXc?oc=5",
+      "title": "진주 청소년 한 해 동안 갈고닦은 노래·춤 뽐냈죠",
+      "published": "2026-12-20T23:34:36+09:00",
+      "category": "지역",
+      "jinju": true,
+      "regions": [
+        "진주시"
+      ]
+    },
+    {
+      "id": "141ea5cd7b088519c6ab",
+      "source": "경남매일",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNUzhTOFpRWWY2XzZGcXUxQmV3MDc4LXh2dzBiWFYyUEcxLW54cFQ0bTJCMmJyYU9GSWxfLW4yX0ZCSThWWFE1R0ZGemNjRnhtUFRsTlJpQkhRUUZSTVRkcnJqeVdVYXF0?oc=5",
+      "title": "3개 시 안전관리자 한자리 모여 산재 예방 모색했죠",
+      "published": "2026-12-20T23:34:35+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "037b6db23e255d807f9c",
+      "source": "경남매일",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ySGNnUUluYmVjeGVTM2hBLVVPY0pOSHNQNERuWDA0Vy0xY3BuSFZLZmZfUy02WTRfcG1qazctLUdpSm82UEM4NEhxRXJKQURXX21iRnQxX05WcVBIbXhDV3JlOUZLa1Bh?oc=5",
+      "title": "동헌장학회, 김해 학생 40명에게 장학금",
+      "published": "2026-12-20T23:34:26+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "김해시"
+      ]
+    },
+    {
+      "id": "29316ecf82ead8b4b22a",
+      "source": "경남매일",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95V2ZobW9FOFE4UjJLeXlSRVJwQXVwM2pDZDVESmdHNF9IMjk4ZDk2eU0yRldRUzJxQTlYT0JKTEp1WmtuRFl6N21kb0dDdFVkdEhMRVVMTTlVcU42TXlyYUFUdDJtdHdx?oc=5",
+      "title": "신세계건설, 산청군 장학금 300만원 기탁",
+      "published": "2026-12-20T23:34:26+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "산청군"
+      ]
+    },
+    {
+      "id": "c1ffce619b914f49377e",
+      "source": "경남매일",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EbEFPYktIN0VrdGthZ1FWUGttdk5QcVdGUkJwYkFjZE12RnY1X25LY1preHNJaDVseGdQYmRKaTRna3Z2VF9JeFo5eThrSzFjemwtcWxiRmxpUzdtR1dkM2ExSVByM2ZQMkE?oc=5",
+      "title": "'엘리프 진주' 판문지구 마지막 자리 신규 분양한다",
+      "published": "2026-12-20T23:34:26+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "9ffabdaf409b28a8fec6",
+      "source": "경남매일",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hVm44MG9Tamw2N1diR3FJdlJXcEJKUS1vYnpDZUVJdE1HY1htSERJV3hjZnZiV3BMMHFVQkVscTEyNWJnZE1HSWZmTjhGb2tLMS0wTFNteERGR3d4YlNGcTQxYWNzazdRY3c?oc=5",
+      "title": "창원시 마산합포구, 하반기 표창수여식",
+      "published": "2026-12-20T23:34:26+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "창원시"
+      ]
+    },
+    {
+      "id": "c23fa1e0f29bb5dc7490",
+      "source": "경남매일",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE54NWVHVkMwRkhhUjJ1c2hRYlpZNzJpYm9aUGFFXzlESW12cWxycE1oY0JGajdZMWJzQmdlSUEwNDBkS0s3RmpaVG42U2I3UkRKT3RZcVFsZ01hMUtCNkoxMEU3MnlzX2tf?oc=5",
+      "title": "진주 반성어린이집, 바자회 수익금 기탁",
+      "published": "2026-12-20T23:34:26+09:00",
+      "category": "지역",
+      "jinju": true,
+      "regions": [
+        "진주시"
+      ]
+    },
+    {
+      "id": "b260cff7b023d2ae9cd1",
+      "source": "경남매일",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kcjZoSy1LWVE0aERwWDgwZnQwVTZzY3R5MlZuZFdEQjlaRmppQm5YZ0Jsd2ZrNGpLN1JWTkRpeHVlcGtnN2Yta25TQU10bm5TVm5yMGkyTVg3dEd0MDFYVXNiXzI4VTRvMHc?oc=5",
+      "title": "동료 경찰 성추행 징역 3년",
+      "published": "2026-12-20T23:34:26+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "5a8e6a15c58a337b434b",
+      "source": "경남매일",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3SWM0bGY3VlE1S0RCcjJUQ0gtNXR1bjgtOVZFTy1haUpiaEJYS3NqdmZFVURTRENCaFpqZWFTZDk0ZmhMbU9CMm10bWVwM25VbnJlNGI0emhjRHItTXJfRGcwUERQemox?oc=5",
+      "title": "사천 부자콩짜장 실안점, 라면 100박스 기탁",
+      "published": "2026-12-20T23:34:26+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "사천시"
+      ]
+    },
+    {
+      "id": "d897f123abe9b38adcee",
+      "source": "경남매일",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zZTdPVS1mcC1aQ0trOGlvVG9SN1R4X2hHSXRZbUZwOVV6aWJnTTR4enJxN05UUlFWcFdVSEpEaVg3SlZWLU1rNFlRUzVIUlB6NmEtS2w2cUJEZnpLZmVEYWZyTHNTYTZP?oc=5",
+      "title": "정병균 민평통 합천군협의회장, 목련장 수훈",
+      "published": "2026-12-20T23:34:26+09:00",
+      "category": "정치",
+      "jinju": false,
+      "regions": [
+        "합천군"
+      ]
+    },
+    {
+      "id": "af1c50d3a4b4af74ad4d",
+      "source": "경남매일",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qa2JwVEhvNUVheDBWTXduaTJ3WEZtdzFEZy1RaW0yWHA1UXk1b3RVS0l0Mms3eU82ZnhmeVhJT2lHSk1sOEw3bTc5V0o0N2s2b3YtY1hidVNMYjg3QXF4aTFULTR1ZDl0MXc?oc=5",
+      "title": "참빛그룹, 합천군 대학생 장학금 전달",
+      "published": "2026-12-20T23:34:26+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "합천군"
+      ]
+    },
+    {
+      "id": "1a8e7d48d3df1be156d6",
+      "source": "경남매일",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ibnFfNVVGdWI0N043empYNFozMzdsUmt6WENoSlVOUTY3X1BCZDFNX0RNZ2Y5dmlyS2FObzllNjF4QThwcTVyTVVhcWZlR3YwVm5ib3pINzlkdk9rOVBxNzhtQ0g0SXFDbHc?oc=5",
+      "title": "양산 대낮 만취운전 60대 혈중알콜 0.211%",
+      "published": "2026-12-20T23:34:26+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "양산시"
+      ]
+    },
+    {
+      "id": "f0c5430b7ed8379ba70a",
+      "source": "경남매일",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mcHNRWEtJZ254OHZUMXEyR3JQZU9BNXBrZGwtWDdjR3FGajRoNG96by1wcThMSjgyNW9xdzVab2tSaXBLbzM3VWw3aVo0b1V1Tlh0N05uYS1kTmJ3dFNHWnJzWXo3SDhEZFE?oc=5",
+      "title": "삼성重, 공정위CP 평가 'AA' 획득",
+      "published": "2026-12-20T23:34:26+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "0d72c92cbb9b04283311",
+      "source": "경남매일",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLQnU0MmxkTFkxTnNJci1DYW1kdmZneFRId2JOQ0t4N2tveFoyUjhTVGllallUVF9zMzd0UF9mbDNkazUyaEdXd0xuVDhmX1RCdndreHczWU40NGN1alJqY2pPZ2dKRTQ5NVE?oc=5",
+      "title": "김태한 BNK경남은행장 연임 성공",
+      "published": "2026-12-20T23:34:26+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "09e023940b0a052c09af",
+      "source": "경남매일",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjRVFwbU1iUnFmd3liMzFMQVgzTURQalVjUzFqYlVkX0RaME5DS3VLYUdmbGllN19nZWxJcTNZbzlMU2xPMW9pcXdoaS1yTGdNVTNhVTIxeFJVNUl2U18zRk92ZV84SmY5?oc=5",
+      "title": "함양군, '사랑의 열매 달기' 모금 활동",
+      "published": "2026-12-20T23:34:26+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "함양군"
+      ]
+    },
+    {
+      "id": "1a1c427a31849418db23",
+      "source": "경남매일",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9uWEtGMzhfUTBDZkgtYWxhd0FndWR0WmotUHJKZHJWV1dadlhJb0NfRVAxODZLUlhEZXFkMVdOSjFVVC1BRDdqMUJhM1RnTUVKV1Y2Y0l1d2FlUUVQa0ZOVjQ3ZmxaUjRvWkE?oc=5",
+      "title": "방미지유항외과 원장, 김해 고향사랑기부",
+      "published": "2026-12-20T23:34:26+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "김해시"
+      ]
+    },
+    {
+      "id": "a06b11055393683e920b",
+      "source": "경남매일",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hQzhtN1pCbEsyaURYaG1CME9PbUpZWmdrMEhxUENsQksyZlI3WVdyOWJjRXJlRkFyNEFVVS1TZ0ZIN1ZoZ2dEZGZsVmJRQ3BSWVpRY3M3WWlNNWJFZkRVTUN3ZW5WUTVzckE?oc=5",
+      "title": "옛 목욕탕에 스민 숨결… 원도심 예술입다",
+      "published": "2026-12-20T23:31:58+09:00",
+      "category": "문화",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "74b5f1d366e4b66c6601",
+      "source": "경남매일",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1lenNuejRIX3gyaVdEcGhVTzJTY0RDc1NqeTFPdlVQNVl1TU0xZGJEb0U5TEJNNHZ0eWdmTXFWNXBHVW55VzdITHU0SDMycWF2S2FGV0JHZTdURzFKQ2gwcko3aWIzcDI4?oc=5",
+      "title": "도자 거울에 담아낸 사랑과 그리움",
+      "published": "2026-12-20T23:31:53+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
     {
       "id": "e4f2cdebe32a23e1d521",
       "source": "경남일보",
@@ -2323,6 +2545,18 @@
       "regions": []
     },
     {
+      "id": "1b8f3c6dfb817d244960",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sMWU5MUZ5ZHJDc1IxcUlwSm9DdjhXX3pjMEVhTnA2YUlFb2M3VG1JWEtnZjRyTmljSGVBQnpsazBRSU1mc0RNWXdHSW4zeWZhUVVaWUEtQjFEZw?oc=5",
+      "title": "농협 사천시지부·농축협운영협, 1000만원 상당 쌀 전달",
+      "published": "2026-12-20T17:20:32+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "사천시"
+      ]
+    },
+    {
       "id": "cb49f62b371c0f3d7442",
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51TGplNUg0TGQ0SEJqbG12NG5fNWJvOXNDYmU1bXh6QlUwZENLdUhtTmxBTXNoQ3FqSUQwWUJ1cU1EOUlreGlkeDFjTy1DamkwWGEweW5MZUFOZw?oc=5",
@@ -2331,6 +2565,30 @@
       "category": "미분류",
       "jinju": false,
       "regions": []
+    },
+    {
+      "id": "897db17f23222c244952",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1MalFzY1VkcTAxamVmdkRsUUh3Q2VKTVRLQmxVU2tSeGxNak5URFpCdHdzaTF2c1ZrLTh6dkRvTUJEYnNBWjFqTjF5dk1mLXpvSXhGNHd2eG5MZw?oc=5",
+      "title": "대덕HTS, 양산시복지재단에 후원금 500만원",
+      "published": "2026-12-20T17:20:29+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "양산시"
+      ]
+    },
+    {
+      "id": "f138f781a99d38ad1699",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nanh1M3BJMUF6RVR2Q2hidzBISFNjaXdyeHRYX0prNnVlMk44VFRtUUN6WkYzeU9nN2ZnMWZadW9iOVU4R1Y0LV8wVl95MW5tRi04c0xRb0RmZw?oc=5",
+      "title": "동헌장학회, 통영시 저소득가정 학생에 3000만원",
+      "published": "2026-12-20T17:20:26+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "통영시"
+      ]
     },
     {
       "id": "d95aadb13a0f393d5b9a",
@@ -2354,6 +2612,16 @@
         "사천시",
         "의령군"
       ]
+    },
+    {
+      "id": "a31672e3dd62e1d3e312",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xdFh3WWNGNllXNmNic243R1ZKUUwtYnVXaVVyNm4xWlVHWldnbHZFT3FjNldIX1EzS0RVTXpSRFlDcVA4T0VwV3FfN2NIV0ZJcFZtWTg0aXRJUQ?oc=5",
+      "title": "볼보건기회, 희망나눔캠페인에 성금 1000만원",
+      "published": "2026-12-20T17:20:21+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": []
     },
     {
       "id": "2c2d69b5d0534231bd51",
@@ -2388,6 +2656,18 @@
       "regions": []
     },
     {
+      "id": "6427cb45cbcfe564650e",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ELTRlaDN6R2J4STRMTFh4ZFVSU3hGeWh4Z2NiYmpNUENfMVVYbm42NjY4V01vY0JSV3p1bUZQWlJ1Q014MnRNMTh2VzM3bHNXeG04LTlHcm4tQQ?oc=5",
+      "title": "함안 원창단조, 어려운 이웃에 성금 1000만원",
+      "published": "2026-12-20T17:20:14+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "함안군"
+      ]
+    },
+    {
       "id": "113215ba5dd2f746d4df",
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yY3JDNlF0QU1FQVU5ejdUVTJ2dXhBbExuY3kxSUpPTEZnTUt4bnRGSEkxT3NCNXJ1WU1IQUdHekFtYnVMaDJCNWlSTjVGcDhpRldGY1pFUFZUUQ?oc=5",
@@ -2396,6 +2676,50 @@
       "category": "사회",
       "jinju": false,
       "regions": []
+    },
+    {
+      "id": "39f3612efd9ab39f32ea",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BZXV4YWZEQml6V2lSWEpnLVEtVnNRSVNTajNXYTVmRHVSTGhFLWIzNmxtR283SlVOckV1Sjd2TGt6WDlsazdxbklmLVBJQ1dneG5Oc0xMZzR6QQ?oc=5",
+      "title": "부울경 기술경영인협의회, 경남적십자사 기빙클럽 가입",
+      "published": "2026-12-20T17:20:11+09:00",
+      "category": "정치",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "a4fda04bf0a44679e4ba",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1salN1SUNEeEJFSlN0YlpzRzk4M2xUaTlnX05KcGhwMWJ6NUF3WUFtYmdOeXVPX2c4TzY3QVFpN1Zuc1YzVWxnY2NzcnJETlhuSHhoTFh2UnpVUQ?oc=5",
+      "title": "의령군수의사회·종로식당, 국악단체 천율에 후원금",
+      "published": "2026-12-20T17:20:09+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": [
+        "의령군"
+      ]
+    },
+    {
+      "id": "94a5d2e7576d93f89e94",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51bThtX0k0UEx5MFZDWmFWV1FjaUdqdlh5Tmk0bUtoeFNxT1RXWlRVMDdqUjl4QmlfSmdBblFYU1M1QzJybGRfVjFTeXh4aTUxY05GaHRwZENGZw?oc=5",
+      "title": "오계환 민주평통 경남지역회의 간사 ‘국민훈장 석류장’",
+      "published": "2026-12-20T17:20:08+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "09b5ba3cee52d3996bc0",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nR0R1eVlfYlFfRjRhRHh3aG5ZbjZwNmUyQzV5V2d6b1FYTkF0RWd5ME9yTkVSQVQ1Y3lOT2l0WFhXREpKbVBjQmVUVzNuN1RMTXBJaVlWcWwtdw?oc=5",
+      "title": "디케이락, 김해시미래인재장학재단에 1억 전달",
+      "published": "2026-12-20T17:20:06+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "김해시"
+      ]
     },
     {
       "id": "4986b7ae5578fbd464fc",
@@ -2408,6 +2732,26 @@
       "regions": [
         "양산시"
       ]
+    },
+    {
+      "id": "821a3bb5b143831fcfb4",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vWXEtSm1UN3EyaFlSYUFwUTFqanV4eXZCV2MxeHdWbE9fcEswS3pSbjVUNE9OVWZUQkQ4NDZ5WVdrSEwxVXp4b05YcFVRcENDMmotOUd0SG1rQQ?oc=5",
+      "title": "교통안전공단 경남본부, 사업용 교통사고 ZERO화 포상식",
+      "published": "2026-12-20T17:20:03+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "213119d924252d0e798b",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0SjBpZ2FWaExSUnJ2bzU5X0NuZWtyVW0tLUFmNjdhMnlqQUtoUG1vZXhXN1liWVo2Sml1VnlpTnNnRl93Vi1YUk1ZelVoX0NuWUFuSmFuUXU4UQ?oc=5",
+      "title": "현대위아, 소방관 희망동행 프로젝트에 3000만원",
+      "published": "2026-12-20T17:20:01+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": []
     },
     {
       "id": "d05a3eb8099fdc8a2f6c",
@@ -3100,6 +3444,16 @@
       "regions": [
         "하동군"
       ]
+    },
+    {
+      "id": "b10ba6f5d319210c282d",
+      "source": "경남일보",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvWTNXXzV6MTQ1RUFxRmt0eEVWckpQT1pWV1Q2T1ZCcjJ0MDdOU1Y3REd2N25aN3I5bzkyTEZGWTd1UDdid2MweVlxeXo1bGlNX0VKNkh4TktWR0RaYkl2cDRDM0tEbUN5dXFV?oc=5",
+      "title": "오세훈·정점식, 대법원장 탄핵 총력 저지… 보수 야권 결집",
+      "published": "2026-12-20T15:48:21+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
     },
     {
       "id": "c8c7d0f5e3cfc75d6c63",
