@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T03:39:16+09:00",
+  "updatedAt": "2026-12-21T05:35:01+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
     "2026-12-20",
@@ -61,17 +61,17 @@
       "url": "https://www.todayscs.com/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 280건 병합 (중복 제거 후 94건)",
-      "checked": "2026-12-21T03:39:16+09:00",
-      "lastSuccess": "2026-12-21T03:39:16+09:00",
+      "checked": "2026-12-21T05:35:01+09:00",
+      "lastSuccess": "2026-12-21T05:35:01+09:00",
       "completeDate": null
     },
     {
       "name": "경남일보",
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 260건)",
-      "checked": "2026-12-21T03:39:16+09:00",
-      "lastSuccess": "2026-12-21T03:39:16+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 258건)",
+      "checked": "2026-12-21T05:35:01+09:00",
+      "lastSuccess": "2026-12-21T05:35:01+09:00",
       "completeDate": null
     },
     {
@@ -79,8 +79,8 @@
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
       "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 256건)",
-      "checked": "2026-12-21T03:39:16+09:00",
-      "lastSuccess": "2026-12-21T03:39:16+09:00",
+      "checked": "2026-12-21T05:35:01+09:00",
+      "lastSuccess": "2026-12-21T05:35:01+09:00",
       "completeDate": null
     },
     {
@@ -88,17 +88,17 @@
       "url": "http://www.gndomin.com/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 290건)",
-      "checked": "2026-12-21T03:39:16+09:00",
-      "lastSuccess": "2026-12-21T03:39:16+09:00",
+      "checked": "2026-12-21T05:35:01+09:00",
+      "lastSuccess": "2026-12-21T05:35:01+09:00",
       "completeDate": null
     },
     {
       "name": "뉴스경남",
       "url": "https://www.newsgn.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 321건 병합 (중복 제거 후 210건)",
-      "checked": "2026-12-21T03:39:16+09:00",
-      "lastSuccess": "2026-12-21T03:39:16+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 321건 병합 (중복 제거 후 209건)",
+      "checked": "2026-12-21T05:35:01+09:00",
+      "lastSuccess": "2026-12-21T05:35:01+09:00",
       "completeDate": null
     },
     {
@@ -106,26 +106,26 @@
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 260건 병합 (중복 제거 후 73건)",
-      "checked": "2026-12-21T03:39:16+09:00",
-      "lastSuccess": "2026-12-21T03:39:16+09:00",
+      "checked": "2026-12-21T05:35:01+09:00",
+      "lastSuccess": "2026-12-21T05:35:01+09:00",
       "completeDate": null
     },
     {
       "name": "경남매일",
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 327건 병합 (중복 제거 후 234건)",
-      "checked": "2026-12-21T03:39:16+09:00",
-      "lastSuccess": "2026-12-21T03:39:16+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 327건 병합 (중복 제거 후 233건)",
+      "checked": "2026-12-21T05:35:01+09:00",
+      "lastSuccess": "2026-12-21T05:35:01+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민일보",
       "url": "https://www.idomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 342건 병합 (중복 제거 후 276건)",
-      "checked": "2026-12-21T03:39:16+09:00",
-      "lastSuccess": "2026-12-21T03:39:16+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 341건 병합 (중복 제거 후 276건)",
+      "checked": "2026-12-21T05:35:01+09:00",
+      "lastSuccess": "2026-12-21T05:35:01+09:00",
       "completeDate": null
     }
   ],
@@ -14165,6 +14165,16 @@
       "regions": [
         "거제시"
       ]
+    },
+    {
+      "id": "5ec592c5ff4ed155316b",
+      "source": "경남도민일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zNVloM1k0elRZZl9ZdnF5a2FvQXZRTE9SNE43dWtRV3NXbGFMYVZ2LU51RDBTQURLV2d2SlFoVlZMQU9keV8wMzF2WWNCQ3lXalFYRWpSZ1NPMHk1MXNMZ2RaY3JkTjFYX0E?oc=5",
+      "title": "HD현대마린엔진, 경남 사회복지시설에 성금",
+      "published": "2026-12-17T11:04:12+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": []
     },
     {
       "id": "0140422c7c81a8b6c884",
