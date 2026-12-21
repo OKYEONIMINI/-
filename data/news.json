@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T07:33:30+09:00",
+  "updatedAt": "2026-12-21T09:48:15+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
     "2026-12-20",
@@ -60,72 +60,72 @@
       "name": "투데이서경",
       "url": "https://www.todayscs.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 268건 병합 (중복 제거 후 91건)",
-      "checked": "2026-12-21T07:33:30+09:00",
-      "lastSuccess": "2026-12-21T07:33:30+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 267건 병합 (중복 제거 후 90건)",
+      "checked": "2026-12-21T09:48:15+09:00",
+      "lastSuccess": "2026-12-21T09:48:15+09:00",
       "completeDate": null
     },
     {
       "name": "경남일보",
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 257건)",
-      "checked": "2026-12-21T07:33:30+09:00",
-      "lastSuccess": "2026-12-21T07:33:30+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 256건)",
+      "checked": "2026-12-21T09:48:15+09:00",
+      "lastSuccess": "2026-12-21T09:48:15+09:00",
       "completeDate": null
     },
     {
       "name": "경남신문",
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 255건)",
-      "checked": "2026-12-21T07:33:30+09:00",
-      "lastSuccess": "2026-12-21T07:33:30+09:00",
+      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 256건)",
+      "checked": "2026-12-21T09:48:15+09:00",
+      "lastSuccess": "2026-12-21T09:48:15+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민신문",
       "url": "http://www.gndomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 285건)",
-      "checked": "2026-12-21T07:33:30+09:00",
-      "lastSuccess": "2026-12-21T07:33:30+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 283건)",
+      "checked": "2026-12-21T09:48:15+09:00",
+      "lastSuccess": "2026-12-21T09:48:15+09:00",
       "completeDate": null
     },
     {
       "name": "뉴스경남",
       "url": "https://www.newsgn.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 320건 병합 (중복 제거 후 210건)",
-      "checked": "2026-12-21T07:33:30+09:00",
-      "lastSuccess": "2026-12-21T07:33:30+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 325건 병합 (중복 제거 후 208건)",
+      "checked": "2026-12-21T09:48:15+09:00",
+      "lastSuccess": "2026-12-21T09:48:15+09:00",
       "completeDate": null
     },
     {
       "name": "경남미디어",
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 258건 병합 (중복 제거 후 73건)",
-      "checked": "2026-12-21T07:33:30+09:00",
-      "lastSuccess": "2026-12-21T07:33:30+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 260건 병합 (중복 제거 후 73건)",
+      "checked": "2026-12-21T09:48:15+09:00",
+      "lastSuccess": "2026-12-21T09:48:15+09:00",
       "completeDate": null
     },
     {
       "name": "경남매일",
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 327건 병합 (중복 제거 후 237건)",
-      "checked": "2026-12-21T07:33:30+09:00",
-      "lastSuccess": "2026-12-21T07:33:30+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 325건 병합 (중복 제거 후 231건)",
+      "checked": "2026-12-21T09:48:15+09:00",
+      "lastSuccess": "2026-12-21T09:48:15+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민일보",
       "url": "https://www.idomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 342건 병합 (중복 제거 후 278건)",
-      "checked": "2026-12-21T07:33:30+09:00",
-      "lastSuccess": "2026-12-21T07:33:30+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 341건 병합 (중복 제거 후 271건)",
+      "checked": "2026-12-21T09:48:15+09:00",
+      "lastSuccess": "2026-12-21T09:48:15+09:00",
       "completeDate": null
     }
   ],
@@ -1669,6 +1669,16 @@
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40Z2Y3RWx0WWVlbVc5NWptWlZLYU50eDJJTHd2WUtaeUEySjQwMGJFU0ZHWlNQalZHbU9DSlcxZkNPaTAydUJwQ1NlcmhSTExNWHZxNnVaandOdw?oc=5",
       "title": "‘4곳 중 3곳 20년 방치’ 폐교 활용 서둘러라",
+      "published": "2026-12-20T18:41:58+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "06ad15a3d43887664796",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tVGlkWGtGX0tiNmZEZDRyd0Ixcl8yVWdWbjZwb0FLMjhhbnZYTHFuY1M1bXZyTjhSU09HeVlFWVFmNFFjNkZ6OEFHSzZqUjhBVXM0Uk00Mk9INkVzSUdNMVc3V1hfYjdKRkdN?oc=5",
+      "title": "[사설] ‘4곳 중 3곳 20년 방치’ 폐교 활용 서둘러라",
       "published": "2026-12-20T18:41:58+09:00",
       "category": "미분류",
       "jinju": false,
@@ -4280,6 +4290,16 @@
       "regions": [
         "진주시"
       ]
+    },
+    {
+      "id": "67b97bc025987c9d9857",
+      "source": "경남도민신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HUGFndldXZXNOY1gycHV0ZjlVSlV6VEx3UFFuNnJNTWI0YmFUUjhQU0IxLTRJS0w2LUhfSk8zd2FKMThnQll6RkdEUjBYejZTeXp3Wjczei1ZaHVGa1VJN2twU1Z0RExy?oc=5",
+      "title": "서원유통 탑마트 서진주점 이웃사랑 실천",
+      "published": "2026-12-20T16:12:06+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": []
     },
     {
       "id": "b882a7cd768ec76584b9",
@@ -13887,6 +13907,16 @@
       ]
     },
     {
+      "id": "b041a1e74ed2ea8671e7",
+      "source": "경남도민일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Td2JvTlFFdUFYU0dlV0h2MHZpSnVteHlUOEExMXpHbnZyWXFOOVNlWmVuR2NvU2RQd2IzamFIbEVKdTZZTXIwX2t1WTFjY0tCQUJTUmtoM0R0WWZTblJpdDVfbjRRbTY4ZEE?oc=5",
+      "title": "현직 총경, 기초단체장 선거법 위반 수사정보 유출 혐의 입건",
+      "published": "2026-12-17T11:29:59+09:00",
+      "category": "정치",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "9eb6359bc57038d38d1c",
       "source": "경남미디어",
       "url": "https://www.mediagn.co.kr/news/articleView.html?idxno=31808",
@@ -22624,6 +22654,18 @@
       ]
     },
     {
+      "id": "3966a25f4628d399b49a",
+      "source": "경남도민일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10T0dhdmE1UWN3LWRHbkVyZUpLeS1OWjNBb2tiRDZkczUxVHo3X1JiaHNEWU5zTllKYjZiRjZmVG1uckl6bGVGZHlxT1NhV3o4REYzZHJJOEU4UkxveTFWUWRjeDdCbHRjaHc?oc=5",
+      "title": "박용호 에코에너지 대표, 고향 창녕에 500만 원 기탁",
+      "published": "2026-12-15T11:13:49+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "창녕군"
+      ]
+    },
+    {
       "id": "7739df26df1bb7bfffbd",
       "source": "경남도민일보",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YNUdIWFBqVG1xS0NBMGxkZWtJYXo0dmprX3h4LVRTOVBnT0hlUWR5SlJ6d1FhZEtIMkNmMVhnUFFabHZ1TjdZZG1CZmk0Rlc4LUhqaGVMc3k5MENlRnRxZkxsOVY1UmRxUEE?oc=5",
@@ -22704,6 +22746,16 @@
       "regions": [
         "함안군"
       ]
+    },
+    {
+      "id": "6e74840afc0fdad0dbd4",
+      "source": "경남도민일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoZFRfeTNCRlhOWlJxcE5PX2p4Y3VBYVh6aHRNWFBIYXhUeW5fMk9XRW9ucUctMm1uVkt2VllCR1J0SWo0RTE0UUg4Q1FzOWp2bElHcVhnZmdZZlBKMmJEaHBpMEp0THd3Ync?oc=5",
+      "title": "[생각 한 컷] 최단 거리",
+      "published": "2026-12-15T11:02:11+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
     },
     {
       "id": "594f0431327aa95e6afc",
@@ -24972,6 +25024,16 @@
       "regions": [
         "통영시"
       ]
+    },
+    {
+      "id": "8a06f04bece4324295f7",
+      "source": "경남도민일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OSXpCNU1mV0FKZHhwTzJuc0o0dXlpald2ZzJHOU03dXpLYXdIMWpmaDJSNGFoWTZiNERFYXBteFIyanVETUFKZGNVSGxHUEJHN29xTHhtbUZOZDBPWGd4ODcwNkZ5dVJCT3c?oc=5",
+      "title": "3177만 공감 1인칭 토스트 알바 시점…경남 매장도 주문 급증",
+      "published": "2026-12-14T17:00:00+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
     },
     {
       "id": "d3a45ffb70da15cc9d07",
