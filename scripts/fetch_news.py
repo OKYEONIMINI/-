@@ -120,6 +120,47 @@ NEWSPAPERS = [
         ["https://www.idomin.com/news/articleList.html"],
         r"articleView\.html\?idxno=\d+",
     ),
+        (
+        "서경방송",
+        "https://www.iscs.co.kr/",
+        "iscs.co.kr",
+        [],
+        [],
+        r"seq=\d+",
+    ),
+    (
+        "MBC경남",
+        "https://www.mbcgn.kr/",
+        "mbcgn.kr",
+        [],
+        [],
+        r"mbcgn\.kr",
+    ),
+    (
+        "KBS창원",
+        "https://news.kbs.co.kr/",
+        "news.kbs.co.kr",
+        [],
+        [],
+        r"ncd=\d+",
+    ),
+    (
+        "KNN",
+        "https://news.knn.co.kr/",
+        "news.knn.co.kr",
+        [],
+        [],
+        r"news\.knn\.co\.kr",
+    ),
+    (
+        "LG헬로비전 경남",
+        "https://news.lghellovision.net/",
+        "news.lghellovision.net",
+        [],
+        [],
+        r"articleView\.html\?idxno=\d+",
+    ),
+
 ]
 
 GYEONGNAM_REGIONS = [
