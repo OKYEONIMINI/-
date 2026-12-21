@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T05:29:23+09:00",
+  "updatedAt": "2026-12-22T07:29:52+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
     "2026-12-21",
@@ -62,26 +62,26 @@
       "url": "https://www.todayscs.com/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 307건 병합 (중복 제거 후 109건)",
-      "checked": "2026-12-22T05:29:23+09:00",
-      "lastSuccess": "2026-12-22T05:29:23+09:00",
+      "checked": "2026-12-22T07:29:52+09:00",
+      "lastSuccess": "2026-12-22T07:29:52+09:00",
       "completeDate": null
     },
     {
       "name": "경남일보",
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 270건)",
-      "checked": "2026-12-22T05:29:23+09:00",
-      "lastSuccess": "2026-12-22T05:29:23+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 268건)",
+      "checked": "2026-12-22T07:29:52+09:00",
+      "lastSuccess": "2026-12-22T07:29:52+09:00",
       "completeDate": null
     },
     {
       "name": "경남신문",
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 291건)",
-      "checked": "2026-12-22T05:29:23+09:00",
-      "lastSuccess": "2026-12-22T05:29:23+09:00",
+      "detail": "구글뉴스 보강 300건 병합 (중복 제거 후 234건)",
+      "checked": "2026-12-22T07:29:52+09:00",
+      "lastSuccess": "2026-12-22T07:29:52+09:00",
       "completeDate": null
     },
     {
@@ -89,48 +89,58 @@
       "url": "http://www.gndomin.com/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 296건)",
-      "checked": "2026-12-22T05:29:23+09:00",
-      "lastSuccess": "2026-12-22T05:29:23+09:00",
+      "checked": "2026-12-22T07:29:52+09:00",
+      "lastSuccess": "2026-12-22T07:29:52+09:00",
       "completeDate": null
     },
     {
       "name": "뉴스경남",
       "url": "https://www.newsgn.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 328건 병합 (중복 제거 후 222건)",
-      "checked": "2026-12-22T05:29:23+09:00",
-      "lastSuccess": "2026-12-22T05:29:23+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 329건 병합 (중복 제거 후 220건)",
+      "checked": "2026-12-22T07:29:52+09:00",
+      "lastSuccess": "2026-12-22T07:29:52+09:00",
       "completeDate": null
     },
     {
       "name": "경남미디어",
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 290건 병합 (중복 제거 후 78건)",
-      "checked": "2026-12-22T05:29:23+09:00",
-      "lastSuccess": "2026-12-22T05:29:23+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 283건 병합 (중복 제거 후 77건)",
+      "checked": "2026-12-22T07:29:52+09:00",
+      "lastSuccess": "2026-12-22T07:29:52+09:00",
       "completeDate": null
     },
     {
       "name": "경남매일",
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 304건 병합 (중복 제거 후 218건)",
-      "checked": "2026-12-22T05:29:23+09:00",
-      "lastSuccess": "2026-12-22T05:29:23+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 302건 병합 (중복 제거 후 215건)",
+      "checked": "2026-12-22T07:29:52+09:00",
+      "lastSuccess": "2026-12-22T07:29:52+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민일보",
       "url": "https://www.idomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 347건 병합 (중복 제거 후 289건)",
-      "checked": "2026-12-22T05:29:23+09:00",
-      "lastSuccess": "2026-12-22T05:29:23+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 347건 병합 (중복 제거 후 290건)",
+      "checked": "2026-12-22T07:29:52+09:00",
+      "lastSuccess": "2026-12-22T07:29:52+09:00",
       "completeDate": null
     }
   ],
   "articles": [
+    {
+      "id": "bdc56eaba678c2de9f1c",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44WlhyUVRHZFIxVVVRSV9iZ1BGNGJoVDdvNGM1YjA5aERhNHBtV0ZNR29DajlxQ1hhRTh5c1RKLVVnU1A3cmtDdWl0dlliT3ppV0phSFVyWnlaQQ?oc=5",
+      "title": "경남 도내 출근길 음주운전 올해만 481건 적발",
+      "published": "2026-12-21T23:55:49+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
     {
       "id": "5c1394a07c6d69416971",
       "source": "뉴스경남",
@@ -3534,6 +3544,16 @@
       "regions": [
         "창원시"
       ]
+    },
+    {
+      "id": "e2ad31d69cf77b27856c",
+      "source": "경남도민신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qaFd5Qzl0ZjVFZFN1UWMwOW9hWU41SUp2UEh3b2tzSzE3eWQ1TDhlWTBjd0RZRmVtWTBNdXUwWHJNOHdIbHFHUlU4WGozSGRBaEVTMnZEZFhjbFEzaEFKMGtpUmpzU2Iy?oc=5",
+      "title": "박완수 경남지사 “공공일자리 사업 맡을 주식회사 설립하자”",
+      "published": "2026-12-21T17:43:17+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
     },
     {
       "id": "5580241c4c41b1d28689",
@@ -12308,6 +12328,18 @@
       "jinju": false,
       "regions": [
         "김해시"
+      ]
+    },
+    {
+      "id": "11b938be6ce8d469b7ca",
+      "source": "뉴스경남",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5na0RGT0NzUjlXMEVPeDJ0ckFvUi05cy1VMW1iZ0d1OFBwTjJNa2RiQjV3cmxQblhuR251MGllRmdmRHJPWDVVN0poZkNZa3NwWGloTnhCaTZnNS13U0ppMEZ0bjdadHZt?oc=5",
+      "title": "의령군 화정면 산업팀장, 헌혈 100회 달성",
+      "published": "2026-12-20T09:54:00+09:00",
+      "category": "경제",
+      "jinju": false,
+      "regions": [
+        "의령군"
       ]
     },
     {
