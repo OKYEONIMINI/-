@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T03:35:05+09:00",
+  "updatedAt": "2026-12-22T05:29:23+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
     "2026-12-21",
@@ -62,8 +62,8 @@
       "url": "https://www.todayscs.com/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 307건 병합 (중복 제거 후 109건)",
-      "checked": "2026-12-22T03:35:05+09:00",
-      "lastSuccess": "2026-12-22T03:35:05+09:00",
+      "checked": "2026-12-22T05:29:23+09:00",
+      "lastSuccess": "2026-12-22T05:29:23+09:00",
       "completeDate": null
     },
     {
@@ -71,26 +71,26 @@
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 270건)",
-      "checked": "2026-12-22T03:35:05+09:00",
-      "lastSuccess": "2026-12-22T03:35:05+09:00",
+      "checked": "2026-12-22T05:29:23+09:00",
+      "lastSuccess": "2026-12-22T05:29:23+09:00",
       "completeDate": null
     },
     {
       "name": "경남신문",
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 292건)",
-      "checked": "2026-12-22T03:35:05+09:00",
-      "lastSuccess": "2026-12-22T03:35:05+09:00",
+      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 291건)",
+      "checked": "2026-12-22T05:29:23+09:00",
+      "lastSuccess": "2026-12-22T05:29:23+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민신문",
       "url": "http://www.gndomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 298건)",
-      "checked": "2026-12-22T03:35:05+09:00",
-      "lastSuccess": "2026-12-22T03:35:05+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 296건)",
+      "checked": "2026-12-22T05:29:23+09:00",
+      "lastSuccess": "2026-12-22T05:29:23+09:00",
       "completeDate": null
     },
     {
@@ -98,8 +98,8 @@
       "url": "https://www.newsgn.com/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 328건 병합 (중복 제거 후 222건)",
-      "checked": "2026-12-22T03:35:05+09:00",
-      "lastSuccess": "2026-12-22T03:35:05+09:00",
+      "checked": "2026-12-22T05:29:23+09:00",
+      "lastSuccess": "2026-12-22T05:29:23+09:00",
       "completeDate": null
     },
     {
@@ -107,30 +107,42 @@
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 290건 병합 (중복 제거 후 78건)",
-      "checked": "2026-12-22T03:35:05+09:00",
-      "lastSuccess": "2026-12-22T03:35:05+09:00",
+      "checked": "2026-12-22T05:29:23+09:00",
+      "lastSuccess": "2026-12-22T05:29:23+09:00",
       "completeDate": null
     },
     {
       "name": "경남매일",
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 304건 병합 (중복 제거 후 219건)",
-      "checked": "2026-12-22T03:35:05+09:00",
-      "lastSuccess": "2026-12-22T03:35:05+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 304건 병합 (중복 제거 후 218건)",
+      "checked": "2026-12-22T05:29:23+09:00",
+      "lastSuccess": "2026-12-22T05:29:23+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민일보",
       "url": "https://www.idomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 347건 병합 (중복 제거 후 285건)",
-      "checked": "2026-12-22T03:35:05+09:00",
-      "lastSuccess": "2026-12-22T03:35:05+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 347건 병합 (중복 제거 후 289건)",
+      "checked": "2026-12-22T05:29:23+09:00",
+      "lastSuccess": "2026-12-22T05:29:23+09:00",
       "completeDate": null
     }
   ],
   "articles": [
+    {
+      "id": "5c1394a07c6d69416971",
+      "source": "뉴스경남",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYd2FXQW1RMWp4b2FfSUpEWUdUNS1OZF9Teld2U1ozeklsRzNLWUFIeDlDb0xuZFlrWk1BNkNGWUMzc3pabWhTdzZkVGZDc2VMam1oM1QxSHNYaGI5SzVMaDhIejZaaGxseXFpM0EyaXZSUQ?oc=5",
+      "title": "“의령에선 버스도 공짜, 삶도 행복”…‘완전공영제’ 10대 뉴스 1위",
+      "published": "2026-12-21T23:14:29+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "의령군"
+      ]
+    },
     {
       "id": "4850da47c7de5b5a3b05",
       "source": "뉴스경남",
@@ -1151,6 +1163,18 @@
       "regions": []
     },
     {
+      "id": "a6869c02fc3df6fd869a",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vSmhGbGFJaXJYdUdLQXl4bzJ4LWVhS1JFQXBBYTAwWDNTMC1Fa3ZTTjRHeUdmbWU3eGMxbkhGY0lYeVQ4RnUxMEZTMllUMlhnMUlfM2NmRnE4dw?oc=5",
+      "title": "창녕 옥천사지서 고려시대 건물지 3동 확인",
+      "published": "2026-12-21T20:00:20+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "창녕군"
+      ]
+    },
+    {
       "id": "197732e57c9e10bf3f6d",
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9rMTgyOHpqbUwwWVJwQ1dsODRLc0F2TC1rSzg3bloxeUtwM211WHpOZnpLY2F5RUFYeUlKTGp4Q2ExZVhZRlB5SFNoOWpzWjZ6OTljR092NUR5QQ?oc=5",
@@ -1724,6 +1748,16 @@
       "regions": [
         "양산시"
       ]
+    },
+    {
+      "id": "3cf40afc9f11751a8be5",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2bk9VZUtPaVZVd2hRUUhDWW9hTmN5VkNyR3JpT25XQjhxSl9YaE0tTER5NVlUYW8yNDBCT3NndzY4LXlHMFktOHYzcUxkN2xCMVpyenV4N1Jta0ZOM0cxaS1ibHlRSTFhSXl3?oc=5",
+      "title": "민족통일경남협, 북한이탈주민과 평화통일 한마음대회",
+      "published": "2026-12-21T19:00:24+09:00",
+      "category": "스포츠",
+      "jinju": false,
+      "regions": []
     },
     {
       "id": "52fa6eaef876caca52f4",
