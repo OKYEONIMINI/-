@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:46:27+09:00",
+  "updatedAt": "2026-12-21T13:52:03+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
     "2026-12-21",
@@ -61,76 +61,189 @@
       "name": "투데이서경",
       "url": "https://www.todayscs.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 261건 병합 (중복 제거 후 88건)",
-      "checked": "2026-12-21T11:46:27+09:00",
-      "lastSuccess": "2026-12-21T11:46:27+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 262건 병합 (중복 제거 후 89건)",
+      "checked": "2026-12-21T13:52:03+09:00",
+      "lastSuccess": "2026-12-21T13:52:03+09:00",
       "completeDate": null
     },
     {
       "name": "경남일보",
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 255건)",
-      "checked": "2026-12-21T11:46:27+09:00",
-      "lastSuccess": "2026-12-21T11:46:27+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 253건)",
+      "checked": "2026-12-21T13:52:03+09:00",
+      "lastSuccess": "2026-12-21T13:52:03+09:00",
       "completeDate": null
     },
     {
       "name": "경남신문",
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 258건)",
-      "checked": "2026-12-21T11:46:27+09:00",
-      "lastSuccess": "2026-12-21T11:46:27+09:00",
+      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 260건)",
+      "checked": "2026-12-21T13:52:03+09:00",
+      "lastSuccess": "2026-12-21T13:52:03+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민신문",
       "url": "http://www.gndomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 283건)",
-      "checked": "2026-12-21T11:46:27+09:00",
-      "lastSuccess": "2026-12-21T11:46:27+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 286건)",
+      "checked": "2026-12-21T13:52:03+09:00",
+      "lastSuccess": "2026-12-21T13:52:03+09:00",
       "completeDate": null
     },
     {
       "name": "뉴스경남",
       "url": "https://www.newsgn.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 324건 병합 (중복 제거 후 202건)",
-      "checked": "2026-12-21T11:46:27+09:00",
-      "lastSuccess": "2026-12-21T11:46:27+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 321건 병합 (중복 제거 후 199건)",
+      "checked": "2026-12-21T13:52:03+09:00",
+      "lastSuccess": "2026-12-21T13:52:03+09:00",
       "completeDate": null
     },
     {
       "name": "경남미디어",
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 248건 병합 (중복 제거 후 68건)",
-      "checked": "2026-12-21T11:46:27+09:00",
-      "lastSuccess": "2026-12-21T11:46:27+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 240건 병합 (중복 제거 후 67건)",
+      "checked": "2026-12-21T13:52:03+09:00",
+      "lastSuccess": "2026-12-21T13:52:03+09:00",
       "completeDate": null
     },
     {
       "name": "경남매일",
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 325건 병합 (중복 제거 후 230건)",
-      "checked": "2026-12-21T11:46:27+09:00",
-      "lastSuccess": "2026-12-21T11:46:27+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 325건 병합 (중복 제거 후 232건)",
+      "checked": "2026-12-21T13:52:03+09:00",
+      "lastSuccess": "2026-12-21T13:52:03+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민일보",
       "url": "https://www.idomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 342건 병합 (중복 제거 후 270건)",
-      "checked": "2026-12-21T11:46:27+09:00",
-      "lastSuccess": "2026-12-21T11:46:27+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 347건 병합 (중복 제거 후 270건)",
+      "checked": "2026-12-21T13:52:03+09:00",
+      "lastSuccess": "2026-12-21T13:52:03+09:00",
       "completeDate": null
     }
   ],
   "articles": [
+    {
+      "id": "6b3ebc75714b41850533",
+      "source": "경남미디어",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByQlNXNE9OOWo4VjV2d1k2Qk9qS1JRZ3FaQmZBVWlsUmZrU1lWNUN4QUVoT1pYc2ZINFJHVXc3Q1JUZk5UQmNDaU1xQW5wOHdRajJxdU90UnZBc3Myd2hadUpHcXUxWjlzVjFz?oc=5",
+      "title": "경남 외국인 1년 새 1만 명 늘어…18개 시군 중 17곳 증가",
+      "published": "2026-12-21T13:36:03+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "0c62f4c8ceb0eabd8172",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sc1p3RmxWUGRFYUFWM1RaakpnQ0ktbEJtTG5qS0VWVVc5N1BKYUVZZzF3NzZRSXRrRG9ZZFFCMmE0WnMxU0ZTQzhuVFRRSy1UWDBYMmtXN3FGQQ?oc=5",
+      "title": "어김없이 찾아온 경남 ‘익명의 기부천사’…성금 5700만 원가량 기부",
+      "published": "2026-12-21T13:26:40+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "abf9355525aad2c7070c",
+      "source": "경남미디어",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nWUlUV0hBZDhGMzYtUTdMbDJxMmtDNVJWX0pNdENkaVU1TGhuMnFBV3h1Yk40QzZJT01nUHk0MDFkaFN5UU5jYTN6cm9rMEtzdjZ1dXEyYzMzbDVzdmVhZU1aWGlCZkJGdU1j?oc=5",
+      "title": "창녕·합천, 양파값 올랐는데 농가 몫은 줄었다",
+      "published": "2026-12-21T13:15:41+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "창녕군",
+        "합천군"
+      ]
+    },
+    {
+      "id": "63c5ebd4fc370558ee5c",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WSXRqQVBlbHFsVHRMenBCVDREMTFvU0U3UTV6SFdDb2g2eVM2UEVJc0x2blQwcXlidVRqb2ZFeXBkMnpKcjRTalotN2hnLWNocWp6Z2dkdnM?oc=5",
+      "title": "권순기 경남교육감 “청렴 2등급, 실효성 있는 개선책 마련을”",
+      "published": "2026-12-21T12:56:24+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "1d610df68541040ea1f3",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SVDNPeGpfdzBiem9iaTFFNjRtN2N0TnFRZ0FKa0hfamo3NU9NV0tfb054Q1Exb0pRdXVqXzY2MUp2R0ZSVU5pN3hWYm5QVmU4emFXMWFNeG4xZw?oc=5",
+      "title": "밀양시, 제8회 밀양 마틴캐럿 코리아컵 전국파크골프대회 성료",
+      "published": "2026-12-21T12:52:47+09:00",
+      "category": "스포츠",
+      "jinju": false,
+      "regions": [
+        "밀양시"
+      ]
+    },
+    {
+      "id": "59bcb88b617b835dd8fc",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1OQ1h5N2VzeW40amRsVzZVUUNkUGN3d1FXYU4yYkxueVB4cmFITnllWHhpVnA2MFlNbGh0Vmg0NlFOb3dydWFHcTc1T0tGbVNfcUJIcm5tVVg?oc=5",
+      "title": "밀양시, 지역사랑상품권 발행·운영 평가 ‘최우수 지방정부’ 선정",
+      "published": "2026-12-21T12:52:46+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "밀양시"
+      ]
+    },
+    {
+      "id": "35372cedbc6bc0e14072",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0xa3UyazVwYjc3R0Q3eXNRWC12SEZTdFhLWkhVcVZmTDFZSF9RRkM2UVJ5UEwxeVJKODlJUmRFM1VSTmRLQTc0dnlJdWs1TTJJV0gzR2pFQzV3UQ?oc=5",
+      "title": "합천군, 경남도 산림분야 시책평가 6개 부문 수상",
+      "published": "2026-12-21T12:52:45+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "합천군"
+      ]
+    },
+    {
+      "id": "81e42d824ca5e8d03071",
+      "source": "경남미디어",
+      "url": "https://www.mediagn.co.kr/news/articleView.html?idxno=31847",
+      "title": "“경남을 세계인이 찾는 K-웰니스 관광 중심지로”",
+      "published": "2026-12-21T11:51:56+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "3e31e514c39fa0376c7b",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2022710",
+      "title": "진주스포츠클럽, 첫 회장배 테니스대회 성황 열어",
+      "published": "2026-12-21T11:35:45+09:00",
+      "category": "스포츠",
+      "jinju": true,
+      "regions": [
+        "진주시"
+      ]
+    },
+    {
+      "id": "67c5e9c4c29342d88ef6",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2022702",
+      "title": "동원과기대, 차세대 AI 콜드체인 산학연 기술포럼",
+      "published": "2026-12-21T11:33:55+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": [
+        "양산시"
+      ]
+    },
     {
       "id": "e064c33acd8b41f45442",
       "source": "경남신문",
@@ -228,6 +341,16 @@
       ]
     },
     {
+      "id": "dd44c12201f6e8ed34a0",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2022709",
+      "title": "경남 기부천사 저소득 가정 의료비 지원 성금",
+      "published": "2026-12-21T11:13:30+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "78cb217f918db488d2e8",
       "source": "경남도민일보",
       "url": "https://www.idomin.com/news/articleView.html?idxno=2022692",
@@ -237,6 +360,28 @@
       "jinju": false,
       "regions": [
         "창원시"
+      ]
+    },
+    {
+      "id": "4a05421538675a2dcd28",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2022703",
+      "title": "양산부산대병원, 발달장애인 거점병원 10주년 심포지엄",
+      "published": "2026-12-21T11:04:35+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "e4dad8c16cc31e5a43bd",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2022704",
+      "title": "양산시, 여성안전협의체 회의 개최",
+      "published": "2026-12-21T11:04:29+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "양산시"
       ]
     },
     {
@@ -322,6 +467,40 @@
       "regions": [
         "김해시"
       ]
+    },
+    {
+      "id": "1bbc63717ca8c6018d93",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2022708",
+      "title": "창원·경남 임영웅 팬클럽 영웅시대 성금",
+      "published": "2026-12-21T11:02:24+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "창원시"
+      ]
+    },
+    {
+      "id": "276d61287dfc40114b4b",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2022707",
+      "title": "경남이주민센터, 송년감사잔치 열어",
+      "published": "2026-12-21T11:01:08+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": [
+        "창원시"
+      ]
+    },
+    {
+      "id": "99b45b2fd330926f455d",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2022706",
+      "title": "경남사회서비스원, 노인·장애인 재난 대피 교육",
+      "published": "2026-12-21T11:00:14+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": []
     },
     {
       "id": "d843c7bd2555c7f0d475",
@@ -410,6 +589,16 @@
       "regions": [
         "창원시"
       ]
+    },
+    {
+      "id": "8a5718c2801d2e1ebded",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBJaXpWUjkySHFKdUQyd3dpbXF3WXA0bWdLeTFkYlg2NFI4cHlfSU05N2RJRENVNk9TMnBhRFV3cDNkREdyZ2lfRFVDMWdRYkpES00xVUZYYlRUNHJLRFI1U2lKZjA5bTNyam5Z?oc=5",
+      "title": "부산시, 23일 연말연시 ‘부캉이’ 이모티콘 무료 배포",
+      "published": "2026-12-21T10:11:26+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
     },
     {
       "id": "d975bdadb63e81e807f9",
@@ -3136,6 +3325,18 @@
       ]
     },
     {
+      "id": "552df234a5c20454e015",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKVnlzNkNLTlJDM0U2emJqWHpLWFBLUjhkSEJaOFctLUVoUGJYY1UxdWY2c1QtLV85T0VUWnZEVlM5VmZ2MHNEZVVpLVBJYUhfM29RM0hlV05HZzdCUW5qckkwY1dtY1p0a0lB?oc=5",
+      "title": "31일 양산도시철도 개통 맞춰 사송신도시 버스 노선 통합 조정",
+      "published": "2026-12-20T17:46:35+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "양산시"
+      ]
+    },
+    {
       "id": "ac472899348de7da8c47",
       "source": "경남도민신문",
       "url": "http://www.gndomin.com/news/articleView.html?idxno=501860",
@@ -3841,6 +4042,16 @@
       "regions": []
     },
     {
+      "id": "cf42557a89147fc0826b",
+      "source": "경남도민신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zbTlEU1FWYlhQT3h2bVl6RTloNFNDck5MS1JoQ0NYRWVLU0VpQ0ptSzFXZXhySFpRWU1SZ3BkMHNwa2NfS3BpdzZzRXZWdGJnZXBHdVBEOWpVSE9wSWpqYWtTaWhxLWxD?oc=5",
+      "title": "성산소방서 SK테크노파크 겨울철 안전행보 방문",
+      "published": "2026-12-20T17:29:22+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "13f173f98397aa6d24e2",
       "source": "경남도민신문",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15a1d3bVVNNEM0YUhYMFUtSlhlbE1FcW9CTFhvaW5CVjQyUjgwNi1ITnpzcUk0NS1lRlFEa1VsMHBKRnNXY0xCNlBfRy1RZUhhTGk1cmxULVZ3Vi1sV0I3SHloaEZwRlJY?oc=5",
@@ -3956,6 +4167,18 @@
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KSTM1SjIwek5XSXpucENFTS1sWFR3TS0tVzR2clY4N3VWbkRLdXdNVWZUR2NPdUlwUHh5Y0ZxdlViWTlTY05VM2dWbDZxWnB3bnFyb1JIT1RXZw?oc=5",
       "title": "라이프오브더칠드런, 하동 취약계층 아동에 500만원",
+      "published": "2026-12-20T17:20:17+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "하동군"
+      ]
+    },
+    {
+      "id": "c96742f974bb7ecb8072",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1nWk82RFlURmtpRW5CTGw3ajBTZUFqak5BNXBnUTR2X0pPR1FzcEYyRWUtOGRvUWE0eXI3RFprMTZMYXdObjBWMS04akpuZnNtYWhUTFVmYXlhQ3djT3luY1Q1MGllT2RxNGNJ?oc=5",
+      "title": "라이프오브더칠드런, 하동 취약계층 아동에 500만원 전달",
       "published": "2026-12-20T17:20:17+09:00",
       "category": "지역",
       "jinju": false,
@@ -4080,6 +4303,50 @@
       "category": "사회",
       "jinju": false,
       "regions": []
+    },
+    {
+      "id": "8aa1781ed22568c7a9b5",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3RjgzY3hfN01raTRuVXpaam0wQlZ4SlQ1NjNHRmlWVFFxMHJ5WklJR0c3N2puczkwWVctWEQ0dzdPTE05UGJaRmFnZmpORG92UFE0SFBsX1FhWGI0Y2t4Yy1yWmJBQzZmbEZr?oc=5",
+      "title": "김해중부경찰서, 경남도 자치경찰대상 ‘기관 표창’",
+      "published": "2026-12-20T17:19:59+09:00",
+      "category": "정치",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "2bda9c92c4a40fe7e412",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZWUZyMWdJMGZyNlJUWW0yc0J6U2gydjdUT3UwcHdIUklESEtSRW5yNXVtVFVRaHVkLUVZWEJxMTEwLVh2SlREMXdMOFg2dGlOdEZFb09scEN6M3VoQkl4Vzc1U1V2N1lmdklN?oc=5",
+      "title": "남해군, 경남도 규제혁신 우수사례 ‘최우수상’",
+      "published": "2026-12-20T17:19:58+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "남해군"
+      ]
+    },
+    {
+      "id": "e37ad5e873d94dc14fc1",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41Vm9XOEtSdVJJMHl5bWhwcm1NZjRCOXVESVV5cVo4MzJQa18wRUMxUU9xMm9PVU5FUl91Y3hUZThiMWJGd3hNS2dTSEhDTmVJdUMwR1lEWDUzMG5KektTeDEyeG8tVHprd0pz?oc=5",
+      "title": "창원소방본부, 관계인 소방훈련 경진대회 시상식",
+      "published": "2026-12-20T17:19:56+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "736e5c819f3649ba2cd9",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ScnhyMU5xMERJOE16VDRTM05La2J5Y2owWFpySHg5dGR4SmxOV29hTHFCU2tKMlRkNDU5THh3NEZxT1dBajhzWU9SUDFYZDFBcVotXzQ4bHh5UWdESmJ4Qk9LbWlLUlRTX1Jn?oc=5",
+      "title": "양산시, 자살예방 우수 지방정부 ‘국무총리 표창’",
+      "published": "2026-12-20T17:19:54+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "양산시"
+      ]
     },
     {
       "id": "d05a3eb8099fdc8a2f6c",
@@ -4396,6 +4663,16 @@
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12TmxoOElPUEIxSW5WYlU2bnNFZlBvLXBZVkFNZ3Iyb1p5X0hlQjZMVWhmeU1MaXlUR2VicDFIcTdfczAyZWhzaHpkU0JlSThlTXhmaFZadE9Rdw?oc=5",
       "title": "광장/ 신문협회 광고협의회, 노석철 회장 선임",
+      "published": "2026-12-20T16:30:52+09:00",
+      "category": "정치",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "0446344ca5034b8dbf2e",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuWDBQU2tmSnZUVGNDU2paNU5aMWhfaEplNXl6ZHFVVTdMdVJ6Q2hYNTN4X25SMTBrX3hCSnhBWFhMVVlvenVsY1pCaTdabmlNekdTWkRWTUtYUmdGa3ZZSWhLejZjNjJmMlZZ?oc=5",
+      "title": "신문협회 광고협의회, 노석철 회장 선임",
       "published": "2026-12-20T16:30:52+09:00",
       "category": "정치",
       "jinju": false,
@@ -24782,6 +25059,16 @@
       "regions": []
     },
     {
+      "id": "f6899e3b299a612b7521",
+      "source": "뉴스경남",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3NXhNQmlpYjNSdW55eE5SZk9waU5vXzdXZWRTMFZzVFBjSDdpRnBfZ3ZXSFBCM2swQkhFeVJnWFZkenE3eVJWWmVSZ0lIeDR3ZlhDZzFFRGJVSXNfbklROEI2aXNFOEZa?oc=5",
+      "title": "임명 4시간 만에 ‘속전속결’ 재가…여야·진보야당·노동계 파장 확산",
+      "published": "2026-12-14T18:01:08+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "bd022db2eb209bbb8cf8",
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rQVhnWktDZWp5QVpkUXVlZWt4QnlmN2lmM2d5UFVwYmllRTRiSEkxR2dIZ2ZhODFKMWNHZmstZTNzNGItOGZmeG9rVy1Nak1YR0xlWTJtZi1EUQ?oc=5",
@@ -25825,6 +26112,16 @@
       "regions": []
     },
     {
+      "id": "724985961387368b22c9",
+      "source": "뉴스경남",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9IS183NHczZjlJVEtBR2NuSXZ1S2xvb0h4VEhMVE5FV3RLZWxzcGltZDdXZThsdHhvVWRBRGRSUzkwX2xfVXI0Q1NOeVBJTjVUMHZZaWlCOVVmczRRTmVVdXdMUFNnNm1z?oc=5",
+      "title": "변호사 895명 ‘曺 탄핵’ 규탄 시국선언",
+      "published": "2026-12-14T16:29:12+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "53a8a290df6212554131",
       "source": "경남도민일보",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43TmFkNnZmWnJJTTAtOVBoVEVvU2FMdWZfbW1yazZ6RkZCczdOQUZLYnQ1MmNDME9COU9zVWplb0tVOHdLLVMxaXdfdUhFb0x0b2JpbnMxNHJCamFWUjA0NklSM2EwRGx5Nnc?oc=5",
@@ -25997,6 +26294,18 @@
       "category": "사회",
       "jinju": false,
       "regions": []
+    },
+    {
+      "id": "ce9db0782656e158a64e",
+      "source": "경남도민일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GRWxaNzllakpYRE1pbkNMamVwXzR0TURybDhJTzFoSXFGLUlCTnJNZGhDbGNONHRSSENQbWFlM0xZMjhTRFFzbUMwVEpzR1d1VXhIeTU1UXJIVzYtZ3VnT2xDT21MSGpvOXc?oc=5",
+      "title": "김해시, 체육시설 개보수 공모 6개 선정…재정 부담 61% 줄여",
+      "published": "2026-12-14T16:19:27+09:00",
+      "category": "스포츠",
+      "jinju": false,
+      "regions": [
+        "김해시"
+      ]
     },
     {
       "id": "b11d65f0f585043135de",
@@ -26184,6 +26493,18 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xdlF1LUt4T3Zxdm5XNGdQZ2Q3ZkFjd0lTWWFDSS1NNWEzcXU3Yk1fcEF3UjFuTkNJNy1rM3gyNFVDaWZVNjN4RWhsd1VZZEJYcU5RMndCeEx4V3BYY0YxLXhCQmtCbVdQYmc?oc=5",
       "title": "국지도 60호선 부분 개통…함안 칠북교차로~검단교차로 2.3㎞ 교통편의 증진",
       "published": "2026-12-14T16:00:27+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "함안군"
+      ]
+    },
+    {
+      "id": "e17110aaed1a9df7287c",
+      "source": "뉴스경남",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DR3oxVmFKNXBrQVpsRVMxWFYzY0ZCZGN3Nk04SzdNNDB1Q1lXLS1kM3VScVgyZWRabXNTcTJyRHNVOVRWbjY1bTFLS3RIblNLdmh1d2JSTHdHNTdWV1VnOUI5WGVqdXdQ?oc=5",
+      "title": "함안군 신년 파격적 대규모 정기인사 예고…승진 대상자만 57명",
+      "published": "2026-12-14T15:58:45+09:00",
       "category": "지역",
       "jinju": false,
       "regions": [
