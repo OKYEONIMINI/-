@@ -2315,15 +2315,30 @@
           pressCounts[a.source] = (pressCounts[a.source] || 0) + 1;
         });
 
-        const pressPillsEl = document.getElementById("press-pills");
-        let pressHtml = `<button type="button" class="pill${state.selectedSource === "ALL" ? " active" : ""}" data-press="ALL">전체 <span class="pill-count">${articlesForPress.length}</span></button>`;
-        sources.forEach((s) => {
-          const c = pressCounts[s.name] || 0;
-          const active = state.selectedSource === s.name ? " active" : "";
-          const hasItems = c > 0 ? " has-items" : "";
-          pressHtml += `<button type="button" class="pill${active}${hasItems}" data-press="${escapeHtml(s.name)}">${escapeHtml(s.name)} <span class="pill-count">${c}</span></button>`;
-        });
-        pressPillsEl.innerHTML = pressHtml;
+            const BROADCAST_NAMES = new Set(["서경방송", "MBC경남", "KBS창원", "KNN", "LG헬로비전 경남"]);
+    const makePill = (s) => {
+      const c = pressCounts[s.name] || 0;
+      const active = state.selectedSource === s.name ? " active" : "";
+      const hasItems = c > 0 ? " has-items" : "";
+      return `<button type="button" class="pill${active}${hasItems}" data-press="${escapeHtml(s.name)}">${escapeHtml(s.name)} <span class="pill-count">${c}</span></button>`;
+    };
+
+    const pressPillsEl = document.getElementById("press-pills");
+    let pressHtml = `<button type="button" class="pill${state.selectedSource === "ALL" ? " active" : ""}" data-press="ALL">전체 <span class="pill-count">${articlesForPress.length}</span></button>`;
+    sources.filter((s) => !BROADCAST_NAMES.has(s.name)).forEach((s) => {
+      pressHtml += makePill(s);
+    });
+    pressPillsEl.innerHTML = pressHtml;
+
+    const broadcastPillsEl = document.getElementById("broadcast-pills");
+    if (broadcastPillsEl) {
+      let bcHtml = "";
+      sources.filter((s) => BROADCAST_NAMES.has(s.name)).forEach((s) => {
+        bcHtml += makePill(s);
+      });
+      broadcastPillsEl.innerHTML = bcHtml;
+    }
+
 
         const regionCounts = {};
         GYEONGNAM_REGIONS.forEach((r) => { regionCounts[r] = 0; });
