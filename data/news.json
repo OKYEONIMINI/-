@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:44:56+09:00",
+  "updatedAt": "2026-12-21T23:43:46+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
     "2026-12-21",
@@ -62,71 +62,71 @@
       "url": "https://www.todayscs.com/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 307건 병합 (중복 제거 후 108건)",
-      "checked": "2026-12-21T21:44:56+09:00",
-      "lastSuccess": "2026-12-21T21:44:56+09:00",
+      "checked": "2026-12-21T23:43:46+09:00",
+      "lastSuccess": "2026-12-21T23:43:46+09:00",
       "completeDate": null
     },
     {
       "name": "경남일보",
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 200건 병합 (중복 제거 후 202건)",
-      "checked": "2026-12-21T21:44:56+09:00",
-      "lastSuccess": "2026-12-21T21:44:56+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 271건)",
+      "checked": "2026-12-21T23:43:46+09:00",
+      "lastSuccess": "2026-12-21T23:43:46+09:00",
       "completeDate": null
     },
     {
       "name": "경남신문",
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 282건)",
-      "checked": "2026-12-21T21:44:56+09:00",
-      "lastSuccess": "2026-12-21T21:44:56+09:00",
+      "detail": "구글뉴스 보강 300건 병합 (중복 제거 후 236건)",
+      "checked": "2026-12-21T23:43:46+09:00",
+      "lastSuccess": "2026-12-21T23:43:46+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민신문",
       "url": "http://www.gndomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 300건)",
-      "checked": "2026-12-21T21:44:56+09:00",
-      "lastSuccess": "2026-12-21T21:44:56+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 298건)",
+      "checked": "2026-12-21T23:43:46+09:00",
+      "lastSuccess": "2026-12-21T23:43:46+09:00",
       "completeDate": null
     },
     {
       "name": "뉴스경남",
       "url": "https://www.newsgn.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 326건 병합 (중복 제거 후 222건)",
-      "checked": "2026-12-21T21:44:56+09:00",
-      "lastSuccess": "2026-12-21T21:44:56+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 327건 병합 (중복 제거 후 223건)",
+      "checked": "2026-12-21T23:43:46+09:00",
+      "lastSuccess": "2026-12-21T23:43:46+09:00",
       "completeDate": null
     },
     {
       "name": "경남미디어",
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 292건 병합 (중복 제거 후 77건)",
-      "checked": "2026-12-21T21:44:56+09:00",
-      "lastSuccess": "2026-12-21T21:44:56+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 221건 병합 (중복 제거 후 78건)",
+      "checked": "2026-12-21T23:43:46+09:00",
+      "lastSuccess": "2026-12-21T23:43:46+09:00",
       "completeDate": null
     },
     {
       "name": "경남매일",
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 314건 병합 (중복 제거 후 237건)",
-      "checked": "2026-12-21T21:44:56+09:00",
-      "lastSuccess": "2026-12-21T21:44:56+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 299건 병합 (중복 제거 후 218건)",
+      "checked": "2026-12-21T23:43:46+09:00",
+      "lastSuccess": "2026-12-21T23:43:46+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민일보",
       "url": "https://www.idomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 348건 병합 (중복 제거 후 287건)",
-      "checked": "2026-12-21T21:44:56+09:00",
-      "lastSuccess": "2026-12-21T21:44:56+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 349건 병합 (중복 제거 후 290건)",
+      "checked": "2026-12-21T23:43:46+09:00",
+      "lastSuccess": "2026-12-21T23:43:46+09:00",
       "completeDate": null
     }
   ],
@@ -3786,6 +3786,30 @@
       ]
     },
     {
+      "id": "904ebc9624016a41986a",
+      "source": "경남일보",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNRGVlSDFMN1g4WWRCa0M3aW93QU9CNFVKYXY5OFBzSEFkYXRIcm41RDkyNEoxZ1d2Tmc2R3hneUNsRWIwZU5sOUdHb0k0a0FmTy10cXkxcmUxUjNWdnZHZjN2ZkxSdVFxbjdZ?oc=5",
+      "title": "산청군 차황면, 주말 어르신 돌봄공백 없앤다",
+      "published": "2026-12-21T17:03:34+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "산청군"
+      ]
+    },
+    {
+      "id": "e7453276dac8fe1abf49",
+      "source": "경남일보",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5na3h4SXFnNVAtSk9GNVBqOXZNc3I3X21aYlhVUmczR0R0WUNkU01pbzRadXJ2MUh2NG1qVWZ4S09nZl9jS2VVUGRUSkc1R0ZybDNheUloOXVjb3pqMmx6TWNRQURCRmQ1LWNN?oc=5",
+      "title": "남해군, 2027년부터 택시 기본요금 5500원",
+      "published": "2026-12-21T17:03:34+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "남해군"
+      ]
+    },
+    {
       "id": "8e3ba6ebda30bcee46a3",
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05cFRLUzkxYXNQeS1zdlowdm5xSDJHenFLRWhNMGlJMTZtNEl2Vko5M0hEMXdBSjN0SjBtbTM5ZG1iQ2xFLUR0ZFFJZU1jV0Rtb3otQzZmYmoydw?oc=5",
@@ -3809,6 +3833,28 @@
       "regions": [
         "사천시"
       ]
+    },
+    {
+      "id": "77ca79765073cdbf0128",
+      "source": "경남일보",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2aGVfaFhMek52VXVCVWJYb1FaQ0V2Z2g5OXRGRG1wYWtmbTZkdUJyWHFKSFlxaXllbV84UDVIUkEzcUt4N2JrWEdNa0Y5RGZaclRWWjZwSmNZWGdxZ1ZDNVgxMG9BN2RETF9N?oc=5",
+      "title": "밀양시 ‘국가유산 활용 우수사업’ 선정",
+      "published": "2026-12-21T17:00:09+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "밀양시"
+      ]
+    },
+    {
+      "id": "e72d240c4e7d159bf63d",
+      "source": "경남일보",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5EcUVOVXYwWXgzYW1tRDhkVWNqUW5tVWEyUHJ6MnhhT2Vzdy1yNW5KM0F1RmMwQ29MUm96OTlHVnNmYUxTQzZ2Q051SmpxdkRyQUttRnRYSXprSGpJV1NRb1ZCT3prNzFCbzRr?oc=5",
+      "title": "라온아트앤컬처 ‘시니어 스토리텔러 양성과정’ 성료",
+      "published": "2026-12-21T16:55:03+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
     },
     {
       "id": "4066a843181b0396db0d",
@@ -4217,6 +4263,30 @@
       "category": "지역",
       "jinju": false,
       "regions": []
+    },
+    {
+      "id": "382ce3bd881faaca106e",
+      "source": "경남일보",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82VEpDQWRlTVF0S3g1eGJiUWtNNkpCNWhIU2E3LWlHWlpXQWVsR2dtLWo4dXMtSkxybEJMdVprb1lMVTk4UkJFWlRNR2EwTE5FV0M4UGVYZE9RMWp2YzdDUGo0S3dFZndKNnJ3?oc=5",
+      "title": "통영시드림스타트, 딸기케이크 만들기 프로그램 운영",
+      "published": "2026-12-21T16:09:40+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "통영시"
+      ]
+    },
+    {
+      "id": "a47b43221730f27c7eff",
+      "source": "경남일보",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SaE9LU2RhVHlvRE1SQ3FtVm5uRHJpaHVrQms0QVY3eU1sVFc0UWFIZGI4cldNYXZzdVpLbDYtQWtlaWxXWE9aYmY4VW1UVE4yTkd0eHdVcGh2VFBQT1BWUGZFWFJQVjZxZG4w?oc=5",
+      "title": "산청군, 2026년 드림스타트 운영위원회 개최",
+      "published": "2026-12-21T16:09:40+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "산청군"
+      ]
     },
     {
       "id": "62f5a39cc3062963cb76",
@@ -5085,6 +5155,16 @@
       "regions": [
         "김해시"
       ]
+    },
+    {
+      "id": "e72645ca326d99d8dfc9",
+      "source": "경남매일",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EVzM0aXZ2NW9IVzV6QzFRbllwb2tKUERZUmNLVFdxcTR0VllaRVFKNTBhaXhDeW0wMDNHY1VPZUpGTnZ1WEIxZlZsYjhpcDlZb01rVFh1eHZqM3dQWUxBNkNMa2NnZw?oc=5",
+      "title": "‘안방 골가뭄’해소 홈 첫승 도전",
+      "published": "2026-12-21T14:30:23+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
     },
     {
       "id": "dba3ef3c39147207aa94",
@@ -18001,6 +18081,18 @@
       "jinju": false,
       "regions": [
         "창원시"
+      ]
+    },
+    {
+      "id": "c522ed90b2450e4e9c71",
+      "source": "경남미디어",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qbnRuOF9FdUt4Y19qdHNWRlJZdzlvQlpzWl9xa2M0ZFpDM2pMUXZscWFKUGpkUTAyN1pQeWczNmxRT29KMXY3RTBxRS1rZm1GQk9IeVdDRzV5YVhYT3lkNEFSai11UmtHLVZr?oc=5",
+      "title": "함안군, 주거용 위반건축물 한시적 사용승인 추진",
+      "published": "2026-12-17T17:00:00+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "함안군"
       ]
     },
     {
