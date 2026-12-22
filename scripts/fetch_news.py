@@ -145,12 +145,14 @@ NEWSPAPERS = [
     ),
 
 
-    (
+        (
         "KBS창원",
         "https://news.kbs.co.kr/",
         "news.kbs.co.kr",
         [],
-        [],
+        [
+            "https://news.kbs.co.kr/",
+        ],
         r"ncd=\d+",
     ),
     (
@@ -158,17 +160,22 @@ NEWSPAPERS = [
         "https://news.knn.co.kr/",
         "news.knn.co.kr",
         [],
-        [],
-        r"news\.knn\.co\.kr",
+        [
+            "https://news.knn.co.kr/",
+        ],
+        r"news/article/\d+",
     ),
     (
         "LG헬로비전 경남",
         "https://news.lghellovision.net/",
         "news.lghellovision.net",
         [],
-        [],
+        [
+            "https://news.lghellovision.net/news/articleList.html?sc_area_code=A1N5&view_type=sm",
+        ],
         r"articleView\.html\?idxno=\d+",
     ),
+
 
 ]
 
