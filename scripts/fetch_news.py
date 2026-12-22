@@ -699,10 +699,18 @@ def main() -> int:
         reverse=True,
     )
 
-    for a in merged:
+        for a in merged:
         u = str(a.get("url") or "")
         if "iscs.co.kr/?" in u:
             a["url"] = u.replace("iscs.co.kr/?", "iscs.co.kr/ch8/?", 1)
+        if a.get("source") == "서경방송":
+            t = re.sub(r"\s+", " ", str(a.get("title") or "")).strip()
+            t = re.split(r"\s*(?:\[앵커\]|\[기자\]|\(남\)|\(여\)|\(앵커\))", t, maxsplit=1)[0].strip()
+            if len(t) > 70:
+                t = re.split(r"(?<=[.!?])\s+", t, maxsplit=1)[0].strip()
+            if len(t) > 70:
+                t = t[:68].rstrip() + "..."
+            a["title"] = t
 
     seen_mbc = {a.get("url") for a in merged}
     for i in range(3):
