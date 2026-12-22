@@ -689,6 +689,8 @@ def main() -> int:
             for a in by_url.values()
             if "news.iscs.co.kr" not in str(a.get("url") or "")
             and not re.fullmatch(r"seq=\d+", str(a.get("title") or "").strip())
+            and not (a.get("source") in ("서경방송", "MBC경남") and "news.google.com" in str(a.get("url") or ""))
+
             and (
                 a.get("source") not in ("KBS창원", "KNN", "LG헬로비전 경남")
                 or bool(a.get("regions"))
