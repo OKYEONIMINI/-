@@ -704,6 +704,32 @@ def main() -> int:
         if "iscs.co.kr/?" in u:
             a["url"] = u.replace("iscs.co.kr/?", "iscs.co.kr/ch8/?", 1)
 
+    seen_mbc = {a.get("url") for a in merged}
+    for i in range(3):
+        d = (dt.datetime.now(KST) - dt.timedelta(days=i)).strftime("%Y-%m-%d")
+        list_url = f"https://mbcgn.kr/01_new/new01_3.asp?to_date={d}&ndate={d}&calp=&list=N"
+        try:
+            req = urllib.request.Request(list_url, headers=BROWSER_HEADERS)
+            raw_html = urllib.request.urlopen(req, timeout=REQUEST_TIMEOUT).read().decode("utf-8", "ignore")
+            for idx, title in re.findall(r'NewsViewFunc\((\d+)\)"\s*title="([^"]+)"', raw_html):
+                art_url = f"https://mbcgn.kr/01_new/new01_view.asp?idx={idx}"
+                if art_url in seen_mbc:
+                    continue
+                clean_title = html.unescape(title).strip()
+                seen_mbc.add(art_url)
+                merged.append({
+                    "id": make_id(art_url),
+                    "source": "MBC경남",
+                    "url": art_url,
+                    "title": clean_title,
+                    "published": f"{d}T12:00:00+09:00",
+                    "category": "미분류",
+                    "jinju": "진주" in clean_title,
+                    "regions": [r for r in GYEONGNAM_REGIONS if r[:-1] in clean_title],
+                })
+        except Exception as e:
+            print(f"[WARN] MBC경남 {d} fetch failed: {e}")
+    merged.sort(key=lambda a: str(a.get("published") or ""), reverse=True)
 
     dates = sorted(
         {
