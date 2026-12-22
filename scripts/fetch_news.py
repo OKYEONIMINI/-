@@ -139,11 +139,14 @@ NEWSPAPERS = [
         "https://mbcgn.kr/",
         "mbcgn.kr",
         [],
-        [
-            "https://mbcgn.kr/01_new/new01_3.asp",
-            "https://mbcgn.kr/01_new/new02.asp?ct=19",
-            "https://mbcgn.kr/",
+                [
+            f"https://mbcgn.kr/01_new/new01_3.asp?to_date={d}&ndate={d}&calp=&list=N"
+            for d in [
+                (dt.datetime.now(KST) - dt.timedelta(days=i)).strftime("%Y-%m-%d")
+                for i in range(3)
+            ]
         ],
+
         r"new01_view\.asp\?idx=\d+",
     ),
 
