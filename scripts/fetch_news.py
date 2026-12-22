@@ -677,11 +677,17 @@ def main() -> int:
         print("[GUARD] Total fetched articles == 0. Leaving data/news.json untouched.")
         return 0
 
-    merged = sorted(
-        by_url.values(),
+        merged = sorted(
+        (
+            a
+            for a in by_url.values()
+            if "news.iscs.co.kr" not in str(a.get("url") or "")
+            and not re.fullmatch(r"seq=\d+", str(a.get("title") or "").strip())
+        ),
         key=lambda a: str(a.get("published") or ""),
         reverse=True,
     )
+
     dates = sorted(
         {
             str(a.get("published") or "")[:10]
