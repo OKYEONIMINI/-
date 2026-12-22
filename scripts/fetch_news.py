@@ -120,16 +120,19 @@ NEWSPAPERS = [
         ["https://www.idomin.com/news/articleList.html"],
         r"articleView\.html\?idxno=\d+",
     ),
-            (
+                (
         "서경방송",
         "https://www.iscs.co.kr/",
         "iscs.co.kr",
         [],
         [
+            "https://www.iscs.co.kr/ch8/?bct=03&mct=02",
+            "https://www.iscs.co.kr/ch8/?bct=03&mct=02&sct=01",
             "https://www.iscs.co.kr/ch8/?bct=03&mct=01&sct=01",
         ],
-        r"ch8/.*seq=\d+",
+        r"seq=\d+",
     ),
+
 
         (
         "MBC경남",
