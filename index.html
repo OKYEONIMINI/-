@@ -2800,6 +2800,14 @@
         state.page = 1;
         renderAll();
       });
+          document.getElementById("broadcast-pills").addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-press]");
+      if (!btn) return;
+      state.selectedSource = btn.dataset.press;
+      state.page = 1;
+      renderAll();
+    });
+
 
       document.getElementById("region-pills").addEventListener("click", (e) => {
         const btn = e.target.closest("button[data-region]");
