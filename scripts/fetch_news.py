@@ -690,6 +690,12 @@ def main() -> int:
             if "news.iscs.co.kr" not in str(a.get("url") or "")
             and not re.fullmatch(r"seq=\d+", str(a.get("title") or "").strip())
         ),
+                    and (
+                a.get("source") not in ("KBS창원", "KNN")
+                or bool(a.get("regions"))
+                or any(k in str(a.get("title") or "") for k in ("경남", "경상남도", "부울경", "서부경남", "동부경남"))
+            )
+
         key=lambda a: str(a.get("published") or ""),
         reverse=True,
     )
