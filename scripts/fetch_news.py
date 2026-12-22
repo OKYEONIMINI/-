@@ -120,22 +120,26 @@ NEWSPAPERS = [
         ["https://www.idomin.com/news/articleList.html"],
         r"articleView\.html\?idxno=\d+",
     ),
-        (
+            (
         "서경방송",
-        "https://www.iscs.co.kr/",
+        "https://news.iscs.co.kr/",
         "iscs.co.kr",
         [],
-        [],
-        r"seq=\d+",
+        [
+            "https://news.iscs.co.kr/",
+            "https://www.iscs.co.kr/ch8/?bct=03&mct=02&sct=01",
+        ],
+        r"(seq=\d+|articleView)",
     ),
     (
         "MBC경남",
         "https://www.mbcgn.kr/",
         "mbcgn.kr",
         [],
-        [],
-        r"mbcgn\.kr",
+        ["https://mbcgn.kr/01_new/new01.asp"],
+        r"new01_view\.asp\?idx=\d+",
     ),
+
     (
         "KBS창원",
         "https://news.kbs.co.kr/",
