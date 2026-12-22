@@ -677,7 +677,7 @@ def main() -> int:
         print("[GUARD] Total fetched articles == 0. Leaving data/news.json untouched.")
         return 0
 
-        merged = sorted(
+    merged = sorted(
         (
             a
             for a in by_url.values()
