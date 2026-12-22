@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T09:45:21+09:00",
+  "updatedAt": "2026-12-22T10:10:50+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
     "2026-12-22",
@@ -15,7 +15,6 @@
     "2026-12-12",
     "2026-12-11",
     "2026-12-07",
-    "2026-11-27",
     "2026-11-25",
     "2026-09-29",
     "2026-08-25",
@@ -73,8 +72,8 @@
       "url": "https://www.todayscs.com/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 307건 병합 (중복 제거 후 108건)",
-      "checked": "2026-12-22T09:45:21+09:00",
-      "lastSuccess": "2026-12-22T09:45:21+09:00",
+      "checked": "2026-12-22T10:10:50+09:00",
+      "lastSuccess": "2026-12-22T10:10:50+09:00",
       "completeDate": null
     },
     {
@@ -82,111 +81,329 @@
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 266건)",
-      "checked": "2026-12-22T09:45:21+09:00",
-      "lastSuccess": "2026-12-22T09:45:21+09:00",
+      "checked": "2026-12-22T10:10:50+09:00",
+      "lastSuccess": "2026-12-22T10:10:50+09:00",
       "completeDate": null
     },
     {
       "name": "경남신문",
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 285건)",
-      "checked": "2026-12-22T09:45:21+09:00",
-      "lastSuccess": "2026-12-22T09:45:21+09:00",
+      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 283건)",
+      "checked": "2026-12-22T10:10:50+09:00",
+      "lastSuccess": "2026-12-22T10:10:50+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민신문",
       "url": "http://www.gndomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 290건)",
-      "checked": "2026-12-22T09:45:21+09:00",
-      "lastSuccess": "2026-12-22T09:45:21+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 300건 병합 (중복 제거 후 266건)",
+      "checked": "2026-12-22T10:10:50+09:00",
+      "lastSuccess": "2026-12-22T10:10:50+09:00",
       "completeDate": null
     },
     {
       "name": "뉴스경남",
       "url": "https://www.newsgn.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 328건 병합 (중복 제거 후 205건)",
-      "checked": "2026-12-22T09:45:21+09:00",
-      "lastSuccess": "2026-12-22T09:45:21+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 328건 병합 (중복 제거 후 204건)",
+      "checked": "2026-12-22T10:10:50+09:00",
+      "lastSuccess": "2026-12-22T10:10:50+09:00",
       "completeDate": null
     },
     {
       "name": "경남미디어",
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 276건 병합 (중복 제거 후 77건)",
-      "checked": "2026-12-22T09:45:21+09:00",
-      "lastSuccess": "2026-12-22T09:45:21+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 277건 병합 (중복 제거 후 76건)",
+      "checked": "2026-12-22T10:10:50+09:00",
+      "lastSuccess": "2026-12-22T10:10:50+09:00",
       "completeDate": null
     },
     {
       "name": "경남매일",
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 301건 병합 (중복 제거 후 216건)",
-      "checked": "2026-12-22T09:45:21+09:00",
-      "lastSuccess": "2026-12-22T09:45:21+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 299건 병합 (중복 제거 후 215건)",
+      "checked": "2026-12-22T10:10:50+09:00",
+      "lastSuccess": "2026-12-22T10:10:50+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민일보",
       "url": "https://www.idomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 347건 병합 (중복 제거 후 286건)",
-      "checked": "2026-12-22T09:45:21+09:00",
-      "lastSuccess": "2026-12-22T09:45:21+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 147건 병합 (중복 제거 후 182건)",
+      "checked": "2026-12-22T10:10:50+09:00",
+      "lastSuccess": "2026-12-22T10:10:50+09:00",
       "completeDate": null
     },
     {
       "name": "서경방송",
       "url": "https://www.iscs.co.kr/",
       "status": "partial",
-      "detail": "원문 1건 + 구글뉴스 보강 9건 병합 (중복 제거 후 9건)",
-      "checked": "2026-12-22T09:45:21+09:00",
-      "lastSuccess": "2026-12-22T09:45:21+09:00",
+      "detail": "원문 1건 + 구글뉴스 보강 15건 병합 (중복 제거 후 8건)",
+      "checked": "2026-12-22T10:10:50+09:00",
+      "lastSuccess": "2026-12-22T10:10:50+09:00",
       "completeDate": null
     },
     {
       "name": "MBC경남",
       "url": "https://mbcgn.kr/",
       "status": "partial",
-      "detail": "구글뉴스 보강 200건 병합 (중복 제거 후 18건)",
-      "checked": "2026-12-22T09:45:21+09:00",
-      "lastSuccess": "2026-12-22T09:45:21+09:00",
+      "detail": "구글뉴스 보강 119건 병합 (중복 제거 후 18건)",
+      "checked": "2026-12-22T10:10:50+09:00",
+      "lastSuccess": "2026-12-22T10:10:50+09:00",
       "completeDate": null
     },
     {
       "name": "KBS창원",
       "url": "https://news.kbs.co.kr/",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 310건)",
-      "checked": "2026-12-22T09:45:21+09:00",
-      "lastSuccess": "2026-12-22T09:45:21+09:00",
+      "detail": "구글뉴스 보강 300건 병합 (중복 제거 후 250건)",
+      "checked": "2026-12-22T10:10:50+09:00",
+      "lastSuccess": "2026-12-22T10:10:50+09:00",
       "completeDate": null
     },
     {
       "name": "KNN",
       "url": "https://news.knn.co.kr/",
       "status": "partial",
-      "detail": "원문 21건 + 구글뉴스 보강 182건 병합 (중복 제거 후 122건)",
-      "checked": "2026-12-22T09:45:21+09:00",
-      "lastSuccess": "2026-12-22T09:45:21+09:00",
+      "detail": "원문 25건 + 구글뉴스 보강 197건 병합 (중복 제거 후 124건)",
+      "checked": "2026-12-22T10:10:50+09:00",
+      "lastSuccess": "2026-12-22T10:10:50+09:00",
       "completeDate": null
     },
     {
       "name": "LG헬로비전 경남",
       "url": "https://news.lghellovision.net/",
       "status": "partial",
-      "detail": "원문 31건 + 구글뉴스 보강 203건 병합 (중복 제거 후 193건)",
-      "checked": "2026-12-22T09:45:21+09:00",
-      "lastSuccess": "2026-12-22T09:45:21+09:00",
+      "detail": "원문 31건 + 구글뉴스 보강 303건 병합 (중복 제거 후 259건)",
+      "checked": "2026-12-22T10:10:50+09:00",
+      "lastSuccess": "2026-12-22T10:10:50+09:00",
       "completeDate": null
     }
   ],
   "articles": [
+    {
+      "id": "09d26b4f78455ec5a364",
+      "source": "LG헬로비전 경남",
+      "url": "https://news.lghellovision.net/news/articleView.html?idxno=566925",
+      "title": "경남도, 지역사회와 취약계층 겨울나기 '지원'",
+      "published": "2026-12-22T10:11:34+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "15f9879cec3e260dade4",
+      "source": "LG헬로비전 경남",
+      "url": "https://news.lghellovision.net/news/articleView.html?idxno=566922",
+      "title": "정영식 제6대 창원상공회의소 회장 취임",
+      "published": "2026-12-22T10:11:34+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "07f428cc965678475a19",
+      "source": "LG헬로비전 경남",
+      "url": "https://news.lghellovision.net/news/articleView.html?idxno=566844",
+      "title": "양산시의회, 내년 예산 69억 원 삭감…1조 7,728억 원 확정",
+      "published": "2026-12-22T10:11:34+09:00",
+      "category": "정치",
+      "jinju": false,
+      "regions": [
+        "양산시"
+      ]
+    },
+    {
+      "id": "96b53a12bf5e23256fff",
+      "source": "LG헬로비전 경남",
+      "url": "https://news.lghellovision.net/news/articleView.html?idxno=566883",
+      "title": "'읽는 학교, 토론하는 교실' 경남교육청, 독서토론교육 대전환 선포",
+      "published": "2026-12-22T10:11:34+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "49ed078bfbdf2ab60a41",
+      "source": "LG헬로비전 경남",
+      "url": "https://news.lghellovision.net/news/articleView.html?idxno=566878",
+      "title": "창원 북면·동읍 주민 \"창원제2국가산단 규모 축소 반대\"",
+      "published": "2026-12-22T10:11:34+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "창원시"
+      ]
+    },
+    {
+      "id": "c1ef37a54bac384e1cb0",
+      "source": "LG헬로비전 경남",
+      "url": "https://news.lghellovision.net/news/articleView.html?idxno=566730",
+      "title": "일본 사야마시 청소년 교류단, 통영 찾아",
+      "published": "2026-12-22T10:11:34+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "통영시"
+      ]
+    },
+    {
+      "id": "28a551b46ce88396fd03",
+      "source": "LG헬로비전 경남",
+      "url": "https://news.lghellovision.net/news/articleView.html?idxno=566726",
+      "title": "창원과학체험관, 크리스마스 과학 행사 2천 명 찾아",
+      "published": "2026-12-22T10:11:34+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "창원시"
+      ]
+    },
+    {
+      "id": "7153e8bf87684fad470c",
+      "source": "LG헬로비전 경남",
+      "url": "https://news.lghellovision.net/news/articleView.html?idxno=566610",
+      "title": "경남 함안, 대한민국 여섯 번째 '고도' 지정",
+      "published": "2026-12-22T10:11:34+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "함안군"
+      ]
+    },
+    {
+      "id": "264e79c0ad0307c8cdf5",
+      "source": "KNN",
+      "url": "https://news.knn.co.kr/news/article/196096",
+      "title": "통영 해상풍력 사업, 민관협의체 추진 사회",
+      "published": "2026-12-22T10:11:31+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": [
+        "통영시"
+      ]
+    },
+    {
+      "id": "628f53bceb02504bb89b",
+      "source": "KNN",
+      "url": "https://news.knn.co.kr/news/article/196097",
+      "title": "[아트앤컬쳐] - 연말의 따뜻한 위로, 생활문화",
+      "published": "2026-12-22T10:11:31+09:00",
+      "category": "문화",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "8bdf4f8ef6a39c3236e4",
+      "source": "KNN",
+      "url": "https://news.knn.co.kr/news/article/196099",
+      "title": "[건강365]-어린이 근시, 저농도 아트로핀 건강",
+      "published": "2026-12-22T10:11:31+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "3242940ec5dee8fa1b71",
+      "source": "KNN",
+      "url": "https://news.knn.co.kr/news/article/196091",
+      "title": "부산대 학생총회, 새벽 2시 끝났다 정치",
+      "published": "2026-12-22T10:11:31+09:00",
+      "category": "정치",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "e220c019f8f9892a8692",
+      "source": "KNN",
+      "url": "https://news.knn.co.kr/news/article/196092",
+      "title": "부산회생법원, '대법원장 탄핵소추'에 유감 입장 표명 사회",
+      "published": "2026-12-22T10:11:31+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "c010d89f3f3bad359240",
+      "source": "KNN",
+      "url": "https://news.knn.co.kr/news/article/196093",
+      "title": "부산 다가구주택에서 불, 20분 만에 꺼져 사건사고",
+      "published": "2026-12-22T10:11:31+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "9f19b1aa467c3ea5cdfd",
+      "source": "KNN",
+      "url": "https://news.knn.co.kr/news/article/196094",
+      "title": "경남 취업자 수 넉 달째 감소 경제",
+      "published": "2026-12-22T10:11:31+09:00",
+      "category": "경제",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "23875cbf0788322bbfd6",
+      "source": "KNN",
+      "url": "https://news.knn.co.kr/news/article/196095",
+      "title": "경남신용보증재단 신임 이사장에 김남필 임명 사회",
+      "published": "2026-12-22T10:11:31+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "fb856832566ef72715f3",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqdTZKQ0xyczc5TnRKR0JRZkR1eXBZZmV6enMzOUJPcGJDLWlNM2pnMDMyNXZiR1hDREhsQmlMQzVrdDdfZXZBMnJaLUp1VmFwYXhqdW5pc2o4UQ?oc=5",
+      "title": "밀양시의회, 제277회 제2차 정례회 마무리",
+      "published": "2026-12-22T09:59:24+09:00",
+      "category": "정치",
+      "jinju": false,
+      "regions": [
+        "밀양시"
+      ]
+    },
+    {
+      "id": "d94fdb7cf54618c86fe9",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nZGw3N0tZMmpJbkU5RWRfQjNUNUNseVhHckRoOEJCNnAwRkMyUW43Ym1YTTJXdEpzVUp2VV9IbWw4eVNsXzZJLXRyQlYwZUUxdW5Tc2d2VjZhdw?oc=5",
+      "title": "창녕군의회 임승호 사무과장, 경상남도 규제혁신 우수사례 경진대회 입상",
+      "published": "2026-12-22T09:59:01+09:00",
+      "category": "정치",
+      "jinju": false,
+      "regions": [
+        "창녕군"
+      ]
+    },
+    {
+      "id": "83261a65c29970b33b73",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fYzBOdFFfTi1MTi1tWldqVW1jcERNdE1BWTBMOERCX21MZWpWWmRBeERlLXE4Yl92UjI3WXdJNnBXZUF2RWRpT2VzNEt0NElXT2c3RFJCNGVUdw?oc=5",
+      "title": "밀양시, 영남루 별빛정원서 크리스마스 특별 이벤트 연다",
+      "published": "2026-12-22T09:58:57+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "밀양시"
+      ]
+    },
+    {
+      "id": "5b5c9125a83e48095f8a",
+      "source": "LG헬로비전 경남",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5dUwtbnpYakwxcmJqanM5Mkc2X1RVdU9lX2kwSTJLWmJJajk3Y2R6cWZRUFZlUWtwVHJrOFQ3Z2JyUWo4bS1ldklKQ3ItVnlGQktkakxhdVczbHlmbmszcmltMmo2WTBua3F6dHVuaTRCd9IBdkFVX3lxTE5aUFE2eFJMenA2RkRYSEYtc191dGtSYXRNcFZaX3pEZ1UzUTlDLW9hY3BfUHhzd24wVlMyVlhseTJRV2ZWblFFT0hYT1JUOXBZX0N1c0FBb09FSVFPdVVPY1llYzdHdzZ2RVU4VXNCRXJ4dVhod3c?oc=5",
+      "title": "전남광주시, 내년 장애인 일자리 4천857명 지원 - LG헬로비전",
+      "published": "2026-12-22T09:49:31+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
     {
       "id": "52cc929da9ed0bd6a061",
       "source": "LG헬로비전 경남",
@@ -754,102 +971,72 @@
       "regions": []
     },
     {
-      "id": "96ad523d775d86c7edf5",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208958",
-      "title": "seq=208958",
-      "published": "2026-12-22T09:30:21+09:00",
+      "id": "b671452cc3f813f9e2c7",
+      "source": "LG헬로비전 경남",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UbDRJZ0todTN6UlNCTXYxNE15VkZpNVVqclRzd1hVbUhXakJYREZSWXJlOHZYYWZKSlNheEo2cEdUaUEyR1BLN3Z3VlN5OFRpejh2OTFUZW9scUpMVTFiLTc4dTloOHZEeTdaVlZ1cGtaMW_SAXZBVV95cUxPdmVDdURTdkZHZ2NaWUcyMDJLS2hNRktORzVsZV82NmlNSmFkWXlMclQ1WnI3dV9ReTJydDV5VGpQclFTWXZxYlFkN0RHaGhQWTlScDBzSmo5Mlc1bXcxTm9oUjZTSGYzMzhITWZlcmh5QXE3cHh3?oc=5",
+      "title": "의성군, 농산물 직거래 평가 대상...온·오프라인 판로 확대 - LG헬로비전",
+      "published": "2026-12-22T09:40:26+09:00",
       "category": "미분류",
       "jinju": false,
       "regions": []
     },
     {
-      "id": "f11a033a4e17de161f5a",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208957",
-      "title": "seq=208957",
-      "published": "2026-12-22T09:30:21+09:00",
+      "id": "695651187f9ab03119e0",
+      "source": "LG헬로비전 경남",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3QUMzRnJDSk5odnpmOTF2dEF1cjNSQ3A0OVE1S2VfX2l1Y2R6WUpTaGRtZHgweHZuM3FkNXVhejdtTVc3X1g5LVZEYlM4OW83VTVSMVFwOXF0cHpmRHQwMUwxal9CS3JPMFRyTHZmZmktNTDSAXZBVV95cUxORnNIWGFpMTFDNklnSXg4Qzk0VXkzb25vU3phckxlLV9tNmVORHR4eHRybEFSMFZSMjdGWUhxSHhpU2c0aDNWVl96X2FHdVNmazg3VFRRT2hRN25EazRCUHlQbkxEdlVlTXkySmlGTk9vQ1FkZ0xn?oc=5",
+      "title": "경산시 자인면 주민자치위, 경산중앙병원과 의료복지 협약 - LG헬로비전",
+      "published": "2026-12-22T09:40:21+09:00",
+      "category": "정치",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "98e6acafbc602915f732",
+      "source": "LG헬로비전 경남",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95QTMybWxMTzM1VGdHRmZrLVcwa1VuLU95Zlg3Tllwc3ZZTXVEYzFwd1ZfOWlrTHdRODBMazMxLTlLYkwwZ2pnVWhDNktLMFpQRlJMMDNEQ2lQYm51Nlh6SXBKblRsRlBOQ1QyeGc5blA2NGfSAXZBVV95cUxQRFFnSWdYSXpWQ1ladlRkVEZDTXhIOTE5c3JCYlVBQ3VfZEVuZW9Ld25zckVkeWRlVGg3QWJaNHBxZVlsVlRjY1BHbmpGUzd6WGdia1NFWUE1Y1lpZ25INGZXR1FTbDlaWEZXZGIwajJhMlp1SEpB?oc=5",
+      "title": "은평구, 대조시장 거리가게 정비 - LG헬로비전",
+      "published": "2026-12-22T09:39:38+09:00",
       "category": "미분류",
       "jinju": false,
       "regions": []
     },
     {
-      "id": "1290769cb61997ddb026",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208956",
-      "title": "seq=208956",
-      "published": "2026-12-22T09:30:21+09:00",
+      "id": "2416a42ea6a765543323",
+      "source": "LG헬로비전 경남",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1id1JReTdaUkhhbVZxM3dqYU9udVJaUG5UbnhuNkw3eXRjOUpnUU5uUlpxLXdZNHY0TWhyTVFVc3kxc3hfNzZQYU12czNIYlNyNTg5YUxmQVk5VU54MEgxeVlOWER3dXZtU2xjZWphR2FGd2_SAXZBVV95cUxQOWVGZ0lMclhsT3l4b1BIVm8yOXRPNXFuY0tuS041NVJ1UnlUSDBxVnhQX25Ca0RmVzZWbE4tQy1RNXVsa2lFamtZWTgxMG1UeVQwQWpOMy0yaURVSE13RG1OQXNhaE1vMmtCR0gydks5N1B3YmdR?oc=5",
+      "title": "영천시, 스마트경로당 40곳 개통…맞춤형 복지 - LG헬로비전",
+      "published": "2026-12-22T09:38:28+09:00",
       "category": "미분류",
       "jinju": false,
       "regions": []
     },
     {
-      "id": "c6911d333769003eac93",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208955",
-      "title": "seq=208955",
-      "published": "2026-12-22T09:30:21+09:00",
+      "id": "ee7eedecd090d669e23a",
+      "source": "LG헬로비전 경남",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hd1VkRkV6RExOelVJTjZuWVV2eS0xUF94dlVPNGNqZnMxUjVoUXgxVzdvdmItNWtQNWgwVW01VGgxdEtJN3ZKMy1MQTZpWURBSThPbFFEV3NKbE1URm5PMDNVa0FXd0tEM2hsQl9CTlZ0ME0?oc=5",
+      "title": "충남도 \"양식 김, 탄소흡수원 가능성…17% 바다 잔류\" - LG헬로비전",
+      "published": "2026-12-22T09:37:47+09:00",
       "category": "미분류",
       "jinju": false,
       "regions": []
     },
     {
-      "id": "c2343ffe31cbadc53a02",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208954",
-      "title": "seq=208954",
-      "published": "2026-12-22T09:30:21+09:00",
-      "category": "미분류",
+      "id": "585de2ceb372b851c033",
+      "source": "LG헬로비전 경남",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10WHVTcDFOZG9tRXBEcUNtOUNwd3ZQQVdTRU1TQmFveGkzRkJfa2FwX3VEaHl3enhvMzVGU0hNNXFscnk2WkdZSWpkdldpMlpEcmNxSUlJbHJSYWl2aXVMN09EemxnQWFTZEpXYXFZcm5uUkHSAXZBVV95cUxOUmlUVUcyUTRqdXRac0FGaDZ6U3dCZUs5NzFhZHd2eEdfVVNncTRJRUcyZjRETHV1TDRBenhiaGdtUXJTVHBBNGpsUHpqaFBkZ2U2RG5SYXZGQTU5WDM0ZUNzQXBBUnVTa0c1RFdzQnhLNVhfNjh3?oc=5",
+      "title": "경남농협·LG전자, 딸기농가 돕고 지역 아동 '나눔' - LG헬로비전",
+      "published": "2026-12-22T09:36:13+09:00",
+      "category": "지역",
       "jinju": false,
       "regions": []
     },
     {
-      "id": "5353a135579f40e0e75b",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208953",
-      "title": "seq=208953",
-      "published": "2026-12-22T09:30:21+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "1220262e71951ed9d043",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208952",
-      "title": "seq=208952",
-      "published": "2026-12-22T09:30:21+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "bb4b0d3fc30b1178f97c",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208951",
-      "title": "seq=208951",
-      "published": "2026-12-22T09:30:21+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "2a82df1c5417737bd391",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208950",
-      "title": "seq=208950",
-      "published": "2026-12-22T09:30:21+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "1fb7bb0b211775367c29",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208594",
-      "title": "seq=208594",
-      "published": "2026-12-22T09:30:21+09:00",
-      "category": "미분류",
+      "id": "9e8f163b1bd54e0d28b5",
+      "source": "LG헬로비전 경남",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3Vl9uRTVVNk05OEt4RlhTNUFNVzBPTTdaajROZTc5ckVMbjE1dldGNWZVRmdlZXJmTVFka1JxazRuTFRUeFBlUHpYUFg1ZkxUZW9YYm83QS1Wak9DT3p5SVVMbmlwX2xIVmJKRUdaTElMd09DWEHSAXZBVV95cUxQd1ZfbkU1VTZNOThLeEZYUzVBTVcwT003Wmo0TmU3OXJFTG4xNXZXRjVmVUZnZWVyZk1RZGtScWs0bkxUVHhQZVB6WFBYNWZMVGVvWGJvN0EtVmpPQ096eUlVTG5pcF9sSFZiSkVHWkxJTHdPQ1hB?oc=5",
+      "title": "경남도, 지역사회와 취약계층 겨울나기 '지원' - LG헬로비전",
+      "published": "2026-12-22T09:28:38+09:00",
+      "category": "사회",
       "jinju": false,
       "regions": []
     },
@@ -924,6 +1111,26 @@
       "regions": []
     },
     {
+      "id": "a1baa6f8e50ec319937d",
+      "source": "LG헬로비전 경남",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KeDlHeGNrMnNnOC1aWEltNllTVWZwQlEyZnlDRVR0dFIyTXB2dlYwUVZqak9oY0FEOXJPWngtR1FXa1lyZkI3TFFBNUgyNGppUVhoMFRkdFpCVVUzR3hMb2wyZHFLRDBUaUtiTGotSFlRMFB0MUHSAXZBVV95cUxPSng5R3hjazJzZzgtWlhJbTZZU1VmcEJRMmZ5Q0VUdHRSMk1wdnZWMFFWampPaGNBRDlyT1p4LUdRV2tZcmZCN0xRQTVIMjRqaVFYaDBUZHRaQlVVM0d4TG9sMmRxS0QwVGlLYkxqLUhZUTBQdDFB?oc=5",
+      "title": "순창 강천산 휴게소서 승합차가 화물차 들이받아…1명 사망 - LG헬로비전",
+      "published": "2026-12-22T09:02:25+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "a404c5e40a4d98d67ff6",
+      "source": "LG헬로비전 경남",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SaW5jdXZubGhIVXZIMVJYdEhhOUI2R1Y4SG1aU2tBUV9wbkdnZmZOU0tLMi1rdkpPLUR5RVY0SkpWTUNVcnZuQ09KMzh0czFTQllvVThJbXB0UWhNTnlNVHYyZThUNnhWc2tWeS1NTGdqb1ZLS2fSAXZBVV95cUxPUmluY3V2bmxoSFV2SDFSWHRIYTlCNkdWOEhtWlNrQVFfcG5HZ2ZmTlNLSzIta3ZKTy1EeUVWNEpKVk1DVXJ2bkNPSjM4dHMxU0JZb1U4SW1wdFFoTU55TVR2MmU4VDZ4VnNrVnktTUxnam9WS0tn?oc=5",
+      "title": "부산 감천항 남동쪽 해상서 어선 2척 충돌해 1척 침몰…8명 구조 - LG헬로비전",
+      "published": "2026-12-22T08:52:23+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "8d166442a0709fad42e4",
       "source": "LG헬로비전 경남",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3ME9NNWM1UFpQZkVpUlpZZ2hoREpJalY2Y01KTnM1d25wR1hYSEJ6a1h1RE41NWdWQnQ4N29pTEQ1ek9NSEhkaVhWTUgxQkFaUHdoQ0ZHVUFLcm9xRWlkMG00bTlUOHpac29BNVNmbWw1QzjSAXZBVV95cUxQMGw4OWdrWmFUZzhObVNvaW5XbEtNb3c2MUJjU2MwVEExX05pZHBNYy0zSXNFUGhGa1FxaGJ0b0ZocldBR2ZEVHlJbkRwZFNiemduRVFqakNfQk9xdkRCMElhN3c3b3RDTjhZV2pjVWV6Zlh3QnBR?oc=5",
@@ -939,6 +1146,16 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zay1Xa0loeHZqdVlNU3FtRTBJX1AwcTlVTG5ZSnRXcDZKQ1BfTWFwdWQwZEVMRFVscWpubXNvc3lTNHZqcERkVXV4eHB0QURvMkVJcDQtYkJadmVldjM4TFlONlNfUQ?oc=5",
       "title": "박판준 육사 총동창회장, ‘뇌물 공여’ 혐의로 수사 중 - KBS 뉴스",
       "published": "2026-12-22T08:15:10+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "b75006233ec74bdd5af7",
+      "source": "KBS창원",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rS0EtMm1maDQwamhTUV9KR3ViSzVfUVNCV2FoUVkyRkJzZ3ZsWFhzbm5pdm1BcE1tZ2I2SGhjZXdGSTluVG1wVDlrU2dYalBKbW5neVZYeFpZT1VzUTZ4TmdFX1RwQQ?oc=5",
+      "title": "기둥 80개 모두 철근 누락…수백억 손실보전 책임은? - KBS 뉴스",
+      "published": "2026-12-22T08:03:00+09:00",
       "category": "미분류",
       "jinju": false,
       "regions": []
@@ -1306,6 +1523,16 @@
       "title": "[집중취재] 잊혀진 이름 ‘달빛철도’…특별법까지 시행했지만 ‘예타 면제’ 하세월 - KBS 뉴스",
       "published": "2026-12-21T21:50:00+09:00",
       "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "a7192980d6fc0e15a2d1",
+      "source": "KBS창원",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QTG9qc19iUGxaX1cwa1dCdzEzSzBCQVNyZ3I2T2NrTG13RU9lX1U2Y3U2VWZhdGIyTnNjVFJ0QjRIemxfVThqdHVPRnU4NjZfWE12eHBZWXFUU09sc2c3ZkZ0YmdCQQ?oc=5",
+      "title": "울산시, AX시대 맞춘 노동정책 수립 착수 - KBS 뉴스",
+      "published": "2026-12-21T21:45:00+09:00",
+      "category": "사회",
       "jinju": false,
       "regions": []
     },
@@ -2577,6 +2804,16 @@
       "regions": [
         "고성군"
       ]
+    },
+    {
+      "id": "4d59913dead1eaa091ec",
+      "source": "KBS창원",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5KNlBQQ0xLTXZXNmhiU1BUc3REV0lYV1N5bmhtTlhic1E4S0Y2RTdZWkI4TFR2Yzg5cGgxLVVtamJFbHBiT0pvQWtfWHd1Sk9NVnBvZ2ZiU3FUUHFHYzRVUlN6Q1hFUQ?oc=5",
+      "title": "‘익명 기부자’ 5,700만 원 전달…“10년째 나눔” - KBS 뉴스",
+      "published": "2026-12-21T19:55:00+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": []
     },
     {
       "id": "a3a42804b9434c6c57ca",
@@ -19410,6 +19647,16 @@
       "regions": []
     },
     {
+      "id": "6b22e839d6baa1e58c89",
+      "source": "LG헬로비전 경남",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBURGpDS3JHZDNBYzdfS1lhOExFUWZyX1FpSWUzOXFJZnlIUGR0bXJQMnQxZlk1ZmpvdUNmek1SUDRnU09MblRnWjYxQmhmaGVlTmk3c0JzdXA0TUNxR21hVVNXVmE5bTFJX293LWpMdGs1UdIBdkFVX3lxTE5URnEzc21GbGVtYllnMk5hRmJGdHpzUGFHNnRuOUFqOFRyV3JnbFc3djFvOFZ3N3FFOW1ib3l5aWJrZzVSdi14aDdLdnFtRGx4UFp3cWNITXpsMkVVeElKdTZhSEwtTzRCRFRiSUhSU1VzcC1CdVE?oc=5",
+      "title": "기장군 내년 예산 8,459억 확정…민생활력지원금 연초 지급 당부 - LG헬로비전",
+      "published": "2026-12-18T15:01:29+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "edc1ea122313a779680f",
       "source": "LG헬로비전 경남",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vWjhlX1NWRGt1eTJJMDhwN2MyakI3THJkMDF3VVROT043RTdIejEyV2lqUE40TWtYbGpNTEFfdEFiUFl2aENXeUFYRHo4Ny13cnJGVF9PcHJDWWNrRTRwa0VDdzRaT0ZfT3FmWG9XWjNpdms?oc=5",
@@ -20213,156 +20460,6 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kWk5oQkhYSUgzQ1FlWWROMWh6cE5mUVFld2ZPeFplZlNidlFac0JOeG9sWUhMcW55Tk96UHprdVU0OFlHVG1IZm13NmV0X3A0WE12LWRKWUVob19tM0paeXd5SVZobl8wRUE?oc=5",
       "title": "더불어민주당 경남도당, 이해충돌 논란 정순욱 시의원 제명 - mbcgn.kr",
       "published": "2026-12-18T01:26:18+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "48783f62aa61b6c189fd",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208933",
-      "title": "seq=208933",
-      "published": "2026-12-18T00:00:00+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "1a871ade8d692a2df4bc",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208931",
-      "title": "seq=208931",
-      "published": "2026-12-18T00:00:00+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "2373186e4a22257f948a",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208930",
-      "title": "seq=208930",
-      "published": "2026-12-18T00:00:00+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "f71c351cb5b089bdd9f9",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208929",
-      "title": "seq=208929",
-      "published": "2026-12-18T00:00:00+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "3d941b3d5be1210dc04a",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208928",
-      "title": "seq=208928",
-      "published": "2026-12-18T00:00:00+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "1564418227898fe6de05",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208927",
-      "title": "seq=208927",
-      "published": "2026-12-18T00:00:00+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "fae3ce6a7f024b3cc58d",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208926",
-      "title": "seq=208926",
-      "published": "2026-12-18T00:00:00+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "3d339cc371a8cd644928",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208925",
-      "title": "seq=208925",
-      "published": "2026-12-18T00:00:00+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "a7149a999d4504c7dfac",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208924",
-      "title": "seq=208924",
-      "published": "2026-12-18T00:00:00+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "d6b2bb21abc5138ad0a0",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208923",
-      "title": "seq=208923",
-      "published": "2026-12-18T00:00:00+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "1848c100c171d337ed75",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208922",
-      "title": "seq=208922",
-      "published": "2026-12-18T00:00:00+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "d17d142cdcf09dde6a34",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208921",
-      "title": "seq=208921",
-      "published": "2026-12-18T00:00:00+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "4fb762e38bdaf1d1048d",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208920",
-      "title": "seq=208920",
-      "published": "2026-12-18T00:00:00+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "32b6221db262c6b41578",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208919",
-      "title": "seq=208919",
-      "published": "2026-12-18T00:00:00+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "1ce3b533ef5b04e50922",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208918",
-      "title": "seq=208918",
-      "published": "2026-12-18T00:00:00+09:00",
       "category": "미분류",
       "jinju": false,
       "regions": []
@@ -28006,106 +28103,6 @@
       "regions": []
     },
     {
-      "id": "bb1bab0b2066be19c202",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208916",
-      "title": "seq=208916",
-      "published": "2026-12-17T00:00:00+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "0fff5e236bc3229fa783",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208914",
-      "title": "seq=208914",
-      "published": "2026-12-17T00:00:00+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "436751d080e88656bdfd",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208913",
-      "title": "seq=208913",
-      "published": "2026-12-17T00:00:00+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "0b3e4342f55649819cc8",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208912",
-      "title": "seq=208912",
-      "published": "2026-12-17T00:00:00+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "3229943c41b1dcd1e023",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208911",
-      "title": "seq=208911",
-      "published": "2026-12-17T00:00:00+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "f0f8be2e0a336f1e69fb",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208910",
-      "title": "seq=208910",
-      "published": "2026-12-17T00:00:00+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "b16dd3e996dc0da2c710",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208909",
-      "title": "seq=208909",
-      "published": "2026-12-17T00:00:00+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "74cd17d77df99847f436",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208908",
-      "title": "seq=208908",
-      "published": "2026-12-17T00:00:00+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "ba67df5ec9525da129ca",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208907",
-      "title": "seq=208907",
-      "published": "2026-12-17T00:00:00+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "2de5e354a0761069c462",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208906",
-      "title": "seq=208906",
-      "published": "2026-12-17T00:00:00+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
       "id": "323e291ebd0ca9b7b626",
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kaUYzNlcyOFQxRml4WVp6NUhYa1BJcnV2VTV4a0UxZWEwa2FNbW5oU2dVZGV3cU94QUMwNWczVUZFVmFybFB1TFBZMldMYWNCVVp6THRBTG9aMTRWUExqaVRsdDJSMEc2M2NkalRR?oc=5",
@@ -33483,16 +33480,6 @@
       ]
     },
     {
-      "id": "e34090e1290887158505",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208892",
-      "title": "seq=208892",
-      "published": "2026-12-16T00:00:00+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
       "id": "9b5388f47f9b518ff867",
       "source": "KBS창원",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6bEJGYXE3LWl2VW9MLXpWdDJKb1A2a1JEN1h4eVltbUtqNnVHeEl3UzZRTFhiRGRXWXR2SXhJUGlVMWlma1QtYWhnNndkZk0zM3lkYS1XOFdBYThrZldkSWYyZVV5Zw?oc=5",
@@ -34127,6 +34114,16 @@
       "regions": []
     },
     {
+      "id": "6c88fdb76fafa8d2450e",
+      "source": "KBS창원",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45aTk5M0E1TU5MMmo5b3g2Q0g3SXNubWE2VndVQV9LWUQ1c2hIbmd6bXNIS1NTZklqMDBjbFc0YXVmQ3lod3NGWWs1SEZYSDRRUXFUM3R1RUVCeW8?oc=5",
+      "title": "부산시의회 정례회 폐회…교육감 퇴장 요구 - KBS 뉴스",
+      "published": "2026-12-15T19:53:00+09:00",
+      "category": "정치",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "ee685bb3c4d2d83df63b",
       "source": "KBS창원",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QeHhPQVdITEV1RU4wVkZQdmpLYi1tbnhQN25jWE1ZOWF6NG9QSnFIYUxZam1RU3BJNm1sbFFYU2p2ZG9oVWR0UjlmcS1zM1lseUlNbGtVdmtQLWFOeEhicFMzWVNMMEd6T1ZR?oc=5",
@@ -34653,6 +34650,16 @@
       "title": "[기고]학교폭력 대처 제대로 되고 있나 (양재철 학교폭력예방상담사)",
       "published": "2026-12-15T18:28:39+09:00",
       "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "8f49f7a8db587b15f3ea",
+      "source": "KBS창원",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uVE5LeUpCWlpLZlA3emdnNjFZc0ZhMnROTFVJV0dZbW11VEFZcDNJZFNXcS1VSm1YR2gyV2FaeDF2VjVGbkxuemNtVXJVb1ZMb1FUQlJUOF92Ukk?oc=5",
+      "title": "[이슈픽] “매콤달콤 고추참치 떴다”…참치 통조림 수출 역대 최대 - KBS 뉴스",
+      "published": "2026-12-15T18:26:00+09:00",
+      "category": "경제",
       "jinju": false,
       "regions": []
     },
@@ -35681,6 +35688,16 @@
       "source": "KBS창원",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3S0dUTUZZMDhCM1lSRlJicnJYckJNY0h0TVN1eU52aWtsbTFNWnk1eHZMSlhMcDZsVHdlMGFTZndvMmlkaTY4d29ndjFwUWF2ZEt2Y0prXzhqdHc?oc=5",
       "title": "“기아 셀토스·아우디 A6·BMW iX3 안전도 평가 1등급” - KBS 뉴스",
+      "published": "2026-12-15T17:15:00+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "4872e6308f2bc23da8f4",
+      "source": "KBS창원",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfZ0lNZmNHWDZkZGZkdm1mMnhjcmVsaHB4RTBzZklPSmh6ZHdBVUFEMjdER01Ob3gxdFc0ZjVHc1lVZFdHV3NIRHFzbHlYaXJ4dlFWZ1lOcjFrdDg?oc=5",
+      "title": "‘배달 오토바이 출입 통제’ 항의 분신 시도 - KBS 뉴스",
       "published": "2026-12-15T17:15:00+09:00",
       "category": "미분류",
       "jinju": false,
@@ -45211,46 +45228,6 @@
       "regions": [
         "거제시"
       ]
-    },
-    {
-      "id": "47a616d7252e77c08c5a",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208631",
-      "title": "seq=208631",
-      "published": "2026-11-27T00:00:00+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "8874ff13a4ec5a26d6d2",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208635",
-      "title": "seq=208635",
-      "published": "2026-11-27T00:00:00+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "a36ebbeb726694653f94",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208597",
-      "title": "seq=208597",
-      "published": "2026-11-25T00:00:00+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
-    },
-    {
-      "id": "923bcd8c33846706e490",
-      "source": "서경방송",
-      "url": "https://news.iscs.co.kr/?bct=03&mct=01&sct=01&Chann_part=&skin=&seq=208595",
-      "title": "seq=208595",
-      "published": "2026-11-25T00:00:00+09:00",
-      "category": "미분류",
-      "jinju": false,
-      "regions": []
     },
     {
       "id": "b7cd4e8f7a1c414dfda8",
