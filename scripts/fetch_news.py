@@ -131,14 +131,19 @@ NEWSPAPERS = [
         r"ch8/.*seq=\d+",
     ),
 
-    (
+        (
         "MBC경남",
-        "https://www.mbcgn.kr/",
+        "https://mbcgn.kr/",
         "mbcgn.kr",
         [],
-        ["https://mbcgn.kr/01_new/new01.asp"],
+        [
+            "https://mbcgn.kr/01_new/new01_3.asp",
+            "https://mbcgn.kr/01_new/new02.asp?ct=19",
+            "https://mbcgn.kr/",
+        ],
         r"new01_view\.asp\?idx=\d+",
     ),
+
 
     (
         "KBS창원",
