@@ -147,7 +147,7 @@ NEWSPAPERS = [
             ]
         ],
 
-        r"new01_view\.asp\?idx=\d+",
+        r"new01_view\.asp\?.*idx=\d+",
     ),
 
 
