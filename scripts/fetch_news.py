@@ -122,15 +122,15 @@ NEWSPAPERS = [
     ),
             (
         "서경방송",
-        "https://news.iscs.co.kr/",
+        "https://www.iscs.co.kr/",
         "iscs.co.kr",
         [],
         [
-            "https://news.iscs.co.kr/",
-            "https://www.iscs.co.kr/ch8/?bct=03&mct=02&sct=01",
+            "https://www.iscs.co.kr/ch8/?bct=03&mct=01&sct=01",
         ],
-        r"(seq=\d+|articleView)",
+        r"ch8/.*seq=\d+",
     ),
+
     (
         "MBC경남",
         "https://www.mbcgn.kr/",
