@@ -699,7 +699,7 @@ def main() -> int:
         reverse=True,
     )
 
-        for a in merged:
+    for a in merged:
         u = str(a.get("url") or "")
         if "iscs.co.kr/?" in u:
             a["url"] = u.replace("iscs.co.kr/?", "iscs.co.kr/ch8/?", 1)
