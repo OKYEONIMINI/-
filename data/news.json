@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T01:34:53+09:00",
+  "updatedAt": "2026-12-26T03:34:22+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
     "2026-12-26",
@@ -67,117 +67,117 @@
       "name": "투데이서경",
       "url": "https://www.todayscs.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 199건 병합 (중복 제거 후 70건)",
-      "checked": "2026-12-26T01:34:53+09:00",
-      "lastSuccess": "2026-12-26T01:34:53+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 196건 병합 (중복 제거 후 69건)",
+      "checked": "2026-12-26T03:34:22+09:00",
+      "lastSuccess": "2026-12-26T03:34:22+09:00",
       "completeDate": null
     },
     {
       "name": "경남일보",
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 221건)",
-      "checked": "2026-12-26T01:34:53+09:00",
-      "lastSuccess": "2026-12-26T01:34:53+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 222건)",
+      "checked": "2026-12-26T03:34:22+09:00",
+      "lastSuccess": "2026-12-26T03:34:22+09:00",
       "completeDate": null
     },
     {
       "name": "경남신문",
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 259건)",
-      "checked": "2026-12-26T01:34:53+09:00",
-      "lastSuccess": "2026-12-26T01:34:53+09:00",
+      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 256건)",
+      "checked": "2026-12-26T03:34:22+09:00",
+      "lastSuccess": "2026-12-26T03:34:22+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민신문",
       "url": "http://www.gndomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 263건)",
-      "checked": "2026-12-26T01:34:53+09:00",
-      "lastSuccess": "2026-12-26T01:34:53+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 257건)",
+      "checked": "2026-12-26T03:34:22+09:00",
+      "lastSuccess": "2026-12-26T03:34:22+09:00",
       "completeDate": null
     },
     {
       "name": "뉴스경남",
       "url": "https://www.newsgn.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 319건 병합 (중복 제거 후 157건)",
-      "checked": "2026-12-26T01:34:53+09:00",
-      "lastSuccess": "2026-12-26T01:34:53+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 319건 병합 (중복 제거 후 154건)",
+      "checked": "2026-12-26T03:34:22+09:00",
+      "lastSuccess": "2026-12-26T03:34:22+09:00",
       "completeDate": null
     },
     {
       "name": "경남미디어",
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 286건 병합 (중복 제거 후 76건)",
-      "checked": "2026-12-26T01:34:53+09:00",
-      "lastSuccess": "2026-12-26T01:34:53+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 284건 병합 (중복 제거 후 75건)",
+      "checked": "2026-12-26T03:34:22+09:00",
+      "lastSuccess": "2026-12-26T03:34:22+09:00",
       "completeDate": null
     },
     {
       "name": "경남매일",
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 324건 병합 (중복 제거 후 193건)",
-      "checked": "2026-12-26T01:34:53+09:00",
-      "lastSuccess": "2026-12-26T01:34:53+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 324건 병합 (중복 제거 후 186건)",
+      "checked": "2026-12-26T03:34:22+09:00",
+      "lastSuccess": "2026-12-26T03:34:22+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민일보",
       "url": "https://www.idomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 349건 병합 (중복 제거 후 216건)",
-      "checked": "2026-12-26T01:34:53+09:00",
-      "lastSuccess": "2026-12-26T01:34:53+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 349건 병합 (중복 제거 후 215건)",
+      "checked": "2026-12-26T03:34:22+09:00",
+      "lastSuccess": "2026-12-26T03:34:22+09:00",
       "completeDate": null
     },
     {
       "name": "서경방송",
       "url": "https://www.iscs.co.kr/",
       "status": "partial",
-      "detail": "원문 15건 + 구글뉴스 보강 29건 병합 (중복 제거 후 31건)",
-      "checked": "2026-12-26T01:34:53+09:00",
-      "lastSuccess": "2026-12-26T01:34:53+09:00",
+      "detail": "원문 15건 + 구글뉴스 보강 30건 병합 (중복 제거 후 30건)",
+      "checked": "2026-12-26T03:34:22+09:00",
+      "lastSuccess": "2026-12-26T03:34:22+09:00",
       "completeDate": null
     },
     {
       "name": "MBC경남",
       "url": "https://mbcgn.kr/",
       "status": "partial",
-      "detail": "구글뉴스 보강 156건 병합 (중복 제거 후 9건)",
-      "checked": "2026-12-26T01:34:53+09:00",
-      "lastSuccess": "2026-12-26T01:34:53+09:00",
+      "detail": "구글뉴스 보강 158건 병합 (중복 제거 후 9건)",
+      "checked": "2026-12-26T03:34:22+09:00",
+      "lastSuccess": "2026-12-26T03:34:22+09:00",
       "completeDate": null
     },
     {
       "name": "KBS창원",
       "url": "https://news.kbs.co.kr/",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 291건)",
-      "checked": "2026-12-26T01:34:53+09:00",
-      "lastSuccess": "2026-12-26T01:34:53+09:00",
+      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 285건)",
+      "checked": "2026-12-26T03:34:22+09:00",
+      "lastSuccess": "2026-12-26T03:34:22+09:00",
       "completeDate": null
     },
     {
       "name": "KNN",
       "url": "https://news.knn.co.kr/",
       "status": "partial",
-      "detail": "원문 22건 + 구글뉴스 보강 217건 병합 (중복 제거 후 139건)",
-      "checked": "2026-12-26T01:34:53+09:00",
-      "lastSuccess": "2026-12-26T01:34:53+09:00",
+      "detail": "원문 22건 + 구글뉴스 보강 215건 병합 (중복 제거 후 138건)",
+      "checked": "2026-12-26T03:34:22+09:00",
+      "lastSuccess": "2026-12-26T03:34:22+09:00",
       "completeDate": null
     },
     {
       "name": "LG헬로비전 경남",
       "url": "https://news.lghellovision.net/",
       "status": "partial",
-      "detail": "원문 31건 + 구글뉴스 보강 303건 병합 (중복 제거 후 199건)",
-      "checked": "2026-12-26T01:34:53+09:00",
-      "lastSuccess": "2026-12-26T01:34:53+09:00",
+      "detail": "원문 31건 + 구글뉴스 보강 303건 병합 (중복 제거 후 197건)",
+      "checked": "2026-12-26T03:34:22+09:00",
+      "lastSuccess": "2026-12-26T03:34:22+09:00",
       "completeDate": null
     }
   ],
@@ -10589,6 +10589,16 @@
       "regions": [
         "통영시"
       ]
+    },
+    {
+      "id": "e5462f9e3a09472da63c",
+      "source": "KBS창원",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96UGl6UENvY0ZjRUlxNUUtVXFzRDRqaEp2cVg2dVM3bnhsTU00NXIyX3VZNGdVaWFFaVU2LW9zcVdqd1pQX1U5WW1weTV4XzAtSUNSVXlZTTY0TG8?oc=5",
+      "title": "오늘 경남 14개 시군 체육회장 선거…4곳 무투표 - KBS 뉴스",
+      "published": "2026-12-23T09:15:00+09:00",
+      "category": "정치",
+      "jinju": false,
+      "regions": []
     },
     {
       "id": "b015400d7a8e38bb8a1a",
