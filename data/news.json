@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:33:20+09:00",
+  "updatedAt": "2026-12-26T23:25:29+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
     "2026-12-26",
@@ -67,27 +67,27 @@
       "name": "투데이서경",
       "url": "https://www.todayscs.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 185건 병합 (중복 제거 후 66건)",
-      "checked": "2026-12-26T21:33:20+09:00",
-      "lastSuccess": "2026-12-26T21:33:20+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 183건 병합 (중복 제거 후 65건)",
+      "checked": "2026-12-26T23:25:29+09:00",
+      "lastSuccess": "2026-12-26T23:25:29+09:00",
       "completeDate": null
     },
     {
       "name": "경남일보",
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 189건)",
-      "checked": "2026-12-26T21:33:20+09:00",
-      "lastSuccess": "2026-12-26T21:33:20+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 191건)",
+      "checked": "2026-12-26T23:25:29+09:00",
+      "lastSuccess": "2026-12-26T23:25:29+09:00",
       "completeDate": null
     },
     {
       "name": "경남신문",
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 240건)",
-      "checked": "2026-12-26T21:33:20+09:00",
-      "lastSuccess": "2026-12-26T21:33:20+09:00",
+      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 238건)",
+      "checked": "2026-12-26T23:25:29+09:00",
+      "lastSuccess": "2026-12-26T23:25:29+09:00",
       "completeDate": null
     },
     {
@@ -95,8 +95,8 @@
       "url": "http://www.gndomin.com/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 227건)",
-      "checked": "2026-12-26T21:33:20+09:00",
-      "lastSuccess": "2026-12-26T21:33:20+09:00",
+      "checked": "2026-12-26T23:25:29+09:00",
+      "lastSuccess": "2026-12-26T23:25:29+09:00",
       "completeDate": null
     },
     {
@@ -104,35 +104,35 @@
       "url": "https://www.newsgn.com/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 316건 병합 (중복 제거 후 154건)",
-      "checked": "2026-12-26T21:33:20+09:00",
-      "lastSuccess": "2026-12-26T21:33:20+09:00",
+      "checked": "2026-12-26T23:25:29+09:00",
+      "lastSuccess": "2026-12-26T23:25:29+09:00",
       "completeDate": null
     },
     {
       "name": "경남미디어",
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 291건 병합 (중복 제거 후 76건)",
-      "checked": "2026-12-26T21:33:20+09:00",
-      "lastSuccess": "2026-12-26T21:33:20+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 293건 병합 (중복 제거 후 76건)",
+      "checked": "2026-12-26T23:25:29+09:00",
+      "lastSuccess": "2026-12-26T23:25:29+09:00",
       "completeDate": null
     },
     {
       "name": "경남매일",
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 321건 병합 (중복 제거 후 177건)",
-      "checked": "2026-12-26T21:33:20+09:00",
-      "lastSuccess": "2026-12-26T21:33:20+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 321건 병합 (중복 제거 후 174건)",
+      "checked": "2026-12-26T23:25:29+09:00",
+      "lastSuccess": "2026-12-26T23:25:29+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민일보",
       "url": "https://www.idomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 341건 병합 (중복 제거 후 201건)",
-      "checked": "2026-12-26T21:33:20+09:00",
-      "lastSuccess": "2026-12-26T21:33:20+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 341건 병합 (중복 제거 후 203건)",
+      "checked": "2026-12-26T23:25:29+09:00",
+      "lastSuccess": "2026-12-26T23:25:29+09:00",
       "completeDate": null
     },
     {
@@ -140,48 +140,92 @@
       "url": "https://www.iscs.co.kr/",
       "status": "partial",
       "detail": "원문 15건 + 구글뉴스 보강 23건 병합 (중복 제거 후 27건)",
-      "checked": "2026-12-26T21:33:20+09:00",
-      "lastSuccess": "2026-12-26T21:33:20+09:00",
+      "checked": "2026-12-26T23:25:29+09:00",
+      "lastSuccess": "2026-12-26T23:25:29+09:00",
       "completeDate": null
     },
     {
       "name": "MBC경남",
       "url": "https://mbcgn.kr/",
       "status": "partial",
-      "detail": "구글뉴스 보강 127건 병합 (중복 제거 후 8건)",
-      "checked": "2026-12-26T21:33:20+09:00",
-      "lastSuccess": "2026-12-26T21:33:20+09:00",
+      "detail": "구글뉴스 보강 92건 병합 (중복 제거 후 8건)",
+      "checked": "2026-12-26T23:25:29+09:00",
+      "lastSuccess": "2026-12-26T23:25:29+09:00",
       "completeDate": null
     },
     {
       "name": "KBS창원",
       "url": "https://news.kbs.co.kr/",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 279건)",
-      "checked": "2026-12-26T21:33:20+09:00",
-      "lastSuccess": "2026-12-26T21:33:20+09:00",
+      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 282건)",
+      "checked": "2026-12-26T23:25:29+09:00",
+      "lastSuccess": "2026-12-26T23:25:29+09:00",
       "completeDate": null
     },
     {
       "name": "KNN",
       "url": "https://news.knn.co.kr/",
       "status": "partial",
-      "detail": "원문 21건 + 구글뉴스 보강 204건 병합 (중복 제거 후 134건)",
-      "checked": "2026-12-26T21:33:20+09:00",
-      "lastSuccess": "2026-12-26T21:33:20+09:00",
+      "detail": "원문 21건 + 구글뉴스 보강 202건 병합 (중복 제거 후 134건)",
+      "checked": "2026-12-26T23:25:29+09:00",
+      "lastSuccess": "2026-12-26T23:25:29+09:00",
       "completeDate": null
     },
     {
       "name": "LG헬로비전 경남",
       "url": "https://news.lghellovision.net/",
       "status": "partial",
-      "detail": "원문 31건 + 구글뉴스 보강 302건 병합 (중복 제거 후 190건)",
-      "checked": "2026-12-26T21:33:20+09:00",
-      "lastSuccess": "2026-12-26T21:33:20+09:00",
+      "detail": "원문 31건 + 구글뉴스 보강 302건 병합 (중복 제거 후 189건)",
+      "checked": "2026-12-26T23:25:29+09:00",
+      "lastSuccess": "2026-12-26T23:25:29+09:00",
       "completeDate": null
     }
   ],
   "articles": [
+    {
+      "id": "82e61f133636b716b1ae",
+      "source": "LG헬로비전 경남",
+      "url": "https://news.lghellovision.net/news/articleView.html?idxno=567495",
+      "title": "경남 시금치·사과 농가에 재난지원금 37억 원 지급 이상기후로 농작물 피해를 입은 경남 시금치와 사과 농가에 재난지원금 37억 원이 지급됩니다.경남도는 시금치 습해와 사과 열과 피해를 입은 농가 4천923곳에 재난지원금 36억 9천100만 원을 연내 지급한다고 밝혔습니다.품목별로는 시금치 농가 4천462곳에 30억 7천600만 원, 사과 농가 461곳에 6억 1천500만 원이 지원됩니다.시금치는 가을철 집중호우로 뿌리가 썩고 생육이 저하됐으며, 사과는 여름철 폭염과 가뭄에 이어 잦은 비가 내리면서 열매가 갈라지는 피해를 입었습니다.지원금은 피해 면적에 따라 농약대 명목으로 지급될 예",
+      "published": "2026-12-26T23:26:04+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "1a9446e0196af6bc7207",
+      "source": "LG헬로비전 경남",
+      "url": "https://news.lghellovision.net/news/articleView.html?idxno=567496",
+      "title": "고성군, 2014년생 청소년 308명에 꿈키움 바우처카드 발송",
+      "published": "2026-12-26T23:26:04+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "고성군"
+      ]
+    },
+    {
+      "id": "35df18c4eeffde3be015",
+      "source": "LG헬로비전 경남",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBbEloUHp4WkItcGNMcmpacXpWTTVJTXNQRFJIbms0ZDlIT1dIbGpmaEQ0RjAwOWduZDhPVUZkMEJ1NUJaU3I3SUdybUdLZ2dBQ2l2TTMtWlJHSXA2Z21QVWRXSzdNd3lLWE9FUkZvakJGb3PSAXZBVV95cUxOQTRiTFRyczF0SDVwZEFGOUV1TTh1NmFSeWNiWGkwX3pBTjJKU3phdWVLYjhfNTR5TVpYSEEtcWFqay1uWnVWUDNOV2pyODY1U05BVGFLODRMUkRWam5HNXVGWlk0d29fZWw2S0ZmQmRWaWdxT213?oc=5",
+      "title": "고성군, 2014년생 청소년 308명에 꿈키움 바우처카드 발송 - LG헬로비전",
+      "published": "2026-12-26T23:11:05+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "고성군"
+      ]
+    },
+    {
+      "id": "9586f2b86cdafb9c95d6",
+      "source": "LG헬로비전 경남",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKOFlfOFlrempROGp5SkZmT1N2bUlWc3AwS3MxUGYtZUJZLVdQSHktaVFwTXprbDU4UDFTTVFmV2RSZk9Vc2NHQTRaTzdRLTlDWDdQUTFCbHp3dkdHRm5YZ2tBTlNDMUVydmh1SmJtbGhtTG_SAXZBVV95cUxQbzlVZTU0QkM3MzZhZ3FhT2VZeC11QmVJeURqUGk5bE5aUjdmaTZDOFRKYUs0R0RhODI3QWNFZHhIeTVUeGFiRjBIMDRhTGtmZktzLXlyYWN6Y25qcnJibmFmOTdUUV9QT1JYMzFzLVVPT0I4dmVR?oc=5",
+      "title": "경남 시금치·사과 농가에 재난지원금 37억 원 지급 - LG헬로비전",
+      "published": "2026-12-26T23:04:36+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
     {
       "id": "bfebe2131ba8256aa9e0",
       "source": "KNN",
@@ -193,6 +237,16 @@
       "regions": [
         "거제시"
       ]
+    },
+    {
+      "id": "c014176a7b9578c18f24",
+      "source": "KNN",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yZm1hTlMyc2VoVzROQXdSaDVmd2xRQWpWcU5tbUIwZDVSdTk4bzlKa3BoQ3RmbWh3cGdobmExQVJYX0QyOUswWUx2ZUwycGFBVlBUZw?oc=5",
+      "title": "부산도시철도 '개인정보 유출' - 부산경남대표방송 KNN 뉴스",
+      "published": "2026-12-26T19:45:00+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": []
     },
     {
       "id": "698e0a610637618f0d51",
@@ -213,6 +267,16 @@
       "title": "해양수산 7개 기관 부산행...어디에 둥지? - 부산경남대표방송 KNN 뉴스",
       "published": "2026-12-26T19:43:00+09:00",
       "category": "경제",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "a44cc0f9847a4d52c640",
+      "source": "KNN",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xYnRoZzdrSXBpS0J5cTNodzRPOFRaS2haWEJZOFVTeUtBRlFzRjlWLXVzNzRxMVlOZXNaZmt5eEtlXy15MjhSOUdGUG1hLU1pMDQtLQ?oc=5",
+      "title": "강풍·한파주의보 해제...19건 안전조치 - 부산경남대표방송 KNN 뉴스",
+      "published": "2026-12-26T19:41:00+09:00",
+      "category": "미분류",
       "jinju": false,
       "regions": []
     },
@@ -7432,6 +7496,16 @@
       "regions": []
     },
     {
+      "id": "54475cdefc4fac8c8fa5",
+      "source": "경남도민일보",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45QUotTTUycTlBamhVLV9scGdCbmJlQndwSkpad0s3eFQyeWpNWWpSMm1iZTJZbDREdDdWSWU4TTJSaEV6RExSUzVMcHJpRTBNUlRmNVdkRGtSNnlFcTg3TnRqU3d2QmZYaWc?oc=5",
+      "title": "경남FC, 올해 9개월 누적치 74억 원 영업 손실…지자체 의존 구조 여전",
+      "published": "2026-12-23T17:00:00+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "7bebc53b23b71bfb2dc6",
       "source": "뉴스경남",
       "url": "https://www.newsgn.com/news/articleView.html?idxno=593197",
@@ -12418,6 +12492,16 @@
       "regions": []
     },
     {
+      "id": "334968024695e22634d8",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NbmFZU2VqTGg5eXdmU1M3TFk0aEJVUzlzdnR3a1ZkelVaRDBreFF1Z19WZ3cyX01LWXF6RE9hcndnZWluT2twbjNHZlZlbFJCUy1iUVFmY0M4QQ?oc=5",
+      "title": "안석태 차기 민주노총 경남본부장 “원청교섭 안착 역할 할 것”",
+      "published": "2026-12-22T19:14:22+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "e61eeafd5772c3ecce9b",
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxMFJxMnhCMGVHaTZRNU1rd0RkanQ3MTJ2MEcxYk5nTDdwMkt2Rmc2Y3FSYXJvOTAzVDhDNDFzYkFYQ2ppTTZTUjBpQzFkeGFaZlpFbmtBc1hOUQ?oc=5",
@@ -14260,6 +14344,16 @@
       "regions": []
     },
     {
+      "id": "ce0a3e15e177c5e2e340",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wMGloakJaTDA0QzUxcTJhd0huUVh5eU9RWG9IcnVQVlpqTVd5U20yUmpjSHZIbElOY19fWEM4dWVhTzM0MEJZc0hVb3FmbEx6SFFMdXhTb1U?oc=5",
+      "title": "[경남시론] 한 해를 보내며, 새해 경남 제조업이 갈 길- 김은철(한국산업단지공단 경남본부장)",
+      "published": "2026-12-22T17:38:45+09:00",
+      "category": "경제",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "e7850b756272e886570a",
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DX3ZaN0VXR05IRjdxcXNnLXRPU01nelRnU2s4R1JvaFJ4WDRJUXFESTdwVUh3amFvMXdWNWNOb1NnYl84b1ZZd091ZjBGUEpYamZoRDZ3OHNpZw?oc=5",
@@ -14579,6 +14673,16 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rUUZsRFdVMW9ON1RDVDVPVExTZDd3eDdOeVBaOXdMTmxONzJZQ3ZUNVBURVhTcEJuaWpSYUV1Z3ZablpqOHNxcDVrTjhIMG5JV3ljV1Q3eVhUaTZySVQ3QVNEOVJaV0U3?oc=5",
       "title": "㈜에스엘전자·승하환경㈜·와프, 경남적십자사 기빙클럽 7·8·9호 가입",
       "published": "2026-12-22T17:29:59+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "8b6df364ca99290e8fb0",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SNnNFZURNbHIxZ0hmTmVwWHgtT0xfYjVTOVRLR19GM3RZaUwyMDJxaE1PZmt4alRkQm05cVVTOVJKcDBEb2VTMm04eW9DaHVDUHpzR0Nva2JvRllrdVdXSlFURkE3b0ZPNXRz?oc=5",
+      "title": "한우카, 초록우산 산타원정대 참여",
+      "published": "2026-12-22T17:28:00+09:00",
       "category": "미분류",
       "jinju": false,
       "regions": []
