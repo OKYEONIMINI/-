@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T01:26:56+09:00",
+  "updatedAt": "2026-12-27T03:28:23+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
     "2026-12-26",
@@ -67,9 +67,9 @@
       "name": "투데이서경",
       "url": "https://www.todayscs.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 183건 병합 (중복 제거 후 65건)",
-      "checked": "2026-12-27T01:26:56+09:00",
-      "lastSuccess": "2026-12-27T01:26:56+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 186건 병합 (중복 제거 후 66건)",
+      "checked": "2026-12-27T03:28:23+09:00",
+      "lastSuccess": "2026-12-27T03:28:23+09:00",
       "completeDate": null
     },
     {
@@ -77,8 +77,8 @@
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 191건)",
-      "checked": "2026-12-27T01:26:56+09:00",
-      "lastSuccess": "2026-12-27T01:26:56+09:00",
+      "checked": "2026-12-27T03:28:23+09:00",
+      "lastSuccess": "2026-12-27T03:28:23+09:00",
       "completeDate": null
     },
     {
@@ -86,53 +86,53 @@
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
       "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 238건)",
-      "checked": "2026-12-27T01:26:56+09:00",
-      "lastSuccess": "2026-12-27T01:26:56+09:00",
+      "checked": "2026-12-27T03:28:23+09:00",
+      "lastSuccess": "2026-12-27T03:28:23+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민신문",
       "url": "http://www.gndomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 226건)",
-      "checked": "2026-12-27T01:26:56+09:00",
-      "lastSuccess": "2026-12-27T01:26:56+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 229건)",
+      "checked": "2026-12-27T03:28:23+09:00",
+      "lastSuccess": "2026-12-27T03:28:23+09:00",
       "completeDate": null
     },
     {
       "name": "뉴스경남",
       "url": "https://www.newsgn.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 316건 병합 (중복 제거 후 153건)",
-      "checked": "2026-12-27T01:26:56+09:00",
-      "lastSuccess": "2026-12-27T01:26:56+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 315건 병합 (중복 제거 후 152건)",
+      "checked": "2026-12-27T03:28:23+09:00",
+      "lastSuccess": "2026-12-27T03:28:23+09:00",
       "completeDate": null
     },
     {
       "name": "경남미디어",
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 287건 병합 (중복 제거 후 76건)",
-      "checked": "2026-12-27T01:26:56+09:00",
-      "lastSuccess": "2026-12-27T01:26:56+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 289건 병합 (중복 제거 후 75건)",
+      "checked": "2026-12-27T03:28:23+09:00",
+      "lastSuccess": "2026-12-27T03:28:23+09:00",
       "completeDate": null
     },
     {
       "name": "경남매일",
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 320건 병합 (중복 제거 후 172건)",
-      "checked": "2026-12-27T01:26:56+09:00",
-      "lastSuccess": "2026-12-27T01:26:56+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 320건 병합 (중복 제거 후 169건)",
+      "checked": "2026-12-27T03:28:23+09:00",
+      "lastSuccess": "2026-12-27T03:28:23+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민일보",
       "url": "https://www.idomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 342건 병합 (중복 제거 후 200건)",
-      "checked": "2026-12-27T01:26:56+09:00",
-      "lastSuccess": "2026-12-27T01:26:56+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 341건 병합 (중복 제거 후 200건)",
+      "checked": "2026-12-27T03:28:23+09:00",
+      "lastSuccess": "2026-12-27T03:28:23+09:00",
       "completeDate": null
     },
     {
@@ -140,44 +140,44 @@
       "url": "https://www.iscs.co.kr/",
       "status": "partial",
       "detail": "원문 15건 + 구글뉴스 보강 23건 병합 (중복 제거 후 27건)",
-      "checked": "2026-12-27T01:26:56+09:00",
-      "lastSuccess": "2026-12-27T01:26:56+09:00",
+      "checked": "2026-12-27T03:28:23+09:00",
+      "lastSuccess": "2026-12-27T03:28:23+09:00",
       "completeDate": null
     },
     {
       "name": "MBC경남",
       "url": "https://mbcgn.kr/",
       "status": "partial",
-      "detail": "구글뉴스 보강 123건 병합 (중복 제거 후 8건)",
-      "checked": "2026-12-27T01:26:56+09:00",
-      "lastSuccess": "2026-12-27T01:26:56+09:00",
+      "detail": "구글뉴스 보강 127건 병합 (중복 제거 후 8건)",
+      "checked": "2026-12-27T03:28:23+09:00",
+      "lastSuccess": "2026-12-27T03:28:23+09:00",
       "completeDate": null
     },
     {
       "name": "KBS창원",
       "url": "https://news.kbs.co.kr/",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 279건)",
-      "checked": "2026-12-27T01:26:56+09:00",
-      "lastSuccess": "2026-12-27T01:26:56+09:00",
+      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 286건)",
+      "checked": "2026-12-27T03:28:23+09:00",
+      "lastSuccess": "2026-12-27T03:28:23+09:00",
       "completeDate": null
     },
     {
       "name": "KNN",
       "url": "https://news.knn.co.kr/",
       "status": "partial",
-      "detail": "원문 21건 + 구글뉴스 보강 199건 병합 (중복 제거 후 131건)",
-      "checked": "2026-12-27T01:26:56+09:00",
-      "lastSuccess": "2026-12-27T01:26:56+09:00",
+      "detail": "원문 21건 + 구글뉴스 보강 201건 병합 (중복 제거 후 131건)",
+      "checked": "2026-12-27T03:28:23+09:00",
+      "lastSuccess": "2026-12-27T03:28:23+09:00",
       "completeDate": null
     },
     {
       "name": "LG헬로비전 경남",
       "url": "https://news.lghellovision.net/",
       "status": "partial",
-      "detail": "원문 31건 + 구글뉴스 보강 302건 병합 (중복 제거 후 172건)",
-      "checked": "2026-12-27T01:26:56+09:00",
-      "lastSuccess": "2026-12-27T01:26:56+09:00",
+      "detail": "원문 31건 + 구글뉴스 보강 302건 병합 (중복 제거 후 192건)",
+      "checked": "2026-12-27T03:28:23+09:00",
+      "lastSuccess": "2026-12-27T03:28:23+09:00",
       "completeDate": null
     }
   ],
@@ -225,6 +225,30 @@
       "category": "미분류",
       "jinju": false,
       "regions": []
+    },
+    {
+      "id": "c65af7690adfd921e12f",
+      "source": "KBS창원",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaQl9hWEFyekFkV2xqeDNBWldHMFNma2M0empmR2dvZVoyVTJLQzhLcmpfaHpGQ2xkVE5GdkVabS1wRV90bHlMY1Y0MHlwV2JZSUxtUnZleGhuVkE?oc=5",
+      "title": "하동군·남부발전·창원대, ‘인재 양성’ 협약 - KBS 뉴스",
+      "published": "2026-12-26T21:56:00+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "하동군"
+      ]
+    },
+    {
+      "id": "20af7b200ca7ba800e40",
+      "source": "KBS창원",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aZ1pPSWlvOWluLWVzdHliaGFXUWVRVFIyYlB1T1pnazJQMnQ4NGJXdzliOThIdm45Q0poRGFKcUZXcUFQWldTVFUzbDJwM2VZbVR3SEhTaVpTdGM?oc=5",
+      "title": "거제 흥남철수작전 기념 ‘크리스마스의 기적’ 행사 - KBS 뉴스",
+      "published": "2026-12-26T21:53:00+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "거제시"
+      ]
     },
     {
       "id": "a5cf0ffe19c8aaeae4eb",
@@ -13117,6 +13141,16 @@
       ]
     },
     {
+      "id": "12094bd0d811cfee93b8",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52TGdjUTBSNWVkY0hZTlRNbGFsWkFPRFByQ0tIRnI2b0Z6UW9CMGVFdDhwQ0RBVHhFNFc0VFRwdV9MRTFWREVnMjBVcFhuclZuTlVIRi15djE0dw?oc=5",
+      "title": "[사설] 마산해양신도시, 실현 가능성 고려를",
+      "published": "2026-12-22T18:47:26+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "78de52377a6c36f57539",
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fQlc5STZ6eXRsUlpSYkg3b2pFT2p1ZmEzY3Foc0thNkU4YmRiZXFXMkFFcUJhTWNIcU1YQnFWZFlMQlk4UkdYWWdwMV9maUpaUElhc3d1b1J2Zw?oc=5",
@@ -17114,6 +17148,18 @@
       ]
     },
     {
+      "id": "01b0caf32ba459f9c858",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40RXFCcHloZk0yNEVnNXNRR0dMYlViYVByZTF5WC1USTllRDVqQXdYVXltQVNybzJjZE1ncHdyOFhKd1ZWV1VBRndQVm03RlBhOEo3YVVTMkNRdw?oc=5",
+      "title": "밀양시, 빈틈없는 안전망 구축 박차…내년 재해예방사업 890억 원 확보",
+      "published": "2026-12-22T13:39:52+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "밀양시"
+      ]
+    },
+    {
       "id": "0698d92e0b669f4b1c9e",
       "source": "경남신문",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE80aDB0TjVBSm9tUldBOGFPVzNrd3lCcWhIYjk0UnVEMHB5OGxscFVoLXVNcWVoU05HYlpCWHB4SjRIVlE3ek5USEtPc0NNanoxVVNNSEFZMGh1aTAyeW9CcDFEWk1iM3NWSU9nbmE1a1RJYkE?oc=5",
@@ -20609,6 +20655,16 @@
       "regions": [
         "김해시"
       ]
+    },
+    {
+      "id": "5ca4dd24c2a4822f991f",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lRmdZMVdGNVItMld4Yl9ld05JSFg2X1lXQV91dDVRcWVidWNqaTcyeXlBaE1SbkJZWHFJekFUdUNlbS1JemZQUzkycnFJM1Jub0UzVGpDLUluRTZrRUFWNXY4T1J2bWppUmhz?oc=5",
+      "title": "갖은 상처 앞 흐려지는 피해- 가해의 경계",
+      "published": "2026-12-21T20:08:35+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
     },
     {
       "id": "f4b02b169aa7bd3f8d37",
@@ -30692,6 +30748,16 @@
       ]
     },
     {
+      "id": "864b2c8db281737700cf",
+      "source": "경남도민신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NS0NIcHREMzdDQ2VQbVpOdDdDNlRWbEJEelZMUGhlZnFsV3p4Q0pROTQyNS1YUUhkZHRsZkllSWtja0cxTGJqMi1qMVk1ZWZVNGZSSnVkMmEyd09jbkZ2QVR6dlNqU2ZB?oc=5",
+      "title": "사설-아르바이트 청소년 노동인권 보장을",
+      "published": "2026-12-20T17:31:50+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "0b7e56875a6f242987eb",
       "source": "경남도민신문",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IXzFzTlpYcHA0cHMyV1pibm1XSkpYem1hcEs2b3Y2Q3RXZ1FpcTU3Q0czN0FwT29zbmw1RXpFeC1Tam5QbFBmMlVRN3AzR3FaWlpaOWpGcmVCT3JmdHZfdXpPMlI3UkRv?oc=5",
@@ -30700,6 +30766,18 @@
       "category": "지역",
       "jinju": false,
       "regions": []
+    },
+    {
+      "id": "f9cee4d1d14cb3fd75b9",
+      "source": "경남도민신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55N2FrRVI3QmMxbURhWTJ2ME5vZmpMQ3R3dXU3cy1Ja3M2TmZNcnd1ZFFBMDZRekY2UUVvV1VreF9BWURDZF9qLXAtUkVJNi1BT1VZclFydDd1R28xclpVN1huVllyOEZH?oc=5",
+      "title": "포토-거창군 ‘신원학골’ 100만원 기부",
+      "published": "2026-12-20T17:31:49+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "거창군"
+      ]
     },
     {
       "id": "8aaed12df43bb8b7e6fe",
