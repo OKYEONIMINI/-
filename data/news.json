@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T03:29:36+09:00",
+  "updatedAt": "2026-12-28T05:24:46+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
     "2026-12-27",
@@ -69,44 +69,44 @@
       "url": "https://www.todayscs.com/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 192건 병합 (중복 제거 후 67건)",
-      "checked": "2026-12-28T03:29:36+09:00",
-      "lastSuccess": "2026-12-28T03:29:36+09:00",
+      "checked": "2026-12-28T05:24:46+09:00",
+      "lastSuccess": "2026-12-28T05:24:46+09:00",
       "completeDate": null
     },
     {
       "name": "경남일보",
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 199건)",
-      "checked": "2026-12-28T03:29:36+09:00",
-      "lastSuccess": "2026-12-28T03:29:36+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 198건)",
+      "checked": "2026-12-28T05:24:46+09:00",
+      "lastSuccess": "2026-12-28T05:24:46+09:00",
       "completeDate": null
     },
     {
       "name": "경남신문",
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 242건)",
-      "checked": "2026-12-28T03:29:36+09:00",
-      "lastSuccess": "2026-12-28T03:29:36+09:00",
+      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 237건)",
+      "checked": "2026-12-28T05:24:46+09:00",
+      "lastSuccess": "2026-12-28T05:24:46+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민신문",
       "url": "http://www.gndomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 264건)",
-      "checked": "2026-12-28T03:29:36+09:00",
-      "lastSuccess": "2026-12-28T03:29:36+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 266건)",
+      "checked": "2026-12-28T05:24:46+09:00",
+      "lastSuccess": "2026-12-28T05:24:46+09:00",
       "completeDate": null
     },
     {
       "name": "뉴스경남",
       "url": "https://www.newsgn.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 315건 병합 (중복 제거 후 136건)",
-      "checked": "2026-12-28T03:29:36+09:00",
-      "lastSuccess": "2026-12-28T03:29:36+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 316건 병합 (중복 제거 후 136건)",
+      "checked": "2026-12-28T05:24:46+09:00",
+      "lastSuccess": "2026-12-28T05:24:46+09:00",
       "completeDate": null
     },
     {
@@ -114,35 +114,35 @@
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 297건 병합 (중복 제거 후 76건)",
-      "checked": "2026-12-28T03:29:36+09:00",
-      "lastSuccess": "2026-12-28T03:29:36+09:00",
+      "checked": "2026-12-28T05:24:46+09:00",
+      "lastSuccess": "2026-12-28T05:24:46+09:00",
       "completeDate": null
     },
     {
       "name": "경남매일",
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 191건)",
-      "checked": "2026-12-28T03:29:36+09:00",
-      "lastSuccess": "2026-12-28T03:29:36+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 187건)",
+      "checked": "2026-12-28T05:24:46+09:00",
+      "lastSuccess": "2026-12-28T05:24:46+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민일보",
       "url": "https://www.idomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 353건 병합 (중복 제거 후 227건)",
-      "checked": "2026-12-28T03:29:36+09:00",
-      "lastSuccess": "2026-12-28T03:29:36+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 353건 병합 (중복 제거 후 229건)",
+      "checked": "2026-12-28T05:24:46+09:00",
+      "lastSuccess": "2026-12-28T05:24:46+09:00",
       "completeDate": null
     },
     {
       "name": "서경방송",
       "url": "https://www.iscs.co.kr/",
       "status": "partial",
-      "detail": "원문 15건 + 구글뉴스 보강 23건 병합 (중복 제거 후 27건)",
-      "checked": "2026-12-28T03:29:36+09:00",
-      "lastSuccess": "2026-12-28T03:29:36+09:00",
+      "detail": "원문 15건 + 구글뉴스 보강 21건 병합 (중복 제거 후 26건)",
+      "checked": "2026-12-28T05:24:46+09:00",
+      "lastSuccess": "2026-12-28T05:24:46+09:00",
       "completeDate": null
     },
     {
@@ -150,8 +150,8 @@
       "url": "https://mbcgn.kr/",
       "status": "partial",
       "detail": "구글뉴스 보강 117건 병합 (중복 제거 후 8건)",
-      "checked": "2026-12-28T03:29:36+09:00",
-      "lastSuccess": "2026-12-28T03:29:36+09:00",
+      "checked": "2026-12-28T05:24:46+09:00",
+      "lastSuccess": "2026-12-28T05:24:46+09:00",
       "completeDate": null
     },
     {
@@ -159,26 +159,26 @@
       "url": "https://news.kbs.co.kr/",
       "status": "partial",
       "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 283건)",
-      "checked": "2026-12-28T03:29:36+09:00",
-      "lastSuccess": "2026-12-28T03:29:36+09:00",
+      "checked": "2026-12-28T05:24:46+09:00",
+      "lastSuccess": "2026-12-28T05:24:46+09:00",
       "completeDate": null
     },
     {
       "name": "KNN",
       "url": "https://news.knn.co.kr/",
       "status": "partial",
-      "detail": "원문 21건 + 구글뉴스 보강 201건 병합 (중복 제거 후 128건)",
-      "checked": "2026-12-28T03:29:36+09:00",
-      "lastSuccess": "2026-12-28T03:29:36+09:00",
+      "detail": "원문 21건 + 구글뉴스 보강 203건 병합 (중복 제거 후 129건)",
+      "checked": "2026-12-28T05:24:46+09:00",
+      "lastSuccess": "2026-12-28T05:24:46+09:00",
       "completeDate": null
     },
     {
       "name": "LG헬로비전 경남",
       "url": "https://news.lghellovision.net/",
       "status": "partial",
-      "detail": "원문 31건 + 구글뉴스 보강 301건 병합 (중복 제거 후 208건)",
-      "checked": "2026-12-28T03:29:36+09:00",
-      "lastSuccess": "2026-12-28T03:29:36+09:00",
+      "detail": "원문 31건 + 구글뉴스 보강 301건 병합 (중복 제거 후 203건)",
+      "checked": "2026-12-28T05:24:46+09:00",
+      "lastSuccess": "2026-12-28T05:24:46+09:00",
       "completeDate": null
     }
   ],
@@ -6235,6 +6235,18 @@
       "category": "미분류",
       "jinju": false,
       "regions": []
+    },
+    {
+      "id": "c85f2aed4db00c2f3d2d",
+      "source": "뉴스경남",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XMHQ0RDl3Nnd0THItVlRSWTJxcGo3T2xNNVJuSFBYN3V0ZlFxNXFnRERNOGlmZGpvQVFqZWZQNER6d21uRzh1Y1Jzb2ozSDQwSXZtTmZEckxKNF93R21TZi0yTlQ0cURR?oc=5",
+      "title": "지역 격차 줄인다…진주시, 대중교통 체계 개편",
+      "published": "2026-12-27T10:09:00+09:00",
+      "category": "지역",
+      "jinju": true,
+      "regions": [
+        "진주시"
+      ]
     },
     {
       "id": "fb9f13d86ab85d8a1b1f",
