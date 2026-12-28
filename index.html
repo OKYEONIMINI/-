@@ -2372,15 +2372,22 @@
           }
         });
 
+        const gyeongnamCount = articlesForRegion.filter((a) => matchesRegion(a, "GYEONGNAM")).length;
+        const sixCount = articlesForRegion.filter((a) => matchesRegion(a, "SIX")).length;
+        const otherCount = articlesForRegion.filter((a) => matchesRegion(a, "OTHER")).length;
         const regionPillsEl = document.getElementById("region-pills");
         let regionHtml = `<button type="button" class="pill${state.selectedRegion === "ALL" ? " active" : ""}" data-region="ALL">전체 지역</button>`;
+        regionHtml += `<button type="button" class="pill${state.selectedRegion === "GYEONGNAM" ? " active" : ""}${gyeongnamCount > 0 ? " has-items" : ""}" data-region="GYEONGNAM">경남지역${gyeongnamCount > 0 ? ` <span class="pill-count">${gyeongnamCount}</span>` : ""}</button>`;
+        regionHtml += `<button type="button" class="pill${state.selectedRegion === "SIX" ? " active" : ""}${sixCount > 0 ? " has-items" : ""}" data-region="SIX">6개시군${sixCount > 0 ? ` <span class="pill-count">${sixCount}</span>` : ""}</button>`;
         GYEONGNAM_REGIONS.forEach((r) => {
           const c = regionCounts[r] || 0;
           const active = state.selectedRegion === r ? " active" : "";
           const hasItems = c > 0 ? " has-items" : "";
           regionHtml += `<button type="button" class="pill${active}${hasItems}" data-region="${escapeHtml(r)}">${escapeHtml(r)}${c > 0 ? ` <span class="pill-count">${c}</span>` : ""}</button>`;
         });
+        regionHtml += `<button type="button" class="pill${state.selectedRegion === "OTHER" ? " active" : ""}${otherCount > 0 ? " has-items" : ""}" data-region="OTHER">기타${otherCount > 0 ? ` <span class="pill-count">${otherCount}</span>` : ""}</button>`;
         regionPillsEl.innerHTML = regionHtml;
+
 
         // Populate dropdowns
         const pressSelect = document.getElementById("press-select");
