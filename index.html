@@ -1704,6 +1704,23 @@
         "밀양시", "거제시", "의령군", "함안군", "창녕군", "고성군",
         "남해군", "하동군", "산청군", "함양군", "거창군", "합천군"
       ];
+      
+      const GYEONGNAM_SET = new Set(GYEONGNAM_REGIONS);
+      const SIX_REGIONS = new Set(["진주시", "사천시", "산청군", "함양군", "하동군", "남해군"]);
+      function isGyeongnamArticle(a) {
+        const regions = Array.isArray(a.regions) ? a.regions : [];
+        return regions.some((r) => GYEONGNAM_SET.has(r)) || a.jinju === true;
+      }
+      function matchesRegion(a, region) {
+        if (region === "ALL") return true;
+        if (region === "GYEONGNAM") return isGyeongnamArticle(a);
+        if (region === "OTHER") return !isGyeongnamArticle(a);
+        const regions = Array.isArray(a.regions) ? a.regions : [];
+        if (region === "SIX") {
+          return regions.some((r) => SIX_REGIONS.has(r)) || a.jinju === true;
+        }
+        return regions.includes(region) || (region === "진주시" && a.jinju === true);
+      }
 
       const CATEGORIES = ["정치", "경제", "사회", "문화", "스포츠", "미분류", "지역"];
 
