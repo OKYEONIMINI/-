@@ -2325,7 +2325,8 @@
       function renderFilterRails() {
         const articles = getActiveArticles();
         const sources = getActiveSources();
-        const articlesForPress = state.selectedRegion === "ALL" ? articles : articles.filter((a) => (Array.isArray(a.regions) ? a.regions : []).includes(state.selectedRegion) || (state.selectedRegion === "진주시" && a.jinju === true));
+        const articlesForPress = articles.filter((a) => matchesRegion(a, state.selectedRegion));
+
         const articlesForRegion = state.selectedSource === "ALL" ? articles : articles.filter((a) => a.source === state.selectedSource);
 
         const pressCounts = {};
