@@ -2236,12 +2236,9 @@
 
         return articles.filter((a) => {
           if (state.selectedSource !== "ALL" && a.source !== state.selectedSource) return false;
-          if (state.selectedRegion !== "ALL") {
-            const regions = Array.isArray(a.regions) ? a.regions : [];
-            const inRegions = regions.includes(state.selectedRegion);
-            const inJinjuFlag = state.selectedRegion === "진주시" && a.jinju === true;
-            if (!inRegions && !inJinjuFlag) return false;
-          }
+          if (!matchesRegion(a, state.selectedRegion)) return false;
+
+
           if (state.selectedCategory !== "ALL" && a.category !== state.selectedCategory) return false;
           if (q) {
             const haystack = [
