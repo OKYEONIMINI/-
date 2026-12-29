@@ -3011,17 +3011,19 @@
     const el = document.getElementById("view-counter");
     if (!el) return;
     const API = "https://newsboardviews.yeonani.workers.dev";
-    const key = "gn_view_counted";
-    const isNew = !sessionStorage.getItem(key);
+    const key = "gn_view_counted_date";
+    const today = new Date(Date.now() + 9 * 60 * 60 * 1000).toISOString().slice(0, 10);
+    const isNew = localStorage.getItem(key) !== today;
     fetch(isNew ? `${API}?hit=1` : API)
       .then((r) => r.json())
       .then((d) => {
-        if (isNew) sessionStorage.setItem(key, "1");
+        if (isNew) localStorage.setItem(key, today);
         el.textContent = `오늘 ${Number(d.today).toLocaleString()} · 누적 ${Number(d.total).toLocaleString()}`;
       })
       .catch(() => {});
   })();
 </script>
+
 
 </body>
 </html>
