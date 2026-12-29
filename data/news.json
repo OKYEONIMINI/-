@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T12:54:25+09:00",
+  "updatedAt": "2026-12-29T14:43:56+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
     "2026-12-29",
@@ -70,18 +70,18 @@
       "name": "투데이서경",
       "url": "https://www.todayscs.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 164건 병합 (중복 제거 후 60건)",
-      "checked": "2026-12-29T12:54:25+09:00",
-      "lastSuccess": "2026-12-29T12:54:25+09:00",
+      "detail": "원문 50건 병합 (중복 제거 후 49건)",
+      "checked": "2026-12-29T14:43:56+09:00",
+      "lastSuccess": "2026-12-29T14:43:56+09:00",
       "completeDate": null
     },
     {
       "name": "경남일보",
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 204건)",
-      "checked": "2026-12-29T12:54:25+09:00",
-      "lastSuccess": "2026-12-29T12:54:25+09:00",
+      "detail": "원문 50건 병합 (중복 제거 후 50건)",
+      "checked": "2026-12-29T14:43:56+09:00",
+      "lastSuccess": "2026-12-29T14:43:56+09:00",
       "completeDate": null
     },
     {
@@ -89,7 +89,7 @@
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
       "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 246건)",
-      "checked": "2026-12-29T12:54:25+09:00",
+      "checked": "2026-12-29T14:43:56+09:00",
       "lastSuccess": "2026-12-29T12:54:25+09:00",
       "completeDate": null
     },
@@ -97,54 +97,54 @@
       "name": "경남도민신문",
       "url": "http://www.gndomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 289건)",
-      "checked": "2026-12-29T12:54:25+09:00",
-      "lastSuccess": "2026-12-29T12:54:25+09:00",
+      "detail": "원문 50건 병합 (중복 제거 후 50건)",
+      "checked": "2026-12-29T14:43:56+09:00",
+      "lastSuccess": "2026-12-29T14:43:56+09:00",
       "completeDate": null
     },
     {
       "name": "뉴스경남",
       "url": "https://www.newsgn.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 325건 병합 (중복 제거 후 183건)",
-      "checked": "2026-12-29T12:54:25+09:00",
-      "lastSuccess": "2026-12-29T12:54:25+09:00",
+      "detail": "원문 50건 병합 (중복 제거 후 50건)",
+      "checked": "2026-12-29T14:43:56+09:00",
+      "lastSuccess": "2026-12-29T14:43:56+09:00",
       "completeDate": null
     },
     {
       "name": "경남미디어",
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 337건 병합 (중복 제거 후 87건)",
-      "checked": "2026-12-29T12:54:25+09:00",
-      "lastSuccess": "2026-12-29T12:54:25+09:00",
+      "detail": "원문 50건 병합 (중복 제거 후 50건)",
+      "checked": "2026-12-29T14:43:56+09:00",
+      "lastSuccess": "2026-12-29T14:43:56+09:00",
       "completeDate": null
     },
     {
       "name": "경남매일",
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 223건)",
-      "checked": "2026-12-29T12:54:25+09:00",
-      "lastSuccess": "2026-12-29T12:54:25+09:00",
+      "detail": "원문 50건 병합 (중복 제거 후 50건)",
+      "checked": "2026-12-29T14:43:56+09:00",
+      "lastSuccess": "2026-12-29T14:43:56+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민일보",
       "url": "https://www.idomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 362건 병합 (중복 제거 후 255건)",
-      "checked": "2026-12-29T12:54:25+09:00",
-      "lastSuccess": "2026-12-29T12:54:25+09:00",
+      "detail": "원문 50건 병합 (중복 제거 후 50건)",
+      "checked": "2026-12-29T14:43:56+09:00",
+      "lastSuccess": "2026-12-29T14:43:56+09:00",
       "completeDate": null
     },
     {
       "name": "서경방송",
       "url": "https://www.iscs.co.kr/",
       "status": "partial",
-      "detail": "원문 18건 + 구글뉴스 보강 26건 병합 (중복 제거 후 29건)",
-      "checked": "2026-12-29T12:54:25+09:00",
-      "lastSuccess": "2026-12-29T12:54:25+09:00",
+      "detail": "원문 20건 병합 (중복 제거 후 20건)",
+      "checked": "2026-12-29T14:43:56+09:00",
+      "lastSuccess": "2026-12-29T14:43:56+09:00",
       "completeDate": null
     },
     {
@@ -152,7 +152,7 @@
       "url": "https://mbcgn.kr/",
       "status": "partial",
       "detail": "구글뉴스 보강 142건 병합 (중복 제거 후 11건)",
-      "checked": "2026-12-29T12:54:25+09:00",
+      "checked": "2026-12-29T14:43:56+09:00",
       "lastSuccess": "2026-12-29T12:54:25+09:00",
       "completeDate": null
     },
@@ -161,7 +161,7 @@
       "url": "https://news.kbs.co.kr/",
       "status": "partial",
       "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 296건)",
-      "checked": "2026-12-29T12:54:25+09:00",
+      "checked": "2026-12-29T14:43:56+09:00",
       "lastSuccess": "2026-12-29T12:54:25+09:00",
       "completeDate": null
     },
@@ -169,22 +169,270 @@
       "name": "KNN",
       "url": "https://news.knn.co.kr/",
       "status": "partial",
-      "detail": "원문 25건 + 구글뉴스 보강 114건 병합 (중복 제거 후 98건)",
-      "checked": "2026-12-29T12:54:25+09:00",
-      "lastSuccess": "2026-12-29T12:54:25+09:00",
+      "detail": "원문 25건 병합 (중복 제거 후 25건)",
+      "checked": "2026-12-29T14:43:56+09:00",
+      "lastSuccess": "2026-12-29T14:43:56+09:00",
       "completeDate": null
     },
     {
       "name": "LG헬로비전 경남",
       "url": "https://news.lghellovision.net/",
       "status": "partial",
-      "detail": "원문 31건 + 구글뉴스 보강 302건 병합 (중복 제거 후 186건)",
-      "checked": "2026-12-29T12:54:25+09:00",
-      "lastSuccess": "2026-12-29T12:54:25+09:00",
+      "detail": "원문 31건 병합 (중복 제거 후 31건)",
+      "checked": "2026-12-29T14:43:56+09:00",
+      "lastSuccess": "2026-12-29T14:43:56+09:00",
       "completeDate": null
     }
   ],
   "articles": [
+    {
+      "id": "690b4914191f52c2eb9d",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2023335",
+      "title": "20년 만에 어머니에서 아들로 이어진 태극마크",
+      "published": "2026-12-29T14:27:46+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "ba41979447c10133fb72",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2023334",
+      "title": "김해시 해맞이, 경운·봉화·무척·반룡·돗대산 행사 다채",
+      "published": "2026-12-29T14:15:45+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "김해시"
+      ]
+    },
+    {
+      "id": "cbf6f297609c7ef6b652",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2023332",
+      "title": "[인사] 산청군",
+      "published": "2026-12-29T14:12:35+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "산청군"
+      ]
+    },
+    {
+      "id": "5150ed533a5b5bc7840f",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2023333",
+      "title": "‘함양고종시 곶감축제’ 내달 8일 개막",
+      "published": "2026-12-29T14:06:31+09:00",
+      "category": "문화",
+      "jinju": false,
+      "regions": [
+        "함양군"
+      ]
+    },
+    {
+      "id": "340eac1d95af194a4ec3",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2023331",
+      "title": "김해 장유개나리로터리클럽, 보행보조기 100대 기탁",
+      "published": "2026-12-29T13:57:03+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "김해시"
+      ]
+    },
+    {
+      "id": "15256662a921c538846d",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2023329",
+      "title": "고성오광대 전승교육사 신규 5명 배출",
+      "published": "2026-12-29T13:51:34+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "309387ec6a0a7f36df64",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2023330",
+      "title": "김해 생림면 노하현·노영민 한우농가, 성금 500만원 기탁",
+      "published": "2026-12-29T13:50:54+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "김해시"
+      ]
+    },
+    {
+      "id": "ed65e84a7bcb4455f509",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2023328",
+      "title": "“대흥란 이식 관련 자료 공개하라”…환경단체, 거제시청서 농성",
+      "published": "2026-12-29T13:46:47+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "거제시"
+      ]
+    },
+    {
+      "id": "968eb26ca9c58ff9756e",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2023326",
+      "title": "함양시민사회, 군의원 월정수당 27.44% 인상 비판…경남도에 재의 요구 촉구",
+      "published": "2026-12-29T13:38:05+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": [
+        "함양군"
+      ]
+    },
+    {
+      "id": "829b560432bc22ea92e6",
+      "source": "경남미디어",
+      "url": "https://www.mediagn.co.kr/news/articleView.html?idxno=31980",
+      "title": "[인사] 산청군 2027년 1월 1일자 승진 대상자",
+      "published": "2026-12-29T13:35:12+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "산청군"
+      ]
+    },
+    {
+      "id": "99db566e6a84ef3e86ea",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2023324",
+      "title": "성문 주식회사, 김해시에 성금 1000만 원 기탁",
+      "published": "2026-12-29T13:32:03+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "김해시"
+      ]
+    },
+    {
+      "id": "675a41a81cdfd74cc4aa",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2023325",
+      "title": "아랑고고장구 크로바예술단, 김해시에 성금 100만 원 기탁",
+      "published": "2026-12-29T13:31:29+09:00",
+      "category": "문화",
+      "jinju": false,
+      "regions": [
+        "김해시"
+      ]
+    },
+    {
+      "id": "34e35f4db9b7c30ca36a",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2023323",
+      "title": "사천시 새 랜드마크 로켓발사체 조형물 설치",
+      "published": "2026-12-29T13:31:04+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "사천시"
+      ]
+    },
+    {
+      "id": "06ff7a1f8aea9045947f",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2023321",
+      "title": "통영시, 육지 나갔다 묶인 섬 주민 숙박비 지원",
+      "published": "2026-12-29T13:28:02+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "통영시"
+      ]
+    },
+    {
+      "id": "a271548367a44a02cb57",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2023320",
+      "title": "남해군, 서울 공공기숙사 ‘남해학숙’ 입사생 모집",
+      "published": "2026-12-29T13:25:19+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "남해군"
+      ]
+    },
+    {
+      "id": "bb85bfd88ccf1c02e507",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2023319",
+      "title": "남해 창선 단항 수산물 위판장 시설개선 완료",
+      "published": "2026-12-29T13:23:16+09:00",
+      "category": "경제",
+      "jinju": false,
+      "regions": [
+        "남해군"
+      ]
+    },
+    {
+      "id": "4e49c275d2e8bfe00691",
+      "source": "경남미디어",
+      "url": "https://www.mediagn.co.kr/news/articleView.html?idxno=31978",
+      "title": "경남, 경제 규모 전국 4위, 주민 소득은 14위",
+      "published": "2026-12-29T13:21:51+09:00",
+      "category": "경제",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "1b11c73fc06f75ec4cc1",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2023322",
+      "title": "무등록 부동산 중개사무소 운영한 컨설팅 업자 검거",
+      "published": "2026-12-29T13:20:18+09:00",
+      "category": "경제",
+      "jinju": false,
+      "regions": [
+        "양산시"
+      ]
+    },
+    {
+      "id": "1f7f31eab3c6623ecd25",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2023327",
+      "title": "창원 도심~진해신항~부산 잇는 광역교통망 대폭 늘린다…국토부 국가계획 확정",
+      "published": "2026-12-29T13:15:49+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "창원시",
+        "김해시",
+        "양산시",
+        "밀양시",
+        "거제시"
+      ]
+    },
+    {
+      "id": "736ba272022b243c293f",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2023317",
+      "title": "경남경찰청 새해 행사장 위험요인 점검",
+      "published": "2026-12-29T13:09:22+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": [
+        "창원시"
+      ]
+    },
+    {
+      "id": "01db3f846c312ba8f9ad",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2023318",
+      "title": "학생청소년 “청소년증? 몰라서 발급 안 했어요”",
+      "published": "2026-12-29T12:57:42+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
     {
       "id": "f873f1f793a5d2d10738",
       "source": "LG헬로비전 경남",
@@ -8416,6 +8664,18 @@
       ]
     },
     {
+      "id": "6df708f044a07aa279b8",
+      "source": "서경방송",
+      "url": "https://www.iscs.co.kr/ch8/?bct=03&mct=02&sct=01&seq=209032",
+      "title": "(중신) 진주시 공공기관 유치위 '이전 계획 재수립' 촉구",
+      "published": "2026-12-28T00:00:00+09:00",
+      "category": "지역",
+      "jinju": true,
+      "regions": [
+        "진주시"
+      ]
+    },
+    {
       "id": "6f8d0b497096b5617a9b",
       "source": "서경방송",
       "url": "https://www.iscs.co.kr/ch8/?bct=03&mct=02&sct=01&seq=209034",
@@ -8450,6 +8710,16 @@
       "regions": [
         "진주시"
       ]
+    },
+    {
+      "id": "aadead498895471fde95",
+      "source": "서경방송",
+      "url": "https://www.iscs.co.kr/ch8/?bct=03&mct=02&sct=01&seq=209037",
+      "title": "지난해 국내 우주항공산업 매출액, 전년 대비 19.9% ↑..경남이 전체 51.6%",
+      "published": "2026-12-28T00:00:00+09:00",
+      "category": "경제",
+      "jinju": false,
+      "regions": []
     },
     {
       "id": "ede86b9643ed781b5cf5",
