@@ -2505,7 +2505,8 @@
         document.getElementById("feed-count-badge").textContent = `${filtered.length}건`;
         const summaryParts = [
           state.selectedSource === "ALL" ? "전체 신문사" : state.selectedSource,
-          state.selectedRegion === "ALL" ? "전체 지역" : state.selectedRegion,
+                    ({ ALL: "전체 지역", GYEONGNAM: "경남지역", SIX: "6개시군", OTHER: "기타" }[state.selectedRegion] || state.selectedRegion),
+
           state.selectedCategory === "ALL" ? "전체 분야" : state.selectedCategory
         ];
         if (state.searchQuery.trim()) {
