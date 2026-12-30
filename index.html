@@ -1480,6 +1480,177 @@
   }
 }
 
+
+    /* 이 시각 뉴스 패널 (Google 뉴스 한국어 RSS · Cloudflare Worker 5분 캐시) */
+    .live-news-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: #dc2626;
+      flex-shrink: 0;
+      animation: live-news-pulse 2s ease-in-out infinite;
+    }
+    @keyframes live-news-pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .live-news-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      color: var(--color-text-soft);
+      font-variant-numeric: tabular-nums;
+    }
+    .live-news-refresh {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      padding: 0;
+      border: 1px solid var(--color-border);
+      border-radius: 6px;
+      background: var(--color-surface);
+      color: var(--color-text-muted);
+      cursor: pointer;
+      transition: background 0.14s ease, border-color 0.14s ease;
+    }
+    .live-news-refresh:hover {
+      background: var(--color-primary-soft);
+      border-color: var(--color-border-strong);
+      color: var(--color-primary);
+    }
+    .live-news-refresh:disabled {
+      opacity: 0.55;
+      cursor: wait;
+    }
+    .live-news-refresh svg {
+      width: 13px;
+      height: 13px;
+    }
+    .live-news-refresh.is-loading svg {
+      animation: live-news-spin 0.8s linear infinite;
+    }
+    @keyframes live-news-spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .live-news-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .live-news-item {
+      border-bottom: 1px solid #edf2f8;
+    }
+    .live-news-item:last-child {
+      border-bottom: none;
+    }
+    .live-news-link {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      padding: 12px 16px;
+      text-decoration: none;
+      color: inherit;
+      transition: background 0.14s ease;
+    }
+    .live-news-link:hover {
+      background: #f6f9fe;
+    }
+    .live-news-headline {
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1.45;
+      color: var(--navy);
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+    .live-news-link:hover .live-news-headline {
+      color: var(--color-primary);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    .live-news-sub {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 11.5px;
+      color: var(--color-text-soft);
+    }
+    .live-news-press {
+      display: inline-block;
+      padding: 1px 6px;
+      border-radius: 5px;
+      background: var(--color-primary-soft);
+      color: var(--color-primary);
+      font-size: 11px;
+      font-weight: 700;
+      max-width: 140px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .live-news-time {
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    .live-news-skeleton-row {
+      padding: 12px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      border-bottom: 1px solid #edf2f8;
+    }
+    .live-news-skeleton-row:last-child {
+      border-bottom: none;
+    }
+    .live-news-skel {
+      height: 12px;
+      border-radius: 5px;
+      background: linear-gradient(90deg, #edf2f8 25%, #e2e8f0 50%, #edf2f8 75%);
+      background-size: 200% 100%;
+      animation: live-news-shimmer 1.3s ease-in-out infinite;
+    }
+    .live-news-skel--short {
+      width: 48%;
+      height: 10px;
+    }
+    @keyframes live-news-shimmer {
+      0% { background-position: 200% 0; }
+      100% { background-position: -200% 0; }
+    }
+    .live-news-state {
+      padding: 24px 16px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--color-text-muted);
+      line-height: 1.55;
+    }
+    .live-news-retry {
+      margin-top: 10px;
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--color-border-strong);
+      background: var(--color-surface);
+      color: var(--navy);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .live-news-foot {
+      padding: 8px 16px;
+      border-top: 1px solid #edf2f8;
+      background: var(--color-surface-subtle);
+      font-size: 11px;
+      color: var(--color-text-soft);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
   </style>
 </head>
 <body>
@@ -1692,12 +1863,41 @@
           </section>
         </div>
 
-        <aside class="panel press-panel" aria-label="신문사별 확인 현황">
+        <aside class="panel press-panel live-news-panel" aria-label="이 시각 전국뉴스">
           <div class="panel-head">
-            <h3 class="panel-title">신문사별 확인 현황</h3>
-            <span class="badge badge-partial">부분 확인</span>
+            <h3 class="panel-title">
+              <span class="live-news-dot" aria-hidden="true"></span>
+              이 시각 전국뉴스
+            </h3>
+            <div class="live-news-meta">
+              <span id="live-news-updated">불러오는 중</span>
+              <button
+                id="live-news-refresh"
+                class="live-news-refresh"
+                type="button"
+                title="새로고침"
+                aria-label="이 시각 전국뉴스 새로고침"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 12a9 9 0 1 1-2.64-6.36" />
+                  <polyline points="21 3 21 9 15 9" />
+                </svg>
+              </button>
+            </div>
           </div>
-          <ul class="press-list" id="side-press-list"></ul>
+
+          <div id="live-news-body">
+            <div class="live-news-skeleton-row"><div class="live-news-skel"></div><div class="live-news-skel live-news-skel--short"></div></div>
+            <div class="live-news-skeleton-row"><div class="live-news-skel"></div><div class="live-news-skel live-news-skel--short"></div></div>
+            <div class="live-news-skeleton-row"><div class="live-news-skel"></div><div class="live-news-skel live-news-skel--short"></div></div>
+            <div class="live-news-skeleton-row"><div class="live-news-skel"></div><div class="live-news-skel live-news-skel--short"></div></div>
+            <div class="live-news-skeleton-row"><div class="live-news-skel"></div><div class="live-news-skel live-news-skel--short"></div></div>
+          </div>
+
+          <div class="live-news-foot">
+            <span>Google 뉴스 한국어 RSS</span>
+            <span>5분 캐시</span>
+          </div>
         </aside>
       </div>
     </div>
@@ -2578,9 +2778,10 @@
       }
 
       function renderSidePressPanel() {
+        const listEl = document.getElementById("side-press-list");
+        if (!listEl) return;
         const articles = getActiveArticles();
         const sources = getActiveSources();
-        const listEl = document.getElementById("side-press-list");
         const hasSnapshot = Boolean(getActiveSnapshot());
 
         listEl.innerHTML = sources.map((s) => {
@@ -2936,14 +3137,17 @@
         renderAll();
       });
 
-      document.getElementById("side-press-list").addEventListener("click", (e) => {
-        const btn = e.target.closest("button[data-press]");
-        if (!btn) return;
-        const press = btn.dataset.press;
-        state.selectedSource = state.selectedSource === press ? "ALL" : press;
-        state.page = 1;
-        renderAll();
-      });
+      const sidePressListEl = document.getElementById("side-press-list");
+      if (sidePressListEl) {
+        sidePressListEl.addEventListener("click", (e) => {
+          const btn = e.target.closest("button[data-press]");
+          if (!btn) return;
+          const press = btn.dataset.press;
+          state.selectedSource = state.selectedSource === press ? "ALL" : press;
+          state.page = 1;
+          renderAll();
+        });
+      }
 
       document.getElementById("pagination").addEventListener("click", (e) => {
         const btn = e.target.closest("button[data-page]");
@@ -3025,5 +3229,156 @@
 </script>
 
 
+  <script>
+  (function () {
+    const HEADLINES_API = "https://newsboardviews.yeonani.workers.dev/api/headlines";
+    const DEFAULT_LIMIT = 10;
+    const AUTO_REFRESH_MS = 5 * 60 * 1000;
+
+    const bodyEl = document.getElementById("live-news-body");
+    const updatedEl = document.getElementById("live-news-updated");
+    const refreshBtn = document.getElementById("live-news-refresh");
+    if (!bodyEl || !updatedEl || !refreshBtn) return;
+
+    function formatKstNow() {
+      try {
+        return new Intl.DateTimeFormat("ko-KR", {
+          timeZone: "Asia/Seoul",
+          hour: "2-digit",
+          minute: "2-digit",
+          hour12: false,
+        }).format(new Date());
+      } catch (err) {
+        return "";
+      }
+    }
+
+    function renderSkeleton(count) {
+      const rows = [];
+      for (let i = 0; i < count; i += 1) {
+        rows.push(
+          '<div class="live-news-skeleton-row">' +
+            '<div class="live-news-skel"></div>' +
+            '<div class="live-news-skel live-news-skel--short"></div>' +
+          "</div>"
+        );
+      }
+      bodyEl.innerHTML = rows.join("");
+    }
+
+    function renderState(message, showRetry) {
+      bodyEl.textContent = "";
+      const box = document.createElement("div");
+      box.className = "live-news-state";
+
+      const msg = document.createElement("div");
+      msg.textContent = message;
+      box.appendChild(msg);
+
+      if (showRetry) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "live-news-retry";
+        btn.textContent = "다시 시도";
+        btn.addEventListener("click", function () {
+          loadHeadlines(true);
+        });
+        box.appendChild(btn);
+      }
+
+      bodyEl.appendChild(box);
+    }
+
+    function renderItems(items) {
+      if (!Array.isArray(items) || items.length === 0) {
+        renderState("표시할 최신 뉴스가 없습니다.", true);
+        return;
+      }
+
+      const ul = document.createElement("ul");
+      ul.className = "live-news-list";
+      ul.id = "live-news-list";
+
+      items.forEach(function (item) {
+        const li = document.createElement("li");
+        li.className = "live-news-item";
+
+        const a = document.createElement("a");
+        a.className = "live-news-link";
+        a.href = item.link;
+        a.target = "_blank";
+        a.rel = "noopener noreferrer";
+
+        const headline = document.createElement("span");
+        headline.className = "live-news-headline";
+        headline.textContent = item.title;
+
+        const sub = document.createElement("div");
+        sub.className = "live-news-sub";
+
+        const press = document.createElement("span");
+        press.className = "live-news-press";
+        press.textContent = item.source || "언론사";
+        sub.appendChild(press);
+
+        const timeLabel = [item.relative, item.time].filter(Boolean).join(" · ");
+        if (timeLabel) {
+          const timeEl = document.createElement("span");
+          timeEl.className = "live-news-time";
+          timeEl.textContent = timeLabel;
+          sub.appendChild(timeEl);
+        }
+
+        a.appendChild(headline);
+        a.appendChild(sub);
+        li.appendChild(a);
+        ul.appendChild(li);
+      });
+
+      bodyEl.textContent = "";
+      bodyEl.appendChild(ul);
+    }
+
+    async function loadHeadlines(isManual) {
+      refreshBtn.disabled = true;
+      refreshBtn.classList.add("is-loading");
+      if (isManual) renderSkeleton(5);
+
+      try {
+        const url = new URL(HEADLINES_API);
+        url.searchParams.set("limit", String(DEFAULT_LIMIT));
+        if (isManual) url.searchParams.set("refresh", "1");
+
+        const res = await fetch(url.toString(), {
+          method: "GET",
+          headers: { Accept: "application/json" },
+        });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+
+        const data = await res.json();
+        if (!data || !data.ok) throw new Error((data && data.error) || "응답 오류");
+
+        renderItems(data.items);
+        const stamp = data.updatedAtKst || formatKstNow();
+        updatedEl.textContent = stamp ? stamp + " 기준" : "방금 갱신";
+      } catch (err) {
+        updatedEl.textContent = "연결 지연";
+        renderState("이 시각 전국뉴스를 잠시 불러오지 못했습니다.", true);
+      } finally {
+        refreshBtn.disabled = false;
+        refreshBtn.classList.remove("is-loading");
+      }
+    }
+
+    refreshBtn.addEventListener("click", function () {
+      loadHeadlines(true);
+    });
+
+    loadHeadlines(false);
+    setInterval(function () {
+      if (!document.hidden) loadHeadlines(false);
+    }, AUTO_REFRESH_MS);
+  })();
+  </script>
 </body>
 </html>
