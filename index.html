@@ -560,7 +560,14 @@
       display: grid;
       grid-template-columns: minmax(0, 1fr) 300px;
       gap: var(--space-4);
-      align-items: start;
+      align-items: stretch;
+    }
+    .side-column {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+      min-width: 0;
+      height: 100%;
     }
 
     .feed-column {
@@ -1536,14 +1543,194 @@
       from { transform: rotate(0deg); }
       to { transform: rotate(360deg); }
     }
+    /* 오늘의 날씨 카드 */
+    .weather-card {
+      flex-shrink: 0;
+    }
+    .weather-card .panel-head {
+      padding: 11px 14px;
+      flex-wrap: nowrap;
+    }
+    .weather-select {
+      height: 26px;
+      padding: 0 7px;
+      border-radius: 6px;
+      border: 1px solid var(--color-border-strong);
+      background: var(--color-surface);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--navy);
+    }
+    .weather-body {
+      padding: 12px 14px;
+    }
+    .weather-main {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .weather-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .weather-icon-wrap {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: var(--color-primary-soft);
+      color: var(--color-primary);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .weather-temp {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.05;
+      font-variant-numeric: tabular-nums;
+    }
+    .weather-cond {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--color-text-muted);
+      margin-top: 2px;
+    }
+    .weather-minmax {
+      text-align: right;
+      font-size: 12px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--color-text-muted);
+    }
+    .weather-minmax .low { color: #245ec3; }
+    .weather-minmax .high { color: #be123c; }
+    .weather-stats {
+      margin-top: 10px;
+      padding-top: 9px;
+      border-top: 1px solid #edf2f8;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+      text-align: center;
+    }
+    .weather-stat-label {
+      font-size: 10.5px;
+      color: var(--color-text-soft);
+    }
+    .weather-stat-val {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--navy);
+      margin-top: 2px;
+      font-variant-numeric: tabular-nums;
+    }
+    .weather-fallback {
+      font-size: 12px;
+      color: var(--color-text-soft);
+      text-align: center;
+      padding: 8px 4px;
+    }
+
+    /* 이 시각 전국·국제뉴스 패널 stretch */
+    .live-news-panel {
+      flex: 1 1 auto;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+    }
+    .live-news-panel .panel-head {
+      padding: 12px 14px;
+      gap: 8px;
+    }
+    .live-news-tabs {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      padding: 8px 14px;
+      border-bottom: 1px solid #edf2f8;
+      background: var(--color-surface);
+      flex-shrink: 0;
+    }
+    .live-news-tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      height: 25px;
+      padding: 0 9px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--color-border);
+      background: var(--color-surface);
+      color: var(--color-text-muted);
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.14s ease;
+    }
+    .live-news-tab:hover {
+      border-color: var(--color-primary);
+      color: var(--color-primary);
+      background: var(--color-primary-soft);
+    }
+    .live-news-tab.active {
+      background: var(--color-primary);
+      border-color: var(--color-primary);
+      color: #ffffff;
+    }
+    .live-news-tab .tab-cnt {
+      font-size: 10.5px;
+      opacity: 0.85;
+      font-variant-numeric: tabular-nums;
+    }
+    #live-news-body {
+      flex: 1 1 auto;
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+    }
     .live-news-list {
       list-style: none;
       margin: 0;
       padding: 0;
-      max-height: 440px;
+      flex: 1 1 auto;
+      min-height: 460px;
+      max-height: none;
       overflow-y: auto;
       scrollbar-width: thin;
       scrollbar-color: #cbd5e1 transparent;
+    }
+    .live-news-badges {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      min-width: 0;
+    }
+    .live-news-sec {
+      display: inline-block;
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-size: 10.5px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .live-news-sec--domestic {
+      background: #eaf1fd;
+      color: #1e40af;
+    }
+    .live-news-sec--world {
+      background: #eef0ff;
+      color: #4338ca;
+    }
+    @media (max-width: 1060px) {
+      .side-column {
+        height: auto;
+      }
+      .live-news-list {
+        min-height: 0;
+        max-height: 420px;
+      }
     }
     .live-news-list::-webkit-scrollbar {
       width: 5px;
@@ -1903,49 +2090,76 @@
           </section>
         </div>
 
-        <aside class="panel press-panel live-news-panel" aria-label="이 시각 전국뉴스">
-          <div class="panel-head">
-            <h3 class="panel-title">
-              <span class="live-news-dot" aria-hidden="true"></span>
-              이 시각 전국뉴스
-            </h3>
-            <div class="live-news-meta">
-              <span id="live-news-updated">불러오는 중</span>
-              <button
-                id="live-news-scroll-toggle"
-                class="live-news-scroll-toggle is-on"
-                type="button"
-                aria-pressed="true"
-                title="자동 스크롤 켜기/끄기"
-              >자동</button>
-              <button
-                id="live-news-refresh"
-                class="live-news-refresh"
-                type="button"
-                title="새로고침"
-                aria-label="이 시각 전국뉴스 새로고침"
-              >
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M21 12a9 9 0 1 1-2.64-6.36" />
-                  <polyline points="21 3 21 9 15 9" />
-                </svg>
-              </button>
+        <div class="side-column">
+          <section class="panel weather-card" id="live-weather-card" aria-label="오늘의 날씨">
+            <div class="panel-head">
+              <h3 class="panel-title">오늘의 날씨</h3>
+              <label for="weather-city-select" class="sr-only">날씨 지역 선택</label>
+              <select id="weather-city-select" class="weather-select">
+                <option value="jinju" selected>진주</option>
+                <option value="sacheon">사천</option>
+                <option value="sancheong">산청</option>
+                <option value="hamyang">함양</option>
+                <option value="hadong">하동</option>
+                <option value="namhae">남해</option>
+                <option value="changwon">창원</option>
+              </select>
             </div>
-          </div>
+            <div class="weather-body" id="live-weather-body">
+              <div class="weather-fallback">날씨 정보를 불러오는 중…</div>
+            </div>
+          </section>
 
-          <div id="live-news-body">
-            <div class="live-news-skeleton-row"><div class="live-news-skel"></div><div class="live-news-skel live-news-skel--short"></div></div>
-            <div class="live-news-skeleton-row"><div class="live-news-skel"></div><div class="live-news-skel live-news-skel--short"></div></div>
-            <div class="live-news-skeleton-row"><div class="live-news-skel"></div><div class="live-news-skel live-news-skel--short"></div></div>
-            <div class="live-news-skeleton-row"><div class="live-news-skel"></div><div class="live-news-skel live-news-skel--short"></div></div>
-            <div class="live-news-skeleton-row"><div class="live-news-skel"></div><div class="live-news-skel live-news-skel--short"></div></div>
-          </div>
+          <aside class="panel press-panel live-news-panel" aria-label="이 시각 전국·국제뉴스">
+            <div class="panel-head">
+              <h3 class="panel-title">
+                <span class="live-news-dot" aria-hidden="true"></span>
+                이 시각 전국·국제뉴스
+              </h3>
+              <div class="live-news-meta">
+                <span id="live-news-updated">불러오는 중</span>
+                <button
+                  id="live-news-scroll-toggle"
+                  class="live-news-scroll-toggle is-on"
+                  type="button"
+                  aria-pressed="true"
+                  title="자동 스크롤 켜기/끄기"
+                >자동</button>
+                <button
+                  id="live-news-refresh"
+                  class="live-news-refresh"
+                  type="button"
+                  title="새로고침"
+                  aria-label="이 시각 전국·국제뉴스 새로고침"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 12a9 9 0 1 1-2.64-6.36" />
+                    <polyline points="21 3 21 9 15 9" />
+                  </svg>
+                </button>
+              </div>
+            </div>
 
-          <div class="live-news-foot">
-            <span>Google 뉴스 한국어 RSS</span>
-            <span>5분 캐시</span>
-          </div>
-        </aside>
+            <div class="live-news-tabs" id="live-news-tabs" role="group" aria-label="뉴스 구분 필터">
+              <button type="button" class="live-news-tab active" data-sec="all">전체 <span class="tab-cnt" id="cnt-sec-all">-</span></button>
+              <button type="button" class="live-news-tab" data-sec="국내">국내 <span class="tab-cnt" id="cnt-sec-domestic">-</span></button>
+              <button type="button" class="live-news-tab" data-sec="국제">국제 <span class="tab-cnt" id="cnt-sec-world">-</span></button>
+            </div>
+
+            <div id="live-news-body">
+              <div class="live-news-skeleton-row"><div class="live-news-skel"></div><div class="live-news-skel live-news-skel--short"></div></div>
+              <div class="live-news-skeleton-row"><div class="live-news-skel"></div><div class="live-news-skel live-news-skel--short"></div></div>
+              <div class="live-news-skeleton-row"><div class="live-news-skel"></div><div class="live-news-skel live-news-skel--short"></div></div>
+              <div class="live-news-skeleton-row"><div class="live-news-skel"></div><div class="live-news-skel live-news-skel--short"></div></div>
+              <div class="live-news-skeleton-row"><div class="live-news-skel"></div><div class="live-news-skel live-news-skel--short"></div></div>
+            </div>
+
+            <div class="live-news-foot">
+              <span>연합뉴스 · Google 뉴스 RSS</span>
+              <span>5분 캐시</span>
+            </div>
+          </aside>
+        </div>
       </div>
     </div>
 
@@ -3278,11 +3492,118 @@
 
   <script>
   (function () {
+    /* ===== 1. 오늘의 날씨 (Open-Meteo 무료 API · 키 불필요) ===== */
+    const WEATHER_CITIES = {
+      jinju: { name: "진주", lat: 35.1800, lon: 128.1076 },
+      sacheon: { name: "사천", lat: 35.0038, lon: 128.0642 },
+      sancheong: { name: "산청", lat: 35.4156, lon: 127.8735 },
+      hamyang: { name: "함양", lat: 35.5205, lon: 127.7252 },
+      hadong: { name: "하동", lat: 35.0672, lon: 127.7513 },
+      namhae: { name: "남해", lat: 34.8376, lon: 127.8924 },
+      changwon: { name: "창원", lat: 35.2280, lon: 128.6811 },
+    };
+
+    const weatherBodyEl = document.getElementById("live-weather-body");
+    const weatherSelectEl = document.getElementById("weather-city-select");
+
+    function describeWmo(code) {
+      if (code === 0) return { label: "맑음", icon: "sun" };
+      if (code === 1 || code === 2) return { label: "구름조금", icon: "partly" };
+      if (code === 3) return { label: "흐림", icon: "cloud" };
+      if (code === 45 || code === 48) return { label: "안개", icon: "cloud" };
+      if ((code >= 51 && code <= 67) || (code >= 80 && code <= 82)) return { label: "비", icon: "rain" };
+      if ((code >= 71 && code <= 77) || code === 85 || code === 86) return { label: "눈", icon: "snow" };
+      if (code >= 95) return { label: "천둥번개", icon: "storm" };
+      return { label: "구름많음", icon: "partly" };
+    }
+
+    function weatherSvg(kind) {
+      const attrs = 'width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"';
+      if (kind === "sun") {
+        return `<svg ${attrs}><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>`;
+      }
+      if (kind === "rain") {
+        return `<svg ${attrs}><path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"/><path d="M16 14v6M8 14v6M12 16v6"/></svg>`;
+      }
+      if (kind === "snow") {
+        return `<svg ${attrs}><path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"/><path d="M8 15h.01M8 19h.01M12 17h.01M12 21h.01M16 15h.01M16 19h.01"/></svg>`;
+      }
+      if (kind === "storm") {
+        return `<svg ${attrs}><path d="M6 16.326A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 .5 8.973"/><path d="m13 12-3 5h4l-3 5"/></svg>`;
+      }
+      if (kind === "cloud") {
+        return `<svg ${attrs}><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>`;
+      }
+      return `<svg ${attrs}><path d="M12 2v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="M20 12h2"/><path d="m19.07 4.93-1.41 1.41"/><path d="M15.947 12.65a4 4 0 0 0-5.925-4.128"/><path d="M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6Z"/></svg>`;
+    }
+
+    async function loadWeather(cityKey) {
+      if (!weatherBodyEl) return;
+      const city = WEATHER_CITIES[cityKey] || WEATHER_CITIES.jinju;
+      try {
+        const url =
+          "https://api.open-meteo.com/v1/forecast" +
+          `?latitude=${city.lat}&longitude=${city.lon}` +
+          "&current=temperature_2m,relative_humidity_2m,weather_code,wind_speed_10m" +
+          "&daily=temperature_2m_max,temperature_2m_min,precipitation_probability_max" +
+          "&wind_speed_unit=ms&timezone=Asia%2FSeoul&forecast_days=1";
+        const res = await fetch(url, { method: "GET" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const data = await res.json();
+        const cur = data && data.current;
+        const daily = data && data.daily;
+        if (!cur || !daily) throw new Error("Invalid weather payload");
+
+        const info = describeWmo(cur.weather_code);
+        const temp = Math.round(cur.temperature_2m);
+        const tMin = Math.round(daily.temperature_2m_min[0]);
+        const tMax = Math.round(daily.temperature_2m_max[0]);
+        const pop = Math.round(daily.precipitation_probability_max[0] || 0);
+        const wind = Number(cur.wind_speed_10m || 0).toFixed(1);
+        const hum = Math.round(cur.relative_humidity_2m || 0);
+
+        weatherBodyEl.innerHTML =
+          '<div class="weather-main">' +
+            '<div class="weather-left">' +
+              `<div class="weather-icon-wrap">${weatherSvg(info.icon)}</div>` +
+              '<div>' +
+                `<div class="weather-temp">${temp}°C</div>` +
+                `<div class="weather-cond">${info.label}</div>` +
+              '</div>' +
+            '</div>' +
+            '<div class="weather-minmax">' +
+              `<span class="low">${tMin}°</span> / <span class="high">${tMax}°</span>` +
+              '<div style="font-size:10.5px;color:var(--color-text-soft);font-weight:500;margin-top:2px;">최저 / 최고</div>' +
+            '</div>' +
+          '</div>' +
+          '<div class="weather-stats">' +
+            `<div><div class="weather-stat-label">강수확률</div><div class="weather-stat-val">${pop}%</div></div>` +
+            `<div><div class="weather-stat-label">풍속</div><div class="weather-stat-val">${wind} m/s</div></div>` +
+            `<div><div class="weather-stat-label">습도</div><div class="weather-stat-val">${hum}%</div></div>` +
+          '</div>';
+      } catch (err) {
+        weatherBodyEl.innerHTML =
+          '<div class="weather-fallback">날씨 정보를 잠시 불러오지 못했습니다.</div>';
+      }
+    }
+
+    if (weatherSelectEl) {
+      weatherSelectEl.addEventListener("change", function () {
+        loadWeather(weatherSelectEl.value);
+      });
+    }
+    loadWeather(weatherSelectEl ? weatherSelectEl.value : "jinju");
+    setInterval(function () {
+      if (!document.hidden) {
+        loadWeather(weatherSelectEl ? weatherSelectEl.value : "jinju");
+      }
+    }, 15 * 60 * 1000);
+
+    /* ===== 2. 이 시각 전국·국제뉴스 + 자동 스크롤 ===== */
     const HEADLINES_API = "https://newsboardviews.yeonani.workers.dev/api/headlines";
-    const DEFAULT_LIMIT = 10;
+    const DEFAULT_LIMIT = 30;
     const AUTO_REFRESH_MS = 5 * 60 * 1000;
 
-    // 자동 스크롤 설정
     const SCROLL_SPEED_PX_PER_SEC = 24;
     const BOTTOM_PAUSE_MS = 2000;
     const TOP_PAUSE_MS = 1500;
@@ -3292,6 +3613,10 @@
     const updatedEl = document.getElementById("live-news-updated");
     const refreshBtn = document.getElementById("live-news-refresh");
     const toggleBtn = document.getElementById("live-news-scroll-toggle");
+    const tabsEl = document.getElementById("live-news-tabs");
+    const cntAllEl = document.getElementById("cnt-sec-all");
+    const cntDomEl = document.getElementById("cnt-sec-domestic");
+    const cntWorldEl = document.getElementById("cnt-sec-world");
     if (!bodyEl || !updatedEl || !refreshBtn) return;
 
     const prefersReduced =
@@ -3299,6 +3624,8 @@
       window.matchMedia &&
       window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+    let allItems = [];
+    let selectedSec = "all";
     let autoScrollEnabled = !prefersReduced;
     let isHoverPaused = false;
     let isFocusPaused = false;
@@ -3358,7 +3685,6 @@
           phasePauseUntil = ts + TOP_PAUSE_MS;
         } else {
           const maxScroll = activeListEl.scrollHeight - activeListEl.clientHeight;
-          // 사용자가 직접 스크롤한 위치와 동기화
           if (Math.abs(activeListEl.scrollTop - scrollPos) > 2) {
             scrollPos = activeListEl.scrollTop;
           }
@@ -3394,21 +3720,11 @@
 
       if (!listEl) return;
 
-      listEl.addEventListener("mouseenter", function () {
-        isHoverPaused = true;
-      });
-      listEl.addEventListener("mouseleave", function () {
-        isHoverPaused = false;
-      });
-      listEl.addEventListener("focusin", function () {
-        isFocusPaused = true;
-      });
-      listEl.addEventListener("focusout", function () {
-        isFocusPaused = false;
-      });
-      listEl.addEventListener("touchstart", function () {
-        isTouchPaused = true;
-      }, { passive: true });
+      listEl.addEventListener("mouseenter", function () { isHoverPaused = true; });
+      listEl.addEventListener("mouseleave", function () { isHoverPaused = false; });
+      listEl.addEventListener("focusin", function () { isFocusPaused = true; });
+      listEl.addEventListener("focusout", function () { isFocusPaused = false; });
+      listEl.addEventListener("touchstart", function () { isTouchPaused = true; }, { passive: true });
       listEl.addEventListener("touchend", function () {
         isTouchPaused = false;
         manualPauseUntil = (typeof performance !== "undefined" ? performance.now() : 0) + MANUAL_PAUSE_MS;
@@ -3432,6 +3748,14 @@
           rafId = requestAnimationFrame(stepAutoScroll);
         }
       });
+    }
+
+    function updateSectionCounts() {
+      const domCount = allItems.filter((i) => (i.section || "국내") === "국내").length;
+      const worldCount = allItems.filter((i) => i.section === "국제").length;
+      if (cntAllEl) cntAllEl.textContent = String(allItems.length);
+      if (cntDomEl) cntDomEl.textContent = String(domCount);
+      if (cntWorldEl) cntWorldEl.textContent = String(worldCount);
     }
 
     function formatKstNow() {
@@ -3487,8 +3811,13 @@
       bodyEl.appendChild(box);
     }
 
-    function renderItems(items) {
-      if (!Array.isArray(items) || items.length === 0) {
+    function renderFilteredItems() {
+      const visible =
+        selectedSec === "all"
+          ? allItems
+          : allItems.filter((i) => (i.section || "국내") === selectedSec);
+
+      if (!Array.isArray(visible) || visible.length === 0) {
         renderState("표시할 최신 뉴스가 없습니다.", true);
         return;
       }
@@ -3497,7 +3826,8 @@
       ul.className = "live-news-list";
       ul.id = "live-news-list";
 
-      items.forEach(function (item) {
+      visible.forEach(function (item) {
+        const sec = item.section === "국제" ? "국제" : "국내";
         const li = document.createElement("li");
         li.className = "live-news-item";
 
@@ -3514,10 +3844,22 @@
         const sub = document.createElement("div");
         sub.className = "live-news-sub";
 
+        const badges = document.createElement("div");
+        badges.className = "live-news-badges";
+
+        const secEl = document.createElement("span");
+        secEl.className =
+          "live-news-sec " +
+          (sec === "국제" ? "live-news-sec--world" : "live-news-sec--domestic");
+        secEl.textContent = sec;
+        badges.appendChild(secEl);
+
         const press = document.createElement("span");
         press.className = "live-news-press";
         press.textContent = item.source || "언론사";
-        sub.appendChild(press);
+        badges.appendChild(press);
+
+        sub.appendChild(badges);
 
         const timeLabel = [item.relative, item.time].filter(Boolean).join(" · ");
         if (timeLabel) {
@@ -3538,10 +3880,22 @@
       attachAutoScroll(ul);
     }
 
+    if (tabsEl) {
+      tabsEl.addEventListener("click", function (e) {
+        const btn = e.target.closest("button[data-sec]");
+        if (!btn) return;
+        selectedSec = btn.dataset.sec || "all";
+        tabsEl.querySelectorAll("button[data-sec]").forEach(function (el) {
+          el.classList.toggle("active", el === btn);
+        });
+        renderFilteredItems();
+      });
+    }
+
     async function loadHeadlines(isManual) {
       refreshBtn.disabled = true;
       refreshBtn.classList.add("is-loading");
-      if (isManual) renderSkeleton(5);
+      if (isManual) renderSkeleton(6);
 
       try {
         const url = new URL(HEADLINES_API);
@@ -3557,12 +3911,14 @@
         const data = await res.json();
         if (!data || !data.ok) throw new Error((data && data.error) || "응답 오류");
 
-        renderItems(data.items);
+        allItems = Array.isArray(data.items) ? data.items : [];
+        updateSectionCounts();
+        renderFilteredItems();
         const stamp = data.updatedAtKst || formatKstNow();
         updatedEl.textContent = stamp ? stamp + " 기준" : "방금 갱신";
       } catch (err) {
         updatedEl.textContent = "연결 지연";
-        renderState("이 시각 전국뉴스를 잠시 불러오지 못했습니다.", true);
+        renderState("이 시각 전국·국제뉴스를 잠시 불러오지 못했습니다.", true);
       } finally {
         refreshBtn.disabled = false;
         refreshBtn.classList.remove("is-loading");
