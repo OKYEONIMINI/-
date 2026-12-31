@@ -1651,24 +1651,29 @@
     .live-news-tabs {
       display: flex;
       align-items: center;
-      gap: 5px;
-      padding: 8px 14px;
+      gap: 4px;
+      padding: 7px 10px;
       border-bottom: 1px solid #edf2f8;
       background: var(--color-surface);
       flex-shrink: 0;
+      flex-wrap: nowrap;
     }
     .live-news-tab {
+      flex: 1 1 auto;
       display: inline-flex;
       align-items: center;
-      gap: 4px;
+      justify-content: center;
+      gap: 3px;
       height: 25px;
-      padding: 0 9px;
+      padding: 0 6px;
       border-radius: var(--radius-pill);
       border: 1px solid var(--color-border);
       background: var(--color-surface);
       color: var(--color-text-muted);
-      font-size: 11.5px;
+      font-size: 10.5px;
       font-weight: 700;
+      letter-spacing: -0.02em;
+      white-space: nowrap;
       cursor: pointer;
       transition: all 0.14s ease;
     }
@@ -1730,6 +1735,10 @@
     .live-news-sec--city {
       background: #e7f6f1;
       color: #0f766e;
+    }
+    .live-news-sec--gn {
+      background: #fef6e7;
+      color: #b45309;
     }
     @media (max-width: 1060px) {
       .side-column {
@@ -2151,7 +2160,8 @@
             </div>
 
             <div class="live-news-tabs" id="live-news-tabs" role="group" aria-label="뉴스 구분 필터">
-              <button type="button" class="live-news-tab active" data-scope="six">6개시군 <span class="tab-cnt" id="cnt-scope-six">-</span></button>
+              <button type="button" class="live-news-tab active" data-scope="six">6개시군뉴스 <span class="tab-cnt" id="cnt-scope-six">-</span></button>
+              <button type="button" class="live-news-tab" data-scope="gyeongnam">경남뉴스 <span class="tab-cnt" id="cnt-scope-gyeongnam">-</span></button>
               <button type="button" class="live-news-tab" data-scope="national">전국뉴스 <span class="tab-cnt" id="cnt-scope-national">-</span></button>
             </div>
 
@@ -2164,7 +2174,7 @@
             </div>
 
             <div class="live-news-foot">
-              <span>연합뉴스 · 뉴시스 · MBC · Google 뉴스 RSS</span>
+              <span>6개시군·경남: 본문 연동 · 전국: 연합·뉴시스·MBC</span>
               <span>5분 캐시</span>
             </div>
           </aside>
@@ -3186,6 +3196,57 @@
         });
       }
 
+      function buildLocalSideItems(regionKey, limit) {
+        const all = [];
+        Object.keys(state.snapshotsByDate || {}).forEach((d) => {
+          const snap = state.snapshotsByDate[d];
+          if (snap && Array.isArray(snap.articles)) {
+            snap.articles.forEach((a) => all.push(a));
+          }
+        });
+        all.sort((a, b) => String(b.published || "").localeCompare(String(a.published || "")));
+        const seen = new Set();
+        const out = [];
+        const maxItems = limit || 30;
+        for (let i = 0; i < all.length; i += 1) {
+          const a = all[i];
+          if (!a || !a.url || !a.title) continue;
+          if (!matchesRegion(a, regionKey)) continue;
+          if (seen.has(a.url)) continue;
+          seen.add(a.url);
+          const regs = Array.isArray(a.regions) ? a.regions : [];
+          let city = "";
+          if (regionKey === "SIX") {
+            city = regs.find((r) => SIX_REGIONS.has(r)) || (a.jinju ? "진주시" : "6개시군");
+          } else {
+            city = regs.find((r) => GYEONGNAM_SET.has(r)) || (a.jinju ? "진주시" : "경남");
+          }
+          const pub = String(a.published || "");
+          const mmdd = pub.length >= 10 ? pub.slice(5, 10).replace("-", ".") : "";
+          const hhmm = formatTimeHM(pub);
+          out.push({
+            title: a.title,
+            source: a.source || "지역지",
+            section: regionKey === "SIX" ? "6개시군" : "경남",
+            city,
+            link: a.url,
+            pubDate: pub,
+            time: [mmdd, hhmm === "-" ? "" : hhmm].filter(Boolean).join(" "),
+            relative: "",
+          });
+          if (out.length >= maxItems) break;
+        }
+        return out;
+      }
+
+      window.gnGetLocalNewsSnapshot = function () {
+        return {
+          six: buildLocalSideItems("SIX", 30),
+          gyeongnam: buildLocalSideItems("GYEONGNAM", 30),
+          updatedAtKst: state.updatedAt ? formatTimeHM(state.updatedAt) : "",
+        };
+      };
+
       function renderAll() {
         renderTabs();
         renderDateBar();
@@ -3195,6 +3256,9 @@
         renderSidePressPanel();
         renderDirectory();
         renderAnalysis();
+        if (typeof window.gnOnLocalNewsUpdated === "function") {
+          window.gnOnLocalNewsUpdated();
+        }
       }
 
       function switchTab(tabName) {
@@ -3655,6 +3719,7 @@
     const toggleBtn = document.getElementById("live-news-scroll-toggle");
     const tabsEl = document.getElementById("live-news-tabs");
     const cntSixEl = document.getElementById("cnt-scope-six");
+    const cntGyeongnamEl = document.getElementById("cnt-scope-gyeongnam");
     const cntNationalEl = document.getElementById("cnt-scope-national");
     if (!bodyEl || !updatedEl || !refreshBtn) return;
 
@@ -3664,7 +3729,7 @@
       window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
     let activeScope = "six"; // 기본값: 6개시군 (최신순)
-    const scopeCache = { six: null, national: null };
+    const scopeCache = { six: null, gyeongnam: null, national: null };
 
     let autoScrollEnabled = !prefersReduced;
     let isHoverPaused = false;
@@ -3794,6 +3859,9 @@
       if (cntSixEl && scopeCache.six) {
         cntSixEl.textContent = String(scopeCache.six.items.length);
       }
+      if (cntGyeongnamEl && scopeCache.gyeongnam) {
+        cntGyeongnamEl.textContent = String(scopeCache.gyeongnam.items.length);
+      }
       if (cntNationalEl && scopeCache.national) {
         cntNationalEl.textContent = String(scopeCache.national.items.length);
       }
@@ -3888,6 +3956,12 @@
           cityEl.className = "live-news-sec live-news-sec--city";
           cityEl.textContent = cityLabel;
           badges.appendChild(cityEl);
+        } else if (scope === "gyeongnam") {
+          const gnLabel = item.city || "경남";
+          const gnEl = document.createElement("span");
+          gnEl.className = "live-news-sec live-news-sec--gn";
+          gnEl.textContent = gnLabel;
+          badges.appendChild(gnEl);
         } else {
           const sec = item.section === "국제" ? "국제" : "국내";
           const secEl = document.createElement("span");
@@ -3925,9 +3999,38 @@
       attachAutoScroll(ul);
     }
 
-    async function fetchScopeData(scope, forceRefresh) {
+    function syncLocalScopesFromBoard() {
+      if (typeof window.gnGetLocalNewsSnapshot !== "function") {
+        return false;
+      }
+      const snap = window.gnGetLocalNewsSnapshot();
+      const stamp = snap.updatedAtKst || formatKstNow();
+      scopeCache.six = {
+        items: Array.isArray(snap.six) ? snap.six : [],
+        updatedAtKst: stamp,
+        fetchedAt: Date.now(),
+      };
+      scopeCache.gyeongnam = {
+        items: Array.isArray(snap.gyeongnam) ? snap.gyeongnam : [],
+        updatedAtKst: stamp,
+        fetchedAt: Date.now(),
+      };
+      updateScopeCounts();
+      return true;
+    }
+
+    window.gnOnLocalNewsUpdated = function () {
+      if (!syncLocalScopesFromBoard()) return;
+      if (activeScope === "six" || activeScope === "gyeongnam") {
+        const entry = scopeCache[activeScope];
+        renderItems(entry.items, activeScope);
+        updatedEl.textContent = entry.updatedAtKst ? entry.updatedAtKst + " 본문" : "본문 연동";
+      }
+    };
+
+    async function fetchNationalData(forceRefresh) {
       const url = new URL(HEADLINES_API);
-      url.searchParams.set("scope", scope);
+      url.searchParams.set("scope", "national");
       url.searchParams.set("limit", String(DEFAULT_LIMIT));
       if (forceRefresh) url.searchParams.set("refresh", "1");
 
@@ -3945,43 +4048,51 @@
         updatedAtKst: data.updatedAtKst || formatKstNow(),
         fetchedAt: Date.now(),
       };
-      scopeCache[scope] = entry;
+      scopeCache.national = entry;
       updateScopeCounts();
       return entry;
     }
 
     async function loadScope(scope, isManual) {
-      const cached = scopeCache[scope];
-      const isFresh = cached && Date.now() - cached.fetchedAt < AUTO_REFRESH_MS;
+      if (scope === "six" || scope === "gyeongnam") {
+        syncLocalScopesFromBoard();
+        const entry = scopeCache[scope];
+        if (entry && entry.items.length > 0) {
+          renderItems(entry.items, scope);
+          updatedEl.textContent = entry.updatedAtKst ? entry.updatedAtKst + " 본문" : "본문 연동";
+        } else {
+          renderState("표시할 기사가 없습니다.", false);
+          updatedEl.textContent = "0건";
+        }
+        return;
+      }
 
+      const cached = scopeCache.national;
+      const isFresh = cached && Date.now() - cached.fetchedAt < AUTO_REFRESH_MS;
       if (!isManual && isFresh) {
-        renderItems(cached.items, scope);
+        renderItems(cached.items, "national");
         updatedEl.textContent = cached.updatedAtKst ? cached.updatedAtKst + " 기준" : "방금 갱신";
         return;
       }
 
-      if (scope === activeScope) {
-        refreshBtn.disabled = true;
-        refreshBtn.classList.add("is-loading");
-        if (isManual || !cached) renderSkeleton(6);
-      }
+      refreshBtn.disabled = true;
+      refreshBtn.classList.add("is-loading");
+      if (isManual || !cached) renderSkeleton(6);
 
       try {
-        const entry = await fetchScopeData(scope, isManual);
-        if (scope === activeScope) {
-          renderItems(entry.items, scope);
+        const entry = await fetchNationalData(isManual);
+        if (activeScope === "national") {
+          renderItems(entry.items, "national");
           updatedEl.textContent = entry.updatedAtKst ? entry.updatedAtKst + " 기준" : "방금 갱신";
         }
       } catch (err) {
-        if (scope === activeScope) {
+        if (activeScope === "national") {
           updatedEl.textContent = "연결 지연";
-          renderState("이 시간 주요뉴스를 잠시 불러오지 못했습니다.", true);
+          renderState("전국뉴스를 잠시 불러오지 못했습니다.", true);
         }
       } finally {
-        if (scope === activeScope) {
-          refreshBtn.disabled = false;
-          refreshBtn.classList.remove("is-loading");
-        }
+        refreshBtn.disabled = false;
+        refreshBtn.classList.remove("is-loading");
       }
     }
 
@@ -3989,7 +4100,7 @@
       tabsEl.addEventListener("click", function (e) {
         const btn = e.target.closest("button[data-scope]");
         if (!btn) return;
-        const nextScope = btn.dataset.scope === "national" ? "national" : "six";
+        const nextScope = ["six", "gyeongnam", "national"].includes(btn.dataset.scope) ? btn.dataset.scope : "six";
         activeScope = nextScope;
         tabsEl.querySelectorAll("button[data-scope]").forEach(function (el) {
           el.classList.toggle("active", el === btn);
@@ -3999,17 +4110,24 @@
     }
 
     refreshBtn.addEventListener("click", function () {
-      loadScope(activeScope, true);
+      if (activeScope === "six" || activeScope === "gyeongnam") {
+        loadScope(activeScope, true);
+      } else {
+        loadScope("national", true);
+      }
     });
 
-    // 기본값 6개시군 즉시 로드 + 전국뉴스 백그라운드 프리패치
-    loadScope("six", false).then(function () {
-      fetchScopeData("national", false).catch(function () {});
-    });
+    // 1) 기본값 6개시군뉴스·경남뉴스 즉시 본문 연동 렌더
+    loadScope("six", false);
+    // 2) 전국뉴스 백그라운드 프리패치 (기존 동작 Worker 그대로 사용)
+    fetchNationalData(false).catch(function () {});
 
     setInterval(function () {
       if (!document.hidden) {
-        loadScope(activeScope, false);
+        fetchNationalData(false).catch(function () {});
+        if (activeScope === "national") {
+          loadScope("national", false);
+        }
       }
     }, AUTO_REFRESH_MS);
   })();
