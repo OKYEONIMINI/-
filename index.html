@@ -1540,6 +1540,46 @@
       list-style: none;
       margin: 0;
       padding: 0;
+      max-height: 440px;
+      overflow-y: auto;
+      scrollbar-width: thin;
+      scrollbar-color: #cbd5e1 transparent;
+    }
+    .live-news-list::-webkit-scrollbar {
+      width: 5px;
+    }
+    .live-news-list::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .live-news-list::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 999px;
+    }
+    .live-news-scroll-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: 24px;
+      padding: 0 7px;
+      border: 1px solid var(--color-border);
+      border-radius: 6px;
+      background: var(--color-surface);
+      color: var(--color-text-muted);
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+    }
+    .live-news-scroll-toggle:hover {
+      background: var(--color-primary-soft);
+      border-color: var(--color-border-strong);
+      color: var(--color-primary);
+    }
+    .live-news-scroll-toggle.is-on {
+      background: var(--color-primary-soft);
+      border-color: #b7cef4;
+      color: var(--color-primary);
     }
     .live-news-item {
       border-bottom: 1px solid #edf2f8;
@@ -1871,6 +1911,13 @@
             </h3>
             <div class="live-news-meta">
               <span id="live-news-updated">불러오는 중</span>
+              <button
+                id="live-news-scroll-toggle"
+                class="live-news-scroll-toggle is-on"
+                type="button"
+                aria-pressed="true"
+                title="자동 스크롤 켜기/끄기"
+              >자동</button>
               <button
                 id="live-news-refresh"
                 class="live-news-refresh"
@@ -3235,10 +3282,157 @@
     const DEFAULT_LIMIT = 10;
     const AUTO_REFRESH_MS = 5 * 60 * 1000;
 
+    // 자동 스크롤 설정
+    const SCROLL_SPEED_PX_PER_SEC = 24;
+    const BOTTOM_PAUSE_MS = 2000;
+    const TOP_PAUSE_MS = 1500;
+    const MANUAL_PAUSE_MS = 2500;
+
     const bodyEl = document.getElementById("live-news-body");
     const updatedEl = document.getElementById("live-news-updated");
     const refreshBtn = document.getElementById("live-news-refresh");
+    const toggleBtn = document.getElementById("live-news-scroll-toggle");
     if (!bodyEl || !updatedEl || !refreshBtn) return;
+
+    const prefersReduced =
+      typeof window !== "undefined" &&
+      window.matchMedia &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    let autoScrollEnabled = !prefersReduced;
+    let isHoverPaused = false;
+    let isFocusPaused = false;
+    let isTouchPaused = false;
+    let manualPauseUntil = 0;
+    let phasePauseUntil = 0;
+    let waitingToResetTop = false;
+    let scrollPos = 0;
+    let lastFrameTs = 0;
+    let rafId = null;
+    let activeListEl = null;
+
+    function syncToggleUi() {
+      if (!toggleBtn) return;
+      toggleBtn.classList.toggle("is-on", autoScrollEnabled);
+      toggleBtn.setAttribute("aria-pressed", autoScrollEnabled ? "true" : "false");
+      toggleBtn.textContent = autoScrollEnabled ? "자동" : "정지";
+      toggleBtn.title = autoScrollEnabled
+        ? "자동 스크롤 끄기 (마우스를 올리면 일시정지됩니다)"
+        : "자동 스크롤 켜기";
+    }
+
+    function stopAutoScroll() {
+      if (rafId !== null && typeof cancelAnimationFrame === "function") {
+        cancelAnimationFrame(rafId);
+      }
+      rafId = null;
+      lastFrameTs = 0;
+    }
+
+    function stepAutoScroll(ts) {
+      if (!activeListEl || !bodyEl.contains(activeListEl)) {
+        stopAutoScroll();
+        return;
+      }
+
+      if (!lastFrameTs) lastFrameTs = ts;
+      const dt = Math.min((ts - lastFrameTs) / 1000, 0.1);
+      lastFrameTs = ts;
+
+      const canScroll = activeListEl.scrollHeight > activeListEl.clientHeight + 2;
+      const isPaused =
+        !autoScrollEnabled ||
+        !canScroll ||
+        document.hidden ||
+        isHoverPaused ||
+        isFocusPaused ||
+        isTouchPaused ||
+        ts < manualPauseUntil ||
+        ts < phasePauseUntil;
+
+      if (!isPaused) {
+        if (waitingToResetTop) {
+          waitingToResetTop = false;
+          scrollPos = 0;
+          activeListEl.scrollTop = 0;
+          phasePauseUntil = ts + TOP_PAUSE_MS;
+        } else {
+          const maxScroll = activeListEl.scrollHeight - activeListEl.clientHeight;
+          // 사용자가 직접 스크롤한 위치와 동기화
+          if (Math.abs(activeListEl.scrollTop - scrollPos) > 2) {
+            scrollPos = activeListEl.scrollTop;
+          }
+          scrollPos += SCROLL_SPEED_PX_PER_SEC * dt;
+          if (scrollPos >= maxScroll) {
+            scrollPos = maxScroll;
+            activeListEl.scrollTop = maxScroll;
+            waitingToResetTop = true;
+            phasePauseUntil = ts + BOTTOM_PAUSE_MS;
+          } else {
+            activeListEl.scrollTop = scrollPos;
+          }
+        }
+      } else if (activeListEl) {
+        scrollPos = activeListEl.scrollTop;
+      }
+
+      if (typeof requestAnimationFrame === "function") {
+        rafId = requestAnimationFrame(stepAutoScroll);
+      }
+    }
+
+    function attachAutoScroll(listEl) {
+      stopAutoScroll();
+      activeListEl = listEl;
+      isHoverPaused = false;
+      isFocusPaused = false;
+      isTouchPaused = false;
+      waitingToResetTop = false;
+      scrollPos = 0;
+      manualPauseUntil = 0;
+      phasePauseUntil = (typeof performance !== "undefined" ? performance.now() : 0) + TOP_PAUSE_MS;
+
+      if (!listEl) return;
+
+      listEl.addEventListener("mouseenter", function () {
+        isHoverPaused = true;
+      });
+      listEl.addEventListener("mouseleave", function () {
+        isHoverPaused = false;
+      });
+      listEl.addEventListener("focusin", function () {
+        isFocusPaused = true;
+      });
+      listEl.addEventListener("focusout", function () {
+        isFocusPaused = false;
+      });
+      listEl.addEventListener("touchstart", function () {
+        isTouchPaused = true;
+      }, { passive: true });
+      listEl.addEventListener("touchend", function () {
+        isTouchPaused = false;
+        manualPauseUntil = (typeof performance !== "undefined" ? performance.now() : 0) + MANUAL_PAUSE_MS;
+      }, { passive: true });
+      listEl.addEventListener("wheel", function () {
+        manualPauseUntil = (typeof performance !== "undefined" ? performance.now() : 0) + MANUAL_PAUSE_MS;
+      }, { passive: true });
+
+      if (typeof requestAnimationFrame === "function") {
+        rafId = requestAnimationFrame(stepAutoScroll);
+      }
+    }
+
+    if (toggleBtn) {
+      syncToggleUi();
+      toggleBtn.addEventListener("click", function () {
+        autoScrollEnabled = !autoScrollEnabled;
+        syncToggleUi();
+        if (autoScrollEnabled && activeListEl && rafId === null && typeof requestAnimationFrame === "function") {
+          lastFrameTs = 0;
+          rafId = requestAnimationFrame(stepAutoScroll);
+        }
+      });
+    }
 
     function formatKstNow() {
       try {
@@ -3254,6 +3448,8 @@
     }
 
     function renderSkeleton(count) {
+      stopAutoScroll();
+      activeListEl = null;
       const rows = [];
       for (let i = 0; i < count; i += 1) {
         rows.push(
@@ -3267,6 +3463,8 @@
     }
 
     function renderState(message, showRetry) {
+      stopAutoScroll();
+      activeListEl = null;
       bodyEl.textContent = "";
       const box = document.createElement("div");
       box.className = "live-news-state";
@@ -3337,6 +3535,7 @@
 
       bodyEl.textContent = "";
       bodyEl.appendChild(ul);
+      attachAutoScroll(ul);
     }
 
     async function loadHeadlines(isManual) {
