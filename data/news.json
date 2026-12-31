@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T13:46:54+09:00",
+  "updatedAt": "2026-12-31T15:52:55+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
     "2026-12-31",
@@ -73,71 +73,71 @@
       "url": "https://www.todayscs.com/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 114건 병합 (중복 제거 후 50건)",
-      "checked": "2026-12-31T13:46:54+09:00",
-      "lastSuccess": "2026-12-31T13:46:54+09:00",
+      "checked": "2026-12-31T15:52:55+09:00",
+      "lastSuccess": "2026-12-31T15:52:55+09:00",
       "completeDate": null
     },
     {
       "name": "경남일보",
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 389건 병합 (중복 제거 후 231건)",
-      "checked": "2026-12-31T13:46:54+09:00",
-      "lastSuccess": "2026-12-31T13:46:54+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 392건 병합 (중복 제거 후 232건)",
+      "checked": "2026-12-31T15:52:55+09:00",
+      "lastSuccess": "2026-12-31T15:52:55+09:00",
       "completeDate": null
     },
     {
       "name": "경남신문",
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 278건)",
-      "checked": "2026-12-31T13:46:54+09:00",
-      "lastSuccess": "2026-12-31T13:46:54+09:00",
+      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 277건)",
+      "checked": "2026-12-31T15:52:55+09:00",
+      "lastSuccess": "2026-12-31T15:52:55+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민신문",
       "url": "http://www.gndomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 280건)",
-      "checked": "2026-12-31T13:46:54+09:00",
-      "lastSuccess": "2026-12-31T13:46:54+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 279건)",
+      "checked": "2026-12-31T15:52:55+09:00",
+      "lastSuccess": "2026-12-31T15:52:55+09:00",
       "completeDate": null
     },
     {
       "name": "뉴스경남",
       "url": "https://www.newsgn.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 215건)",
-      "checked": "2026-12-31T13:46:54+09:00",
-      "lastSuccess": "2026-12-31T13:46:54+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 218건)",
+      "checked": "2026-12-31T15:52:55+09:00",
+      "lastSuccess": "2026-12-31T15:52:55+09:00",
       "completeDate": null
     },
     {
       "name": "경남미디어",
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 308건 병합 (중복 제거 후 78건)",
-      "checked": "2026-12-31T13:46:54+09:00",
-      "lastSuccess": "2026-12-31T13:46:54+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 296건 병합 (중복 제거 후 74건)",
+      "checked": "2026-12-31T15:52:55+09:00",
+      "lastSuccess": "2026-12-31T15:52:55+09:00",
       "completeDate": null
     },
     {
       "name": "경남매일",
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 229건)",
-      "checked": "2026-12-31T13:46:54+09:00",
-      "lastSuccess": "2026-12-31T13:46:54+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 230건)",
+      "checked": "2026-12-31T15:52:55+09:00",
+      "lastSuccess": "2026-12-31T15:52:55+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민일보",
       "url": "https://www.idomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 367건 병합 (중복 제거 후 256건)",
-      "checked": "2026-12-31T13:46:54+09:00",
-      "lastSuccess": "2026-12-31T13:46:54+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 367건 병합 (중복 제거 후 255건)",
+      "checked": "2026-12-31T15:52:55+09:00",
+      "lastSuccess": "2026-12-31T15:52:55+09:00",
       "completeDate": null
     },
     {
@@ -145,48 +145,140 @@
       "url": "https://www.iscs.co.kr/",
       "status": "partial",
       "detail": "원문 18건 + 구글뉴스 보강 30건 병합 (중복 제거 후 30건)",
-      "checked": "2026-12-31T13:46:54+09:00",
-      "lastSuccess": "2026-12-31T13:46:54+09:00",
+      "checked": "2026-12-31T15:52:55+09:00",
+      "lastSuccess": "2026-12-31T15:52:55+09:00",
       "completeDate": null
     },
     {
       "name": "MBC경남",
       "url": "https://mbcgn.kr/",
       "status": "partial",
-      "detail": "구글뉴스 보강 183건 병합 (중복 제거 후 17건)",
-      "checked": "2026-12-31T13:46:54+09:00",
-      "lastSuccess": "2026-12-31T13:46:54+09:00",
+      "detail": "구글뉴스 보강 180건 병합 (중복 제거 후 17건)",
+      "checked": "2026-12-31T15:52:55+09:00",
+      "lastSuccess": "2026-12-31T15:52:55+09:00",
       "completeDate": null
     },
     {
       "name": "KBS창원",
       "url": "https://news.kbs.co.kr/",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 298건)",
-      "checked": "2026-12-31T13:46:54+09:00",
-      "lastSuccess": "2026-12-31T13:46:54+09:00",
+      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 299건)",
+      "checked": "2026-12-31T15:52:55+09:00",
+      "lastSuccess": "2026-12-31T15:52:55+09:00",
       "completeDate": null
     },
     {
       "name": "KNN",
       "url": "https://news.knn.co.kr/",
       "status": "partial",
-      "detail": "원문 24건 + 구글뉴스 보강 235건 병합 (중복 제거 후 144건)",
-      "checked": "2026-12-31T13:46:54+09:00",
-      "lastSuccess": "2026-12-31T13:46:54+09:00",
+      "detail": "원문 24건 + 구글뉴스 보강 243건 병합 (중복 제거 후 147건)",
+      "checked": "2026-12-31T15:52:55+09:00",
+      "lastSuccess": "2026-12-31T15:52:55+09:00",
       "completeDate": null
     },
     {
       "name": "LG헬로비전 경남",
       "url": "https://news.lghellovision.net/",
       "status": "partial",
-      "detail": "원문 31건 + 구글뉴스 보강 307건 병합 (중복 제거 후 167건)",
-      "checked": "2026-12-31T13:46:54+09:00",
-      "lastSuccess": "2026-12-31T13:46:54+09:00",
+      "detail": "원문 31건 + 구글뉴스 보강 308건 병합 (중복 제거 후 164건)",
+      "checked": "2026-12-31T15:52:55+09:00",
+      "lastSuccess": "2026-12-31T15:52:55+09:00",
       "completeDate": null
     }
   ],
   "articles": [
+    {
+      "id": "5c9023e344ac13aba9b5",
+      "source": "경남일보",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KanBrajVCTjJyZ3Zndi1adzdGemM4T0Y3ZVJpcWpsWENsRXZMNk9OSG5PQmxXcENuT0ZwaUtRWFoyUnpOQ28wX0pxZFpHTFdiR3dDWDRRWUloeUxJVEtRdGlGOEtmR2JHdDZ3?oc=5",
+      "title": "경남교육청, 학교 공간재구조화사업 관리 방식 개선으로 효율성 높인다",
+      "published": "2026-12-31T15:44:46+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "5c833ef7339b0e4912c0",
+      "source": "경남일보",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByeW1NaFhzS1NYVkNZRTVfelFyRlZtempLeVAyNnk2aW5Jbk8yX3V5RXZ2ZEFiMkR0aE50V2NQd1Y3bjBqOGVDUjZhWW8zVHF0SzcxLThUd0YwX21JZ0d6TWdsaDRQZ0lSVDBB?oc=5",
+      "title": "경남교육청, 학교급식 대체 인력 채용 지원 강화",
+      "published": "2026-12-31T15:43:37+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "ade404291d5159feffae",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UbFVVYXRudEdFSFpWYVNjTlFCVGlZamFYWEpuMEVCNk9iaEEtYXlhbjQ5dFpWVEVwanJfR1I1ZzRua1UxMVJkbWRLQTBXQ25PQXlyNVZNS2Rfdw?oc=5",
+      "title": "공공기관 온다는데도 경남이 화난 이유",
+      "published": "2026-12-31T15:35:04+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "bbfcf295ac3cf474d761",
+      "source": "경남미디어",
+      "url": "https://www.mediagn.co.kr/news/articleView.html?idxno=32019",
+      "title": "진주~삼천포 철도 개설하고, 사천공항 현대화 한다",
+      "published": "2026-12-31T15:32:55+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "사천시"
+      ]
+    },
+    {
+      "id": "5a01784e29a714158858",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2023504",
+      "title": "거창·산청·함양 학살 유족들 “75년 기다렸다…배·보상법 처리하라”",
+      "published": "2026-12-31T14:59:19+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "산청군",
+        "함양군",
+        "거창군"
+      ]
+    },
+    {
+      "id": "07cdf5ca2c6138ff20f1",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2023503",
+      "title": "거제시니어클럽, 노인 일자리 수익금 500만 원 기부",
+      "published": "2026-12-31T13:40:08+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "거제시"
+      ]
+    },
+    {
+      "id": "5959f9ca4993fddb9a91",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2023501",
+      "title": "남해군, 행정 성과로 특별교부세 1억 3000만 원 확보",
+      "published": "2026-12-31T13:38:47+09:00",
+      "category": "정치",
+      "jinju": false,
+      "regions": [
+        "남해군"
+      ]
+    },
+    {
+      "id": "c1946851b7d0f159ed9d",
+      "source": "경남도민일보",
+      "url": "https://www.idomin.com/news/articleView.html?idxno=2023502",
+      "title": "남해군 ‘정원섬추진단’ 신설…류경완 군정 첫 조직개편",
+      "published": "2026-12-31T13:35:56+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "남해군"
+      ]
+    },
     {
       "id": "b631bb72acdacc65fa07",
       "source": "경남도민일보",
@@ -336,6 +428,26 @@
       ]
     },
     {
+      "id": "391d7e014bd186b25c14",
+      "source": "KNN",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FMTdMYmhESV9yR2lZVnJYaWJLWnU1U21NUU8ycmVTWkQ2d1ZIV2UtWDU5T1UwbjJmUEswU3A0UEItUHM3TzFRZE9Sc0piU2ZYam5kSG9vUQ?oc=5",
+      "title": "(디지털)기획5- 부니콘이 간다 (짐캐리/슬래시비슬래시) - 부산경남대표방송 KNN 뉴스",
+      "published": "2026-12-31T11:07:00+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "ff798c01b28c1e8be0f9",
+      "source": "KNN",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE12M21uV19UaHFSUExRQkZIR0FPYVhoMWlKZzdva2VvVmQ1U3Zialh0Q0hwTkdfampXV21aSkV6VzhiX0RWaUV0SmpxRTFTMFVNNm50Ujd2MA?oc=5",
+      "title": "(디지털)기획4- 부니콘이 간다 (라이브엑스/아이쿠카) - 부산경남대표방송 KNN 뉴스",
+      "published": "2026-12-31T11:06:00+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "7c3ddca5dfa743d5265e",
       "source": "경남미디어",
       "url": "https://www.mediagn.co.kr/news/articleView.html?idxno=32017",
@@ -346,9 +458,9 @@
       "regions": []
     },
     {
-      "id": "05c3ebfb3bb989084af9",
+      "id": "41fbe42ab31eb9b9bcf9",
       "source": "경남일보",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5oSGVGTGVPcmwweEJqcjRhSjR3cG9KVXZqNTk4eTM2SlhxVm4tM2xYN2hZc2laWlBOeVVqREVXN0ZzUGNUR0FJdnR2dmY5MjRISzc0TEd2RDhMTEc0TXlwNXhHR05UQUVJejc0?oc=5",
+      "url": "https://www.gnnews.co.kr/news/articleView.html?idxno=652652",
       "title": "경상국립대, 조희대 대법원장 탄핵 규탄 결의안 채택",
       "published": "2026-12-31T10:40:41+09:00",
       "category": "미분류",
@@ -374,6 +486,16 @@
       "title": "[톡투 경남 시즌2] 3화 경남도의회 이경재 의원 - news.knn.co.kr",
       "published": "2026-12-31T10:25:00+09:00",
       "category": "정치",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "9de255a8d3efc3350718",
+      "source": "KNN",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5GalFKcGQxdDM2YVFaSDRKeWJsYy1qUGRvY2dwLUgzNllRYkJ6azlWdllkM3d6bE1lbF95Yy16UWNfOVdJS2lpaEsxOXlOeDNIRm9ScA?oc=5",
+      "title": "NC, 박건우와 4년 동안 60억원 비FA 계약 - 부산경남대표방송 KNN 뉴스",
+      "published": "2026-12-31T10:25:00+09:00",
+      "category": "미분류",
       "jinju": false,
       "regions": []
     },
@@ -593,6 +715,16 @@
       "source": "KNN",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGRHIzckdBSXdfTEVjU19uNEdFdkdxLWgyMmVrNVM0R0l5ek4wZ1k4b0JXMG90Y002S1RuXzdrZGExcVBKUEROWFdfRzRTelA0NWJuUw?oc=5",
       "title": "'대법원장 탄핵 논의' 시국 토론회 열려 - 부산경남대표방송 KNN 뉴스",
+      "published": "2026-12-31T08:25:00+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "1f375f09e27486c20a47",
+      "source": "KNN",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5IS0sxb3JTeTRibloxRTVjdGNPemRwNmpoaDY4Mlh4LU1VMmRlWWN0QkJDYndyRk1JOW9QcE5CdlVYSDRHRHU4Wkk3UFBGUFB4REZ6eg?oc=5",
+      "title": "부산 강서구 예산안 부결, 준예산 체제 우려 - 부산경남대표방송 KNN 뉴스",
       "published": "2026-12-31T08:25:00+09:00",
       "category": "미분류",
       "jinju": false,
@@ -4216,6 +4348,18 @@
       "regions": []
     },
     {
+      "id": "12a5fe239b0dc996c447",
+      "source": "KNN",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3bFk4VFlNYlhiVVRUdTZnNFJtd3RNX254VzRhbHhWQ0plYUtuSEJTTHRUTWVKZTZMQzhSdFF2dFpHTU5IVkJPWUFoRW8zT0ZVZ0NIRw?oc=5",
+      "title": "창원 방산*원자력 호황에도 협력업체 고충 - news.knn.co.kr",
+      "published": "2026-12-30T17:44:00+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "창원시"
+      ]
+    },
+    {
       "id": "9921e5286c576028448b",
       "source": "KNN",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6TjVQbWlEVXoyTEN6VUdNaG1nYzE5NUZhWnFMalNpd216dWZSclpGSGl1Yk1XX21YX2tnbXQ3MWd3Q0JUMHViTmxsM0JzVXo4SEVrQQ?oc=5",
@@ -4226,6 +4370,16 @@
       "regions": [
         "진주시"
       ]
+    },
+    {
+      "id": "08e03ff5297d7f6163a4",
+      "source": "KNN",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sd2J3dkdjTXFQTUNMUUR2YkRESEUtcW1FM1ZCUEU5T0Nxc1hmd0FiczNvbzNEUkpNeWlUdlZQQkx2ME9EYUR0WGFVQmdCa3NfM202Ng?oc=5",
+      "title": "'초등생 제자 폭행' 태권도 관장 추가학대 확인 - 부산경남대표방송 KNN 뉴스",
+      "published": "2026-12-30T17:43:00+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
     },
     {
       "id": "7290daf2b65bfd4121a9",
@@ -19769,6 +19923,16 @@
       "regions": []
     },
     {
+      "id": "2ad88a364699120915c6",
+      "source": "뉴스경남",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBxSXZGNnZVTnhjVDBsUWdTLW5EbVFWS0VZRE1Sck5RVjRDRkZUV3ludFF5bVc5VTVYOWVDMERzREJ0WUxTbkdtLTk5NnpPd0twVjY0WXBrVmFNbUpIT2ZacTlPX0FBcFlzWTZpc0RkZ2pUdw?oc=5",
+      "title": "삼성중공업, 美해군과 함정정비협약 체결",
+      "published": "2026-12-28T17:00:00+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
       "id": "9ba1208a406cb137719d",
       "source": "경남도민일보",
       "url": "https://www.idomin.com/news/articleView.html?idxno=2023282",
@@ -31529,6 +31693,16 @@
       "regions": [
         "거창군"
       ]
+    },
+    {
+      "id": "4586ac0f9c145cbbe400",
+      "source": "LG헬로비전 경남",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCcFcxZlpyYS1mU0FLS2ZvOTBVdTEzZy0xcHBRZUViUHlqRXF4TzQwdUpPSjZvS1J0UFNNZkQzVkFqMlkzR05iQ0tLb3JfNHZUWHg1cTM0SVEyQm4xSl9sb0ZZUmhTS21ld084NjNiM3pLZ9IBdkFVX3lxTE9zWktUWERkT0YyZmUzcWR5dHZ6aE9yOFVDdjE0R1dpUnh0anRXYWpubU1qM0NmaFlPQl8zZFpTV2ljMFU2b0FRNWJYVzJZYUxFQmlQQjBKUFQwRnRwWlROTzVCbEFrQzlPV3Y0VlAxQ195Qi0zbnc?oc=5",
+      "title": "부산 화이트 크리스마스?…부울경 비 또는 눈 - LG헬로비전",
+      "published": "2026-12-24T16:54:36+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
     },
     {
       "id": "7bbe4ddfeaf22663d785",
