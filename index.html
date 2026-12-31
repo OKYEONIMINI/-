@@ -560,14 +560,15 @@
       display: grid;
       grid-template-columns: minmax(0, 1fr) 300px;
       gap: var(--space-4);
-      align-items: stretch;
+      align-items: start;
     }
     .side-column {
       display: flex;
       flex-direction: column;
       gap: var(--space-4);
       min-width: 0;
-      height: 100%;
+      min-height: 0;
+      overflow: hidden;
     }
 
     .feed-column {
@@ -1636,14 +1637,16 @@
 
     /* 이 시각 전국·국제뉴스 패널 stretch */
     .live-news-panel {
-      flex: 1 1 auto;
+      flex: 1 1 0;
       display: flex;
       flex-direction: column;
       min-height: 0;
+      overflow: hidden;
     }
     .live-news-panel .panel-head {
       padding: 12px 14px;
       gap: 8px;
+      flex-shrink: 0;
     }
     .live-news-tabs {
       display: flex;
@@ -1685,21 +1688,22 @@
       font-variant-numeric: tabular-nums;
     }
     #live-news-body {
-      flex: 1 1 auto;
+      flex: 1 1 0;
       display: flex;
       flex-direction: column;
       min-height: 0;
+      overflow: hidden;
     }
     .live-news-list {
       list-style: none;
       margin: 0;
       padding: 0;
-      flex: 1 1 auto;
-      min-height: 460px;
+      flex: 1 1 0;
+      min-height: 0;
       max-height: none;
       overflow-y: auto;
-      scrollbar-width: thin;
-      scrollbar-color: #cbd5e1 transparent;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
     }
     .live-news-badges {
       display: inline-flex;
@@ -1725,7 +1729,8 @@
     }
     @media (max-width: 1060px) {
       .side-column {
-        height: auto;
+        height: auto !important;
+        overflow: visible;
       }
       .live-news-list {
         min-height: 0;
@@ -1733,14 +1738,9 @@
       }
     }
     .live-news-list::-webkit-scrollbar {
-      width: 5px;
-    }
-    .live-news-list::-webkit-scrollbar-track {
-      background: transparent;
-    }
-    .live-news-list::-webkit-scrollbar-thumb {
-      background: #cbd5e1;
-      border-radius: 999px;
+      display: none;
+      width: 0;
+      height: 0;
     }
     .live-news-scroll-toggle {
       display: inline-flex;
@@ -1868,6 +1868,7 @@
       cursor: pointer;
     }
     .live-news-foot {
+      flex-shrink: 0;
       padding: 8px 16px;
       border-top: 1px solid #edf2f8;
       background: var(--color-surface-subtle);
@@ -3599,6 +3600,37 @@
       }
     }, 15 * 60 * 1000);
 
+    /* ===== 우측 컬럼 높이를 좌측 본문(.feed-column) 하단과 픽셀 단위 일치 ===== */
+    const feedColumnEl = document.querySelector
+      ? document.querySelector("#view-dashboard .feed-column")
+      : null;
+    const sideColumnEl = document.querySelector
+      ? document.querySelector("#view-dashboard .side-column")
+      : null;
+
+    function syncRightColumnHeight() {
+      if (!feedColumnEl || !sideColumnEl) return;
+      if (window.innerWidth <= 1060) {
+        sideColumnEl.style.height = "";
+        return;
+      }
+      const leftHeight = Math.round(feedColumnEl.getBoundingClientRect().height);
+      if (leftHeight > 0) {
+        sideColumnEl.style.height = Math.max(leftHeight, 520) + "px";
+      }
+    }
+
+    if (feedColumnEl && sideColumnEl) {
+      syncRightColumnHeight();
+      window.addEventListener("resize", syncRightColumnHeight);
+      if (typeof ResizeObserver === "function") {
+        const ro = new ResizeObserver(function () {
+          syncRightColumnHeight();
+        });
+        ro.observe(feedColumnEl);
+      }
+    }
+
     /* ===== 2. 이 시각 전국·국제뉴스 + 자동 스크롤 ===== */
     const HEADLINES_API = "https://newsboardviews.yeonani.workers.dev/api/headlines";
     const DEFAULT_LIMIT = 30;
@@ -3877,6 +3909,7 @@
 
       bodyEl.textContent = "";
       bodyEl.appendChild(ul);
+      syncRightColumnHeight();
       attachAutoScroll(ul);
     }
 
