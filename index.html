@@ -1322,6 +1322,14 @@
       display: none !important;
     }
 
+    .admin-only {
+      display: none !important;
+    }
+
+    body.gn-admin-mode .admin-only {
+      display: inline-flex !important;
+    }
+
     .sr-only {
       position: absolute;
       width: 1px;
@@ -1365,12 +1373,28 @@
         padding: 0 12px;
       }
       .rail-row {
+        display: flex;
         flex-direction: column;
+        width: 100%;
         gap: 6px;
       }
       .rail-label {
         width: auto;
         padding-top: 0;
+      }
+      #press-pills,
+      #broadcast-pills {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        overflow-x: visible !important;
+        height: auto !important;
+        width: 100%;
+        gap: 6px;
+      }
+      #broadcast-pills .pill {
+        flex: 0 0 auto;
+        visibility: visible;
+        opacity: 1;
       }
       .col-press, .col-cat {
         width: auto;
@@ -1385,11 +1409,23 @@
       }
     }
     @media (max-width: 768px) {
+  .rail-row:has(#broadcast-pills) {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
   #press-pills,
   #broadcast-pills {
-    flex-wrap: wrap;
-    overflow-x: visible;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    overflow-x: visible !important;
+    height: auto !important;
     gap: 6px;
+  }
+  #broadcast-pills .pill {
+    flex: 0 0 auto;
+    visibility: visible;
+    opacity: 1;
   }
 
   .hero-art {
@@ -1996,10 +2032,11 @@
       </div>
       <div class="date-actions">
         <span class="date-hint" id="last-checked-text">기준 시각: 2026.12.17 10:02 KST</span>
-        <button type="button" class="btn" id="import-json-btn" title="다른 날짜의 /api/news JSON 파일 불러오기">
+        <button type="button" class="btn admin-only" id="import-json-btn" title="다른 날짜의 /api/news JSON 파일 불러오기">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" x2="12" y1="3" y2="15"/></svg>
           JSON 불러오기
         </button>
+        <button type="button" class="btn admin-only" id="admin-hide-btn" title="관리자 버튼 숨기기" style="font-size:12px;padding:0 9px;color:var(--color-text-muted);">숨기기</button>
         <input type="file" id="json-file-input" accept="application/json,.json" multiple class="hidden" />
         <button type="button" class="btn btn-primary" id="refresh-btn">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg>
@@ -2010,7 +2047,7 @@
 
     <div class="snapshot-banner" id="snapshot-banner" role="status">
       <span id="snapshot-banner-text">
-        <strong>독립 스냅샷 모드:</strong> 2026.12.17 (10:02 KST) 공개 API 데이터를 내장했습니다. 이전 날짜 기사는 원본 서버(<code>/api/news</code>) 응답 또는 <strong>JSON 불러오기</strong>로 확인할 수 있습니다.
+        <strong>독립 스냅샷 모드:</strong> 2026.12.17 (10:02 KST) 공개 API 데이터를 내장했습니다. 최신 기사는 자동으로 갱신됩니다.
       </span>
     </div>
 
@@ -2079,16 +2116,16 @@
                 기사 목록
                 <span class="badge badge-default" id="feed-count-badge">5건</span>
               </h3>
-              <span class="date-hint" id="active-filter-summary">전체 신문사 · 전체 지역 · 전체 분야</span>
+              <span class="date-hint" id="active-filter-summary">전체 미디어 · 전체 지역 · 전체 분야</span>
             </div>
 
             <div class="feed-toolbar">
               <div class="search-box">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-                <label for="search-input" class="sr-only">기사 제목 검색</label>
-                <input type="search" id="search-input" class="search-input" placeholder="기사 제목·신문사·지역 검색" />
+                <label for="search-input" class="sr-only">기사 제목·본문 검색</label>
+                <input type="search" id="search-input" class="search-input" placeholder="기사 제목·본문 검색" />
               </div>
-              <label for="press-select" class="sr-only">신문사 선택</label>
+              <label for="press-select" class="sr-only">미디어 선택</label>
               <select id="press-select" class="filter-select"></select>
               <label for="category-select" class="sr-only">분야 선택</label>
               <select id="category-select" class="filter-select"></select>
@@ -2099,7 +2136,7 @@
                 <thead>
                   <tr>
                     <th class="col-time">시각</th>
-                    <th class="col-press">신문사</th>
+                    <th class="col-press">미디어</th>
                     <th class="col-cat">분야</th>
                     <th>기사 제목</th>
                   </tr>
@@ -2264,7 +2301,7 @@
         </div>
         <div class="guide-section">
           <h4>독립 실행 스냅샷 안내</h4>
-          <p>이 파일은 원본 서버의 <code>/api/news</code> 공개 API에서 확보한 <strong>2026.12.17 (10:02 KST)</strong> 스냅샷을 내장하고 있습니다. 외부 서버 연결 없이 바로 열리며, 다른 날짜의 <code>/api/news</code> JSON 파일을 다운로드한 경우 상단의 <strong>JSON 불러오기</strong> 버튼으로 추가 조회할 수 있습니다.</p>
+          <p>이 파일은 원본 서버의 <code>/api/news</code> 공개 API에서 확보한 스냅샷을 내장하고 있으며, 배포 환경에서는 <code>data/news.json</code>을 자동으로 불러와 최신 기사를 표시합니다.</p>
         </div>
       </div>
       <div class="modal-foot">
@@ -2828,6 +2865,36 @@
         return snap && Array.isArray(snap.sources) ? snap.sources : INITIAL_SNAPSHOT.sources;
       }
 
+      const GUARANTEED_BROADCASTERS = [
+        { name: "서경방송", url: "https://www.iscs.co.kr", detail: "서경방송 지역뉴스" },
+        { name: "MBC경남", url: "https://www.mbcgn.kr", detail: "MBC경남 지역뉴스" },
+        { name: "KBS창원", url: "https://news.kbs.co.kr/news/pc/local/localMain.do?areaCd=40", detail: "KBS창원 지역뉴스" },
+        { name: "KNN", url: "https://news.knn.co.kr", detail: "KNN 부산·경남 뉴스" },
+        { name: "LG헬로비전 경남", url: "https://news.lghellovision.net", detail: "LG헬로비전 경남 지역뉴스" }
+      ];
+      const BROADCAST_NAMES_SET = new Set(GUARANTEED_BROADCASTERS.map((b) => b.name));
+
+      function getAllMediaSources() {
+        const raw = getActiveSources();
+        const byName = new Map();
+        const ordered = [];
+        (Array.isArray(raw) ? raw : []).forEach((s) => {
+          const cleanName = (s && s.name ? String(s.name) : "").trim();
+          if (!cleanName || byName.has(cleanName)) return;
+          const item = Object.assign({}, s, { name: cleanName });
+          byName.set(cleanName, item);
+          ordered.push(item);
+        });
+        GUARANTEED_BROADCASTERS.forEach((b) => {
+          if (!byName.has(b.name)) {
+            const item = Object.assign({}, b);
+            byName.set(b.name, item);
+            ordered.push(item);
+          }
+        });
+        return ordered;
+      }
+
       function getActiveArticles() {
         if (state.selectedDate === "ALL") {
           const all = [];
@@ -2869,9 +2936,11 @@
           if (q) {
             const haystack = [
               a.title || "",
-              a.source || "",
-              a.category || "",
-              ...(Array.isArray(a.regions) ? a.regions : [])
+              a.body || "",
+              a.content || "",
+              a.summary || "",
+              a.description || "",
+              a.snippet || ""
             ].join(" ").toLowerCase();
             if (!haystack.includes(q)) return false;
           }
@@ -2919,11 +2988,11 @@
           const dateDot = state.selectedDate.replace(/-/g, ".");
           lastCheckedEl.textContent = `${dateDot} 확인 기사 ${cnt}건`;
           headerChip.innerHTML = `<span class="status-dot" aria-hidden="true"></span><span>${escapeHtml(dateDot)} · ${cnt}건</span>`;
-          bannerText.innerHTML = `<strong>${escapeHtml(formatDateWithDay(state.selectedDate))}:</strong> 실제 로드된 기사 <strong>${cnt}건</strong>을 표시 중입니다. (<strong>전체 날짜</strong>를 선택하거나 <strong>JSON 불러오기</strong>로 다른 날짜를 통합 검색할 수 있습니다.)`;
+          bannerText.innerHTML = `<strong>${escapeHtml(formatDateWithDay(state.selectedDate))}:</strong> 실제 로드된 기사 <strong>${cnt}건</strong>을 표시 중입니다. (<strong>전체 날짜</strong>를 선택하면 누적된 전체 기사를 통합 검색할 수 있습니다.)`;
         } else {
           lastCheckedEl.textContent = "선택일 기사 없음 (0건)";
           headerChip.innerHTML = `<span class="status-dot" style="background:#f59e0b;box-shadow:0 0 0 3px rgba(245,158,11,0.28)" aria-hidden="true"></span><span>0건 · ${escapeHtml(state.selectedDate.replace(/-/g, "."))}</span>`;
-          bannerText.innerHTML = `<strong>${escapeHtml(formatDateWithDay(state.selectedDate))}:</strong> 저장된 기사가 없습니다. <strong>JSON 불러오기</strong>로 해당 날짜 JSON을 추가할 수 있습니다.`;
+          bannerText.innerHTML = `<strong>${escapeHtml(formatDateWithDay(state.selectedDate))}:</strong> 저장된 기사가 없습니다.`;
         }
 
         document.getElementById("dir-date-label").textContent = state.selectedDate === "ALL"
@@ -2933,7 +3002,7 @@
 
       function renderMetrics() {
         const articles = getActiveArticles();
-        const sources = getActiveSources();
+        const sources = getAllMediaSources();
         const total = articles.length;
         const jinjuCount = articles.filter((a) => a.jinju === true).length;
         const jinjuRate = total > 0 ? ((jinjuCount / total) * 100).toFixed(1) : "0.0";
@@ -2956,34 +3025,43 @@
         const articlesForRegion = state.selectedSource === "ALL" ? articles : articles.filter((a) => a.source === state.selectedSource);
 
         const pressCounts = {};
-        sources.forEach((s) => { pressCounts[s.name] = 0; });
+        sources.forEach((s) => {
+          const cleanName = (s && s.name ? String(s.name) : "").trim();
+          if (cleanName) pressCounts[cleanName] = 0;
+        });
         articlesForPress.forEach((a) => {
-          pressCounts[a.source] = (pressCounts[a.source] || 0) + 1;
+          const cleanSource = (a && a.source ? String(a.source) : "").trim();
+          if (cleanSource) pressCounts[cleanSource] = (pressCounts[cleanSource] || 0) + 1;
         });
 
-            const BROADCAST_NAMES = new Set(["서경방송", "MBC경남", "KBS창원", "KNN", "LG헬로비전 경남"]);
-    const makePill = (s) => {
-      const c = pressCounts[s.name] || 0;
-      const active = state.selectedSource === s.name ? " active" : "";
-      const hasItems = c > 0 ? " has-items" : "";
-      return `<button type="button" class="pill${active}${hasItems}" data-press="${escapeHtml(s.name)}">${escapeHtml(s.name)} <span class="pill-count">${c}</span></button>`;
-    };
+        const BROADCAST_LIST = ["서경방송", "MBC경남", "KBS창원", "KNN", "LG헬로비전 경남"];
+        const BROADCAST_NAMES = new Set(BROADCAST_LIST);
+        const makePill = (name) => {
+          const cleanName = String(name || "").trim();
+          const c = pressCounts[cleanName] || 0;
+          const active = state.selectedSource === cleanName ? " active" : "";
+          const hasItems = c > 0 ? " has-items" : "";
+          return `<button type="button" class="pill${active}${hasItems}" data-press="${escapeHtml(cleanName)}">${escapeHtml(cleanName)} <span class="pill-count">${c}</span></button>`;
+        };
 
-    const pressPillsEl = document.getElementById("press-pills");
-    let pressHtml = `<button type="button" class="pill${state.selectedSource === "ALL" ? " active" : ""}" data-press="ALL">전체 <span class="pill-count">${articlesForPress.length}</span></button>`;
-    sources.filter((s) => !BROADCAST_NAMES.has(s.name)).forEach((s) => {
-      pressHtml += makePill(s);
-    });
-    pressPillsEl.innerHTML = pressHtml;
+        const pressPillsEl = document.getElementById("press-pills");
+        let pressHtml = `<button type="button" class="pill${state.selectedSource === "ALL" ? " active" : ""}" data-press="ALL">전체 <span class="pill-count">${articlesForPress.length}</span></button>`;
+        sources
+          .map((s) => (s && s.name ? String(s.name) : "").trim())
+          .filter((name) => name && !BROADCAST_NAMES.has(name))
+          .forEach((name) => {
+            pressHtml += makePill(name);
+          });
+        pressPillsEl.innerHTML = pressHtml;
 
-    const broadcastPillsEl = document.getElementById("broadcast-pills");
-    if (broadcastPillsEl) {
-      let bcHtml = "";
-      sources.filter((s) => BROADCAST_NAMES.has(s.name)).forEach((s) => {
-        bcHtml += makePill(s);
-      });
-      broadcastPillsEl.innerHTML = bcHtml;
-    }
+        const broadcastPillsEl = document.getElementById("broadcast-pills");
+        if (broadcastPillsEl) {
+          let bcHtml = "";
+          BROADCAST_LIST.forEach((name) => {
+            bcHtml += makePill(name);
+          });
+          broadcastPillsEl.innerHTML = bcHtml;
+        }
 
 
         const regionCounts = {};
@@ -3015,10 +3093,20 @@
         regionPillsEl.innerHTML = regionHtml;
 
 
-        // Populate dropdowns
+        // Populate dropdowns (all 13 media outlets: newspapers + 5 broadcasters)
+        const allMediaSources = getAllMediaSources();
+        const newspaperOpts = allMediaSources
+          .filter((s) => !BROADCAST_NAMES_SET.has(s.name))
+          .map((s) => `<option value="${escapeHtml(s.name)}"${state.selectedSource === s.name ? " selected" : ""}>${escapeHtml(s.name)}</option>`)
+          .join("");
+        const broadcasterOpts = allMediaSources
+          .filter((s) => BROADCAST_NAMES_SET.has(s.name))
+          .map((s) => `<option value="${escapeHtml(s.name)}"${state.selectedSource === s.name ? " selected" : ""}>${escapeHtml(s.name)}</option>`)
+          .join("");
         const pressSelect = document.getElementById("press-select");
-        pressSelect.innerHTML = `<option value="ALL">전체 신문사</option>` +
-          sources.map((s) => `<option value="${escapeHtml(s.name)}"${state.selectedSource === s.name ? " selected" : ""}>${escapeHtml(s.name)}</option>`).join("");
+        pressSelect.innerHTML = `<option value="ALL">전체 미디어</option>` +
+          (newspaperOpts ? `<optgroup label="신문사">${newspaperOpts}</optgroup>` : "") +
+          (broadcasterOpts ? `<optgroup label="방송사">${broadcasterOpts}</optgroup>` : "");
 
         const catSelect = document.getElementById("category-select");
         catSelect.innerHTML = `<option value="ALL">전체 분야</option>` +
@@ -3034,7 +3122,7 @@
 
         document.getElementById("feed-count-badge").textContent = `${filtered.length}건`;
         const summaryParts = [
-          state.selectedSource === "ALL" ? "전체 신문사" : state.selectedSource,
+          state.selectedSource === "ALL" ? "전체 미디어" : state.selectedSource,
                     ({ ALL: "전체 지역", GYEONGNAM: "경남지역", SIX: "6개시군", OTHER: "기타" }[state.selectedRegion] || state.selectedRegion),
 
           state.selectedCategory === "ALL" ? "전체 분야" : state.selectedCategory
@@ -3140,12 +3228,12 @@
 
       function renderDirectory() {
         const articles = getActiveArticles();
-        const sources = getActiveSources();
+        const sources = getAllMediaSources();
         const hasSnapshot = Boolean(getActiveSnapshot());
         const grid = document.getElementById("directory-grid");
 
         grid.innerHTML = sources.map((s) => {
-          const count = articles.filter((a) => a.source === s.name).length;
+          const count = articles.filter((a) => String(a.source || "").trim() === s.name).length;
           const isRss = (s.detail || "").includes("RSS");
           const methodBadge = isRss ? "RSS 50건" : "공개 기사 목록 12건";
           return `
@@ -3187,7 +3275,7 @@
 
       function renderAnalysis() {
         const articles = getActiveArticles();
-        const sources = getActiveSources();
+        const sources = getAllMediaSources();
         const total = articles.length;
 
         const barEl = document.getElementById("category-bars");
@@ -3217,16 +3305,16 @@
         const matrixEl = document.getElementById("matrix-table");
         const activeCats = CATEGORIES.filter((c) => articles.some((a) => a.category === c));
         const cols = activeCats.length > 0 ? activeCats : ["사회", "지역"];
-        let thead = `<thead><tr><th>신문사</th>`;
+        let thead = `<thead><tr><th>미디어</th>`;
         cols.forEach((c) => { thead += `<th>${escapeHtml(c)}</th>`; });
         thead += `<th>합계</th></tr></thead>`;
 
         let tbody = `<tbody>`;
         sources.forEach((s) => {
-          const rowTotal = articles.filter((a) => a.source === s.name).length;
+          const rowTotal = articles.filter((a) => String(a.source || "").trim() === s.name).length;
           tbody += `<tr><td>${escapeHtml(s.name)}</td>`;
           cols.forEach((c) => {
-            const cnt = articles.filter((a) => a.source === s.name && a.category === c).length;
+            const cnt = articles.filter((a) => String(a.source || "").trim() === s.name && a.category === c).length;
             tbody += `<td><button type="button" class="matrix-cell-btn${cnt > 0 ? " nonzero" : ""}" data-matrix-source="${escapeHtml(s.name)}" data-matrix-cat="${escapeHtml(c)}"${cnt === 0 ? " disabled" : ""}>${cnt}</button></td>`;
           });
           tbody += `<td style="font-weight:800;color:var(--navy);">${rowTotal}</td></tr>`;
@@ -3441,6 +3529,71 @@
 
       document.getElementById("refresh-btn").addEventListener("click", () => {
         loadExternalNewsJson(true);
+      });
+
+      // Admin-only JSON import visibility (no hardcoded password/PIN)
+      const ADMIN_STORAGE_KEY = "gn_admin_mode";
+      function setAdminMode(enabled, notify) {
+        try {
+          if (enabled) localStorage.setItem(ADMIN_STORAGE_KEY, "1");
+          else localStorage.removeItem(ADMIN_STORAGE_KEY);
+        } catch (err) {}
+        if (document.body && document.body.classList) {
+          document.body.classList.toggle("gn-admin-mode", Boolean(enabled));
+        }
+        if (notify && typeof showToast === "function") {
+          showToast(enabled ? "관리자 모드가 활성화되었습니다. (JSON 불러오기 표시)" : "관리자 모드가 해제되었습니다.");
+        }
+      }
+      function initAdminMode() {
+        let enabled = false;
+        try {
+          const params = new URLSearchParams(window.location.search || "");
+          const flag = params.get("admin");
+          if (flag === "1") {
+            enabled = true;
+            localStorage.setItem(ADMIN_STORAGE_KEY, "1");
+          } else if (flag === "0") {
+            enabled = false;
+            localStorage.removeItem(ADMIN_STORAGE_KEY);
+          } else {
+            enabled = localStorage.getItem(ADMIN_STORAGE_KEY) === "1";
+          }
+        } catch (err) {}
+        setAdminMode(enabled, false);
+      }
+      initAdminMode();
+
+      const adminHideBtn = document.getElementById("admin-hide-btn");
+      if (adminHideBtn) {
+        adminHideBtn.addEventListener("click", () => setAdminMode(false, true));
+      }
+
+      // Subtle 5-click unlock on footer
+      const footerEl = document.querySelector(".footer-inner");
+      if (footerEl) {
+        let footerClicks = 0;
+        let footerTimer = null;
+        footerEl.addEventListener("click", () => {
+          footerClicks += 1;
+          clearTimeout(footerTimer);
+          if (footerClicks >= 5) {
+            footerClicks = 0;
+            const next = !document.body.classList.contains("gn-admin-mode");
+            setAdminMode(next, true);
+          } else {
+            footerTimer = setTimeout(() => { footerClicks = 0; }, 2500);
+          }
+        });
+      }
+
+      // Keyboard shortcut Ctrl+Shift+L toggle
+      document.addEventListener("keydown", (e) => {
+        if (e.ctrlKey && e.shiftKey && String(e.key || "").toUpperCase() === "L") {
+          e.preventDefault();
+          const next = !document.body.classList.contains("gn-admin-mode");
+          setAdminMode(next, true);
+        }
       });
 
       document.getElementById("import-json-btn").addEventListener("click", () => {
