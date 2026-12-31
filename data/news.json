@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:44:42+09:00",
+  "updatedAt": "2027-01-01T01:40:05+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
     "2026-12-31",
@@ -72,27 +72,27 @@
       "name": "투데이서경",
       "url": "https://www.todayscs.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 174건 병합 (중복 제거 후 74건)",
-      "checked": "2026-12-31T23:44:42+09:00",
-      "lastSuccess": "2026-12-31T23:44:42+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 122건 병합 (중복 제거 후 74건)",
+      "checked": "2027-01-01T01:40:05+09:00",
+      "lastSuccess": "2027-01-01T01:40:05+09:00",
       "completeDate": null
     },
     {
       "name": "경남일보",
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 392건 병합 (중복 제거 후 225건)",
-      "checked": "2026-12-31T23:44:42+09:00",
-      "lastSuccess": "2026-12-31T23:44:42+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 396건 병합 (중복 제거 후 228건)",
+      "checked": "2027-01-01T01:40:05+09:00",
+      "lastSuccess": "2027-01-01T01:40:05+09:00",
       "completeDate": null
     },
     {
       "name": "경남신문",
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 276건)",
-      "checked": "2026-12-31T23:44:42+09:00",
-      "lastSuccess": "2026-12-31T23:44:42+09:00",
+      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 274건)",
+      "checked": "2027-01-01T01:40:05+09:00",
+      "lastSuccess": "2027-01-01T01:40:05+09:00",
       "completeDate": null
     },
     {
@@ -100,8 +100,8 @@
       "url": "http://www.gndomin.com/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 283건)",
-      "checked": "2026-12-31T23:44:42+09:00",
-      "lastSuccess": "2026-12-31T23:44:42+09:00",
+      "checked": "2027-01-01T01:40:05+09:00",
+      "lastSuccess": "2027-01-01T01:40:05+09:00",
       "completeDate": null
     },
     {
@@ -109,8 +109,8 @@
       "url": "https://www.newsgn.com/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 217건)",
-      "checked": "2026-12-31T23:44:42+09:00",
-      "lastSuccess": "2026-12-31T23:44:42+09:00",
+      "checked": "2027-01-01T01:40:05+09:00",
+      "lastSuccess": "2027-01-01T01:40:05+09:00",
       "completeDate": null
     },
     {
@@ -118,26 +118,26 @@
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 284건 병합 (중복 제거 후 71건)",
-      "checked": "2026-12-31T23:44:42+09:00",
-      "lastSuccess": "2026-12-31T23:44:42+09:00",
+      "checked": "2027-01-01T01:40:05+09:00",
+      "lastSuccess": "2027-01-01T01:40:05+09:00",
       "completeDate": null
     },
     {
       "name": "경남매일",
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 300건 병합 (중복 제거 후 217건)",
-      "checked": "2026-12-31T23:44:42+09:00",
-      "lastSuccess": "2026-12-31T23:44:42+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 225건)",
+      "checked": "2027-01-01T01:40:05+09:00",
+      "lastSuccess": "2027-01-01T01:40:05+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민일보",
       "url": "https://www.idomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 200건 병합 (중복 제거 후 202건)",
-      "checked": "2026-12-31T23:44:42+09:00",
-      "lastSuccess": "2026-12-31T23:44:42+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 364건 병합 (중복 제거 후 255건)",
+      "checked": "2027-01-01T01:40:05+09:00",
+      "lastSuccess": "2027-01-01T01:40:05+09:00",
       "completeDate": null
     },
     {
@@ -145,44 +145,44 @@
       "url": "https://www.iscs.co.kr/",
       "status": "partial",
       "detail": "원문 21건 + 구글뉴스 보강 28건 병합 (중복 제거 후 32건)",
-      "checked": "2026-12-31T23:44:42+09:00",
-      "lastSuccess": "2026-12-31T23:44:42+09:00",
+      "checked": "2027-01-01T01:40:05+09:00",
+      "lastSuccess": "2027-01-01T01:40:05+09:00",
       "completeDate": null
     },
     {
       "name": "MBC경남",
       "url": "https://mbcgn.kr/",
       "status": "partial",
-      "detail": "구글뉴스 보강 157건 병합 (중복 제거 후 15건)",
-      "checked": "2026-12-31T23:44:42+09:00",
-      "lastSuccess": "2026-12-31T23:44:42+09:00",
+      "detail": "구글뉴스 보강 147건 병합 (중복 제거 후 15건)",
+      "checked": "2027-01-01T01:40:05+09:00",
+      "lastSuccess": "2027-01-01T01:40:05+09:00",
       "completeDate": null
     },
     {
       "name": "KBS창원",
       "url": "https://news.kbs.co.kr/",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 308건)",
-      "checked": "2026-12-31T23:44:42+09:00",
-      "lastSuccess": "2026-12-31T23:44:42+09:00",
+      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 303건)",
+      "checked": "2027-01-01T01:40:05+09:00",
+      "lastSuccess": "2027-01-01T01:40:05+09:00",
       "completeDate": null
     },
     {
       "name": "KNN",
       "url": "https://news.knn.co.kr/",
       "status": "partial",
-      "detail": "원문 21건 + 구글뉴스 보강 281건 병합 (중복 제거 후 153건)",
-      "checked": "2026-12-31T23:44:42+09:00",
-      "lastSuccess": "2026-12-31T23:44:42+09:00",
+      "detail": "원문 21건 + 구글뉴스 보강 289건 병합 (중복 제거 후 159건)",
+      "checked": "2027-01-01T01:40:05+09:00",
+      "lastSuccess": "2027-01-01T01:40:05+09:00",
       "completeDate": null
     },
     {
       "name": "LG헬로비전 경남",
       "url": "https://news.lghellovision.net/",
       "status": "partial",
-      "detail": "원문 31건 + 구글뉴스 보강 307건 병합 (중복 제거 후 138건)",
-      "checked": "2026-12-31T23:44:42+09:00",
-      "lastSuccess": "2026-12-31T23:44:42+09:00",
+      "detail": "원문 31건 + 구글뉴스 보강 307건 병합 (중복 제거 후 139건)",
+      "checked": "2027-01-01T01:40:05+09:00",
+      "lastSuccess": "2027-01-01T01:40:05+09:00",
       "completeDate": null
     }
   ],
@@ -260,6 +260,18 @@
       ]
     },
     {
+      "id": "d7b7caf5af5891fc4085",
+      "source": "KBS창원",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UUnRSeldhdGJJdERSODY1NEVtNFgwcGVvd3dWa3lFdXNoTUMtaTVjN3RORGFwMDVORlB6eGtzZlNRRnd2dElWNVdBWGx6LVh1dkFNZEVKTVhoZWlBangwRms5bDVrUQ?oc=5",
+      "title": "정부 ‘진주 이전 공공기관 5곳’ 지정 고시 - KBS 뉴스",
+      "published": "2026-12-31T20:09:00+09:00",
+      "category": "지역",
+      "jinju": true,
+      "regions": [
+        "진주시"
+      ]
+    },
+    {
       "id": "dad8a76d92bef7d6cab9",
       "source": "KBS창원",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGTkdEaE8tSkxXUUxaYWtWVjJiWFZJcXU4UDdLWUdiWUJvRURzREdIUUpNMFVIN1ZoaEJ0Y0NJZXFCWVZpcWhoRENuQ3kwWmJwVUFKSG1DUzlvdUNSeVJ3dHBRT0NXdmFGZWUw?oc=5",
@@ -312,6 +324,26 @@
       "title": "김태한 경남은행장 연임 확정 경제",
       "published": "2026-12-31T17:45:30+09:00",
       "category": "경제",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "a7c6ff5bc57a0e1a5569",
+      "source": "KNN",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9KWFdvM0swemhsRmdPNGo4NHJvbzV6WGdBNU5wVjIxYnBBS0NvZzBXR3BIZ19hdm1oVHdWZFdKX1hIU1ZSSVRIaVpxbzc4TFBPd3ExeQ?oc=5",
+      "title": "내년 경남 부동산, 공급 부족*미분양 '이중고' - news.knn.co.kr",
+      "published": "2026-12-31T17:37:00+09:00",
+      "category": "경제",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "0261fcf2d9f499fc6167",
+      "source": "KNN",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE85dzN2OFV5eHU5MnNQZE5KbVNPSG9xODU5ZGpmRmJCWEFzTDdZbXNhWTVGTm8xZF9TdDVTLWcyUGUwMlpIalNURVBhMjR1ckNjamVYcA?oc=5",
+      "title": "경남 양돈농장 542곳 동시 소독 - news.knn.co.kr",
+      "published": "2026-12-31T17:37:00+09:00",
+      "category": "미분류",
       "jinju": false,
       "regions": []
     },
@@ -2720,6 +2752,18 @@
       "jinju": false,
       "regions": [
         "사천시"
+      ]
+    },
+    {
+      "id": "48703dcb352d7ec4032c",
+      "source": "경남매일",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2eUtNOERGY1l1bnpBMmtGdFB2T2lrZ1RNQjJMZXFRM2k4LTZwVW5kb1NwSndrOHdIbEVnam5OUG83TEMwSXA3Z2s4SVc1RWg3czZVMzBIV0tGM0pFU1BxYUdWbUtoYnpHckE?oc=5",
+      "title": "시민 중심으로 행정 바꾸고 창원 도약 기반 다졌다",
+      "published": "2026-12-30T22:56:59+09:00",
+      "category": "정치",
+      "jinju": false,
+      "regions": [
+        "창원시"
       ]
     },
     {
