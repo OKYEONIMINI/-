@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T05:29:09+09:00",
+  "updatedAt": "2027-01-02T07:27:57+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
     "2027-01-01",
@@ -75,9 +75,9 @@
       "name": "투데이서경",
       "url": "https://www.todayscs.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 240건 병합 (중복 제거 후 84건)",
-      "checked": "2027-01-02T05:29:09+09:00",
-      "lastSuccess": "2027-01-02T05:29:09+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 243건 병합 (중복 제거 후 84건)",
+      "checked": "2027-01-02T07:27:57+09:00",
+      "lastSuccess": "2027-01-02T07:27:57+09:00",
       "completeDate": null
     },
     {
@@ -85,35 +85,35 @@
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 387건 병합 (중복 제거 후 216건)",
-      "checked": "2027-01-02T05:29:09+09:00",
-      "lastSuccess": "2027-01-02T05:29:09+09:00",
+      "checked": "2027-01-02T07:27:57+09:00",
+      "lastSuccess": "2027-01-02T07:27:57+09:00",
       "completeDate": null
     },
     {
       "name": "경남신문",
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 254건)",
-      "checked": "2027-01-02T05:29:09+09:00",
-      "lastSuccess": "2027-01-02T05:29:09+09:00",
+      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 251건)",
+      "checked": "2027-01-02T07:27:57+09:00",
+      "lastSuccess": "2027-01-02T07:27:57+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민신문",
       "url": "http://www.gndomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 248건)",
-      "checked": "2027-01-02T05:29:09+09:00",
-      "lastSuccess": "2027-01-02T05:29:09+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 240건)",
+      "checked": "2027-01-02T07:27:57+09:00",
+      "lastSuccess": "2027-01-02T07:27:57+09:00",
       "completeDate": null
     },
     {
       "name": "뉴스경남",
       "url": "https://www.newsgn.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 389건 병합 (중복 제거 후 201건)",
-      "checked": "2027-01-02T05:29:09+09:00",
-      "lastSuccess": "2027-01-02T05:29:09+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 384건 병합 (중복 제거 후 196건)",
+      "checked": "2027-01-02T07:27:57+09:00",
+      "lastSuccess": "2027-01-02T07:27:57+09:00",
       "completeDate": null
     },
     {
@@ -121,26 +121,26 @@
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 269건 병합 (중복 제거 후 72건)",
-      "checked": "2027-01-02T05:29:09+09:00",
-      "lastSuccess": "2027-01-02T05:29:09+09:00",
+      "checked": "2027-01-02T07:27:57+09:00",
+      "lastSuccess": "2027-01-02T07:27:57+09:00",
       "completeDate": null
     },
     {
       "name": "경남매일",
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 195건)",
-      "checked": "2027-01-02T05:29:09+09:00",
-      "lastSuccess": "2027-01-02T05:29:09+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 193건)",
+      "checked": "2027-01-02T07:27:57+09:00",
+      "lastSuccess": "2027-01-02T07:27:57+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민일보",
       "url": "https://www.idomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 264건 병합 (중복 제거 후 227건)",
-      "checked": "2027-01-02T05:29:09+09:00",
-      "lastSuccess": "2027-01-02T05:29:09+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 364건 병합 (중복 제거 후 250건)",
+      "checked": "2027-01-02T07:27:57+09:00",
+      "lastSuccess": "2027-01-02T07:27:57+09:00",
       "completeDate": null
     },
     {
@@ -148,8 +148,8 @@
       "url": "https://www.iscs.co.kr/",
       "status": "partial",
       "detail": "원문 15건 + 구글뉴스 보강 35건 병합 (중복 제거 후 28건)",
-      "checked": "2027-01-02T05:29:09+09:00",
-      "lastSuccess": "2027-01-02T05:29:09+09:00",
+      "checked": "2027-01-02T07:27:57+09:00",
+      "lastSuccess": "2027-01-02T07:27:57+09:00",
       "completeDate": null
     },
     {
@@ -157,35 +157,35 @@
       "url": "https://mbcgn.kr/",
       "status": "partial",
       "detail": "구글뉴스 보강 142건 병합 (중복 제거 후 15건)",
-      "checked": "2027-01-02T05:29:09+09:00",
-      "lastSuccess": "2027-01-02T05:29:09+09:00",
+      "checked": "2027-01-02T07:27:57+09:00",
+      "lastSuccess": "2027-01-02T07:27:57+09:00",
       "completeDate": null
     },
     {
       "name": "KBS창원",
       "url": "https://news.kbs.co.kr/",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 288건)",
-      "checked": "2027-01-02T05:29:09+09:00",
-      "lastSuccess": "2027-01-02T05:29:09+09:00",
+      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 289건)",
+      "checked": "2027-01-02T07:27:57+09:00",
+      "lastSuccess": "2027-01-02T07:27:57+09:00",
       "completeDate": null
     },
     {
       "name": "KNN",
       "url": "https://news.knn.co.kr/",
       "status": "partial",
-      "detail": "원문 22건 + 구글뉴스 보강 277건 병합 (중복 제거 후 151건)",
-      "checked": "2027-01-02T05:29:09+09:00",
-      "lastSuccess": "2027-01-02T05:29:09+09:00",
+      "detail": "원문 22건 + 구글뉴스 보강 279건 병합 (중복 제거 후 151건)",
+      "checked": "2027-01-02T07:27:57+09:00",
+      "lastSuccess": "2027-01-02T07:27:57+09:00",
       "completeDate": null
     },
     {
       "name": "LG헬로비전 경남",
       "url": "https://news.lghellovision.net/",
       "status": "partial",
-      "detail": "원문 31건 + 구글뉴스 보강 309건 병합 (중복 제거 후 153건)",
-      "checked": "2027-01-02T05:29:09+09:00",
-      "lastSuccess": "2027-01-02T05:29:09+09:00",
+      "detail": "원문 31건 + 구글뉴스 보강 309건 병합 (중복 제거 후 157건)",
+      "checked": "2027-01-02T07:27:57+09:00",
+      "lastSuccess": "2027-01-02T07:27:57+09:00",
       "completeDate": null
     }
   ],
@@ -22467,6 +22467,16 @@
       "regions": [
         "합천군"
       ]
+    },
+    {
+      "id": "846d10dc0831999d2089",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12Rk9JeW55aUFnSFFUNjhFYXFHNWd1X2RidTVYSVBZcGRfRkVTU2NWcndwdl8xbXpIZE16d3o4MDdEMTZEVWh1VWZOTmRtWjhXd2NFaXYzdk9nMUZKTzQtWldieGtXWE9DemM4?oc=5",
+      "title": "의령장애인부모연대, 특수학교 등에 후원 인형 전달",
+      "published": "2026-12-28T16:56:17+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": []
     },
     {
       "id": "320833838d3040c02fcc",
