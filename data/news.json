@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-03T03:30:02+09:00",
+  "updatedAt": "2027-01-03T05:22:58+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
     "2027-01-03",
@@ -78,44 +78,44 @@
       "url": "https://www.todayscs.com/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 258건 병합 (중복 제거 후 86건)",
-      "checked": "2027-01-03T03:30:02+09:00",
-      "lastSuccess": "2027-01-03T03:30:02+09:00",
+      "checked": "2027-01-03T05:22:58+09:00",
+      "lastSuccess": "2027-01-03T05:22:58+09:00",
       "completeDate": null
     },
     {
       "name": "경남일보",
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 371건 병합 (중복 제거 후 209건)",
-      "checked": "2027-01-03T03:30:02+09:00",
-      "lastSuccess": "2027-01-03T03:30:02+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 371건 병합 (중복 제거 후 206건)",
+      "checked": "2027-01-03T05:22:58+09:00",
+      "lastSuccess": "2027-01-03T05:22:58+09:00",
       "completeDate": null
     },
     {
       "name": "경남신문",
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 238건)",
-      "checked": "2027-01-03T03:30:02+09:00",
-      "lastSuccess": "2027-01-03T03:30:02+09:00",
+      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 240건)",
+      "checked": "2027-01-03T05:22:58+09:00",
+      "lastSuccess": "2027-01-03T05:22:58+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민신문",
       "url": "http://www.gndomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 228건)",
-      "checked": "2027-01-03T03:30:02+09:00",
-      "lastSuccess": "2027-01-03T03:30:02+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 222건)",
+      "checked": "2027-01-03T05:22:58+09:00",
+      "lastSuccess": "2027-01-03T05:22:58+09:00",
       "completeDate": null
     },
     {
       "name": "뉴스경남",
       "url": "https://www.newsgn.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 355건 병합 (중복 제거 후 182건)",
-      "checked": "2027-01-03T03:30:02+09:00",
-      "lastSuccess": "2027-01-03T03:30:02+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 359건 병합 (중복 제거 후 176건)",
+      "checked": "2027-01-03T05:22:58+09:00",
+      "lastSuccess": "2027-01-03T05:22:58+09:00",
       "completeDate": null
     },
     {
@@ -123,26 +123,26 @@
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 237건 병합 (중복 제거 후 70건)",
-      "checked": "2027-01-03T03:30:02+09:00",
-      "lastSuccess": "2027-01-03T03:30:02+09:00",
+      "checked": "2027-01-03T05:22:58+09:00",
+      "lastSuccess": "2027-01-03T05:22:58+09:00",
       "completeDate": null
     },
     {
       "name": "경남매일",
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 393건 병합 (중복 제거 후 173건)",
-      "checked": "2027-01-03T03:30:02+09:00",
-      "lastSuccess": "2027-01-03T03:30:02+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 393건 병합 (중복 제거 후 172건)",
+      "checked": "2027-01-03T05:22:58+09:00",
+      "lastSuccess": "2027-01-03T05:22:58+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민일보",
       "url": "https://www.idomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 361건 병합 (중복 제거 후 240건)",
-      "checked": "2027-01-03T03:30:02+09:00",
-      "lastSuccess": "2027-01-03T03:30:02+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 361건 병합 (중복 제거 후 237건)",
+      "checked": "2027-01-03T05:22:58+09:00",
+      "lastSuccess": "2027-01-03T05:22:58+09:00",
       "completeDate": null
     },
     {
@@ -150,8 +150,8 @@
       "url": "https://www.iscs.co.kr/",
       "status": "partial",
       "detail": "원문 15건 + 구글뉴스 보강 29건 병합 (중복 제거 후 26건)",
-      "checked": "2027-01-03T03:30:02+09:00",
-      "lastSuccess": "2027-01-03T03:30:02+09:00",
+      "checked": "2027-01-03T05:22:58+09:00",
+      "lastSuccess": "2027-01-03T05:22:58+09:00",
       "completeDate": null
     },
     {
@@ -159,35 +159,35 @@
       "url": "https://mbcgn.kr/",
       "status": "partial",
       "detail": "구글뉴스 보강 144건 병합 (중복 제거 후 15건)",
-      "checked": "2027-01-03T03:30:02+09:00",
-      "lastSuccess": "2027-01-03T03:30:02+09:00",
+      "checked": "2027-01-03T05:22:58+09:00",
+      "lastSuccess": "2027-01-03T05:22:58+09:00",
       "completeDate": null
     },
     {
       "name": "KBS창원",
       "url": "https://news.kbs.co.kr/",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 294건)",
-      "checked": "2027-01-03T03:30:02+09:00",
-      "lastSuccess": "2027-01-03T03:30:02+09:00",
+      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 293건)",
+      "checked": "2027-01-03T05:22:58+09:00",
+      "lastSuccess": "2027-01-03T05:22:58+09:00",
       "completeDate": null
     },
     {
       "name": "KNN",
       "url": "https://news.knn.co.kr/",
       "status": "partial",
-      "detail": "원문 21건 + 구글뉴스 보강 268건 병합 (중복 제거 후 136건)",
-      "checked": "2027-01-03T03:30:02+09:00",
-      "lastSuccess": "2027-01-03T03:30:02+09:00",
+      "detail": "원문 21건 + 구글뉴스 보강 265건 병합 (중복 제거 후 136건)",
+      "checked": "2027-01-03T05:22:58+09:00",
+      "lastSuccess": "2027-01-03T05:22:58+09:00",
       "completeDate": null
     },
     {
       "name": "LG헬로비전 경남",
       "url": "https://news.lghellovision.net/",
       "status": "partial",
-      "detail": "원문 31건 + 구글뉴스 보강 303건 병합 (중복 제거 후 152건)",
-      "checked": "2027-01-03T03:30:02+09:00",
-      "lastSuccess": "2027-01-03T03:30:02+09:00",
+      "detail": "원문 31건 + 구글뉴스 보강 300건 병합 (중복 제거 후 148건)",
+      "checked": "2027-01-03T05:22:58+09:00",
+      "lastSuccess": "2027-01-03T05:22:58+09:00",
       "completeDate": null
     }
   ],
@@ -14037,6 +14037,16 @@
       "title": "“외국인 투자 역대 최대…세계가 인정한 경제자유구역으로 도약”",
       "published": "2026-12-29T17:58:47+09:00",
       "category": "경제",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "25defd4e420fad7a5c78",
+      "source": "경남도민신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCR1kxWjl5em84b2FRcTRSTzJmbHBqSzlmN284M0J6dkRWYUJEMGRqUzFPbEcyQkF2dmQyYl9DS1NUeUMtWUFCT2hVZnNUT29tbW9vamxpNExOeFlwUlBvbzhLVlZxVXR4?oc=5",
+      "title": "경남기록원 “130년 경남 이주공동체의 역사를 담다”",
+      "published": "2026-12-29T17:58:46+09:00",
+      "category": "미분류",
       "jinju": false,
       "regions": []
     },
