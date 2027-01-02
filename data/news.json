@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T09:36:51+09:00",
+  "updatedAt": "2027-01-02T11:38:32+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
     "2027-01-01",
@@ -76,44 +76,44 @@
       "url": "https://www.todayscs.com/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 243건 병합 (중복 제거 후 84건)",
-      "checked": "2027-01-02T09:36:51+09:00",
-      "lastSuccess": "2027-01-02T09:36:51+09:00",
+      "checked": "2027-01-02T11:38:32+09:00",
+      "lastSuccess": "2027-01-02T11:38:32+09:00",
       "completeDate": null
     },
     {
       "name": "경남일보",
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 386건 병합 (중복 제거 후 215건)",
-      "checked": "2027-01-02T09:36:51+09:00",
-      "lastSuccess": "2027-01-02T09:36:51+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 382건 병합 (중복 제거 후 212건)",
+      "checked": "2027-01-02T11:38:32+09:00",
+      "lastSuccess": "2027-01-02T11:38:32+09:00",
       "completeDate": null
     },
     {
       "name": "경남신문",
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 246건)",
-      "checked": "2027-01-02T09:36:51+09:00",
-      "lastSuccess": "2027-01-02T09:36:51+09:00",
+      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 243건)",
+      "checked": "2027-01-02T11:38:32+09:00",
+      "lastSuccess": "2027-01-02T11:38:32+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민신문",
       "url": "http://www.gndomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 240건)",
-      "checked": "2027-01-02T09:36:51+09:00",
-      "lastSuccess": "2027-01-02T09:36:51+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 243건)",
+      "checked": "2027-01-02T11:38:32+09:00",
+      "lastSuccess": "2027-01-02T11:38:32+09:00",
       "completeDate": null
     },
     {
       "name": "뉴스경남",
       "url": "https://www.newsgn.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 382건 병합 (중복 제거 후 197건)",
-      "checked": "2027-01-02T09:36:51+09:00",
-      "lastSuccess": "2027-01-02T09:36:51+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 381건 병합 (중복 제거 후 196건)",
+      "checked": "2027-01-02T11:38:32+09:00",
+      "lastSuccess": "2027-01-02T11:38:32+09:00",
       "completeDate": null
     },
     {
@@ -121,26 +121,26 @@
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
       "detail": "원문 50건 + 구글뉴스 보강 265건 병합 (중복 제거 후 72건)",
-      "checked": "2027-01-02T09:36:51+09:00",
-      "lastSuccess": "2027-01-02T09:36:51+09:00",
+      "checked": "2027-01-02T11:38:32+09:00",
+      "lastSuccess": "2027-01-02T11:38:32+09:00",
       "completeDate": null
     },
     {
       "name": "경남매일",
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 191건)",
-      "checked": "2027-01-02T09:36:51+09:00",
-      "lastSuccess": "2027-01-02T09:36:51+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 186건)",
+      "checked": "2027-01-02T11:38:32+09:00",
+      "lastSuccess": "2027-01-02T11:38:32+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민일보",
       "url": "https://www.idomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 365건 병합 (중복 제거 후 248건)",
-      "checked": "2027-01-02T09:36:51+09:00",
-      "lastSuccess": "2027-01-02T09:36:51+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 365건 병합 (중복 제거 후 247건)",
+      "checked": "2027-01-02T11:38:32+09:00",
+      "lastSuccess": "2027-01-02T11:38:32+09:00",
       "completeDate": null
     },
     {
@@ -148,8 +148,8 @@
       "url": "https://www.iscs.co.kr/",
       "status": "partial",
       "detail": "원문 15건 + 구글뉴스 보강 35건 병합 (중복 제거 후 28건)",
-      "checked": "2027-01-02T09:36:51+09:00",
-      "lastSuccess": "2027-01-02T09:36:51+09:00",
+      "checked": "2027-01-02T11:38:32+09:00",
+      "lastSuccess": "2027-01-02T11:38:32+09:00",
       "completeDate": null
     },
     {
@@ -157,26 +157,26 @@
       "url": "https://mbcgn.kr/",
       "status": "partial",
       "detail": "구글뉴스 보강 145건 병합 (중복 제거 후 15건)",
-      "checked": "2027-01-02T09:36:51+09:00",
-      "lastSuccess": "2027-01-02T09:36:51+09:00",
+      "checked": "2027-01-02T11:38:32+09:00",
+      "lastSuccess": "2027-01-02T11:38:32+09:00",
       "completeDate": null
     },
     {
       "name": "KBS창원",
       "url": "https://news.kbs.co.kr/",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 289건)",
-      "checked": "2027-01-02T09:36:51+09:00",
-      "lastSuccess": "2027-01-02T09:36:51+09:00",
+      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 296건)",
+      "checked": "2027-01-02T11:38:32+09:00",
+      "lastSuccess": "2027-01-02T11:38:32+09:00",
       "completeDate": null
     },
     {
       "name": "KNN",
       "url": "https://news.knn.co.kr/",
       "status": "partial",
-      "detail": "원문 22건 + 구글뉴스 보강 281건 병합 (중복 제거 후 151건)",
-      "checked": "2027-01-02T09:36:51+09:00",
-      "lastSuccess": "2027-01-02T09:36:51+09:00",
+      "detail": "원문 22건 + 구글뉴스 보강 287건 병합 (중복 제거 후 151건)",
+      "checked": "2027-01-02T11:38:32+09:00",
+      "lastSuccess": "2027-01-02T11:38:32+09:00",
       "completeDate": null
     },
     {
@@ -184,8 +184,8 @@
       "url": "https://news.lghellovision.net/",
       "status": "partial",
       "detail": "원문 31건 + 구글뉴스 보강 309건 병합 (중복 제거 후 155건)",
-      "checked": "2027-01-02T09:36:51+09:00",
-      "lastSuccess": "2027-01-02T09:36:51+09:00",
+      "checked": "2027-01-02T11:38:32+09:00",
+      "lastSuccess": "2027-01-02T11:38:32+09:00",
       "completeDate": null
     }
   ],
@@ -23042,6 +23042,18 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZWmJKTUVaN0h0TVlnckJZcW9IcThTZ3VOS0pNaTk4TmQ5eW1wOW8xdG5kYnVNMlU5Skc2YkZZQkUwTmN4Um8tMWtPYnFLS2JQRG9xUENic0czV3liVnlhanUxbXRQUTQ5?oc=5",
       "title": "새마을지도자창녕군부녀회, 창녕군에 이웃돕기 성금 200만원 기탁",
       "published": "2026-12-28T16:16:40+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "창녕군"
+      ]
+    },
+    {
+      "id": "78d025452c1cc0b74df1",
+      "source": "경남도민신문",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yN0kxMGs3WUwtWW1ZclZPN2hJOUUxRWg2eE0zUzdBMzk0enlDb0l0Vjh4dGRLdmhoWnRHT0lBd2JSSjlPUDluTFkwaGxCbExXd3JWeGdQYzJxYzliY2ZUWkJhWGVlVHlr?oc=5",
+      "title": "창녕군새마을회 2027년 새마을운동 재도약 다짐",
+      "published": "2026-12-28T16:16:37+09:00",
       "category": "지역",
       "jinju": false,
       "regions": [
