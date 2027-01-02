@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T19:26:02+09:00",
+  "updatedAt": "2027-01-02T21:32:23+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
     "2027-01-02",
@@ -76,72 +76,72 @@
       "name": "투데이서경",
       "url": "https://www.todayscs.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 168건 병합 (중복 제거 후 86건)",
-      "checked": "2027-01-02T19:26:02+09:00",
-      "lastSuccess": "2027-01-02T19:26:02+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 255건 병합 (중복 제거 후 86건)",
+      "checked": "2027-01-02T21:32:23+09:00",
+      "lastSuccess": "2027-01-02T21:32:23+09:00",
       "completeDate": null
     },
     {
       "name": "경남일보",
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 300건 병합 (중복 제거 후 195건)",
-      "checked": "2027-01-02T19:26:02+09:00",
-      "lastSuccess": "2027-01-02T19:26:02+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 375건 병합 (중복 제거 후 212건)",
+      "checked": "2027-01-02T21:32:23+09:00",
+      "lastSuccess": "2027-01-02T21:32:23+09:00",
       "completeDate": null
     },
     {
       "name": "경남신문",
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 236건)",
-      "checked": "2027-01-02T19:26:02+09:00",
-      "lastSuccess": "2027-01-02T19:26:02+09:00",
+      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 239건)",
+      "checked": "2027-01-02T21:32:23+09:00",
+      "lastSuccess": "2027-01-02T21:32:23+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민신문",
       "url": "http://www.gndomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 238건)",
-      "checked": "2027-01-02T19:26:02+09:00",
-      "lastSuccess": "2027-01-02T19:26:02+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 237건)",
+      "checked": "2027-01-02T21:32:23+09:00",
+      "lastSuccess": "2027-01-02T21:32:23+09:00",
       "completeDate": null
     },
     {
       "name": "뉴스경남",
       "url": "https://www.newsgn.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 365건 병합 (중복 제거 후 190건)",
-      "checked": "2027-01-02T19:26:02+09:00",
-      "lastSuccess": "2027-01-02T19:26:02+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 363건 병합 (중복 제거 후 187건)",
+      "checked": "2027-01-02T21:32:23+09:00",
+      "lastSuccess": "2027-01-02T21:32:23+09:00",
       "completeDate": null
     },
     {
       "name": "경남미디어",
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 253건 병합 (중복 제거 후 70건)",
-      "checked": "2027-01-02T19:26:02+09:00",
-      "lastSuccess": "2027-01-02T19:26:02+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 245건 병합 (중복 제거 후 70건)",
+      "checked": "2027-01-02T21:32:23+09:00",
+      "lastSuccess": "2027-01-02T21:32:23+09:00",
       "completeDate": null
     },
     {
       "name": "경남매일",
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 399건 병합 (중복 제거 후 179건)",
-      "checked": "2027-01-02T19:26:02+09:00",
-      "lastSuccess": "2027-01-02T19:26:02+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 178건)",
+      "checked": "2027-01-02T21:32:23+09:00",
+      "lastSuccess": "2027-01-02T21:32:23+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민일보",
       "url": "https://www.idomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 363건 병합 (중복 제거 후 243건)",
-      "checked": "2027-01-02T19:26:02+09:00",
-      "lastSuccess": "2027-01-02T19:26:02+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 363건 병합 (중복 제거 후 244건)",
+      "checked": "2027-01-02T21:32:23+09:00",
+      "lastSuccess": "2027-01-02T21:32:23+09:00",
       "completeDate": null
     },
     {
@@ -149,48 +149,88 @@
       "url": "https://www.iscs.co.kr/",
       "status": "partial",
       "detail": "원문 15건 + 구글뉴스 보강 29건 병합 (중복 제거 후 26건)",
-      "checked": "2027-01-02T19:26:02+09:00",
-      "lastSuccess": "2027-01-02T19:26:02+09:00",
+      "checked": "2027-01-02T21:32:23+09:00",
+      "lastSuccess": "2027-01-02T21:32:23+09:00",
       "completeDate": null
     },
     {
       "name": "MBC경남",
       "url": "https://mbcgn.kr/",
       "status": "partial",
-      "detail": "구글뉴스 보강 146건 병합 (중복 제거 후 15건)",
-      "checked": "2027-01-02T19:26:02+09:00",
-      "lastSuccess": "2027-01-02T19:26:02+09:00",
+      "detail": "구글뉴스 보강 147건 병합 (중복 제거 후 15건)",
+      "checked": "2027-01-02T21:32:23+09:00",
+      "lastSuccess": "2027-01-02T21:32:23+09:00",
       "completeDate": null
     },
     {
       "name": "KBS창원",
       "url": "https://news.kbs.co.kr/",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 296건)",
-      "checked": "2027-01-02T19:26:02+09:00",
-      "lastSuccess": "2027-01-02T19:26:02+09:00",
+      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 298건)",
+      "checked": "2027-01-02T21:32:23+09:00",
+      "lastSuccess": "2027-01-02T21:32:23+09:00",
       "completeDate": null
     },
     {
       "name": "KNN",
       "url": "https://news.knn.co.kr/",
       "status": "partial",
-      "detail": "원문 22건 + 구글뉴스 보강 276건 병합 (중복 제거 후 140건)",
-      "checked": "2027-01-02T19:26:02+09:00",
-      "lastSuccess": "2027-01-02T19:26:02+09:00",
+      "detail": "원문 21건 + 구글뉴스 보강 273건 병합 (중복 제거 후 138건)",
+      "checked": "2027-01-02T21:32:23+09:00",
+      "lastSuccess": "2027-01-02T21:32:23+09:00",
       "completeDate": null
     },
     {
       "name": "LG헬로비전 경남",
       "url": "https://news.lghellovision.net/",
       "status": "partial",
-      "detail": "원문 31건 + 구글뉴스 보강 308건 병합 (중복 제거 후 160건)",
-      "checked": "2027-01-02T19:26:02+09:00",
-      "lastSuccess": "2027-01-02T19:26:02+09:00",
+      "detail": "원문 31건 + 구글뉴스 보강 308건 병합 (중복 제거 후 161건)",
+      "checked": "2027-01-02T21:32:23+09:00",
+      "lastSuccess": "2027-01-02T21:32:23+09:00",
       "completeDate": null
     }
   ],
   "articles": [
+    {
+      "id": "45c68efdacd8766bc047",
+      "source": "KNN",
+      "url": "https://news.knn.co.kr/news/article/196587",
+      "title": "새해 경남 전역에 생리대 무료 지급기 설치 사회",
+      "published": "2027-01-02T21:33:00+09:00",
+      "category": "사회",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "aeb0e62d09cef2077c30",
+      "source": "KNN",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OZXJHOC1UZEpNUnZUUXY3X0oydTVISDh0ZjBYYk9pVzVwUEY5OHhQb1p0M1hfbEs3TXpMdEZCdnlyRC1fZjFRT3dGWHo4TlQ0MXNoOA?oc=5",
+      "title": "소프라노 조수미 단독 대담 내일 방송 - 부산경남대표방송 KNN 뉴스",
+      "published": "2027-01-02T18:23:00+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "ae35de375f328af8e6a7",
+      "source": "KNN",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9BSVR2LVVBMVNKMlh1QUNXV01lcHlIZ0thZHV4QVBtVzl1c0Jsa0JxaVNZZXNMM2ZlbW1KVE9ZVnVnTDVrVUducWdTSmxTSllDT19JeA?oc=5",
+      "title": "국회 문턱 못 넘은 PK 현안 법안들, 새해에는? - 부산경남대표방송 KNN 뉴스",
+      "published": "2027-01-02T18:23:00+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
+    {
+      "id": "2399c210b0251785d2aa",
+      "source": "KNN",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QeUNjcWJJYlR1bTliTWhzTjNDdV8yQkVqLTd4VEx6QUJlV1IxTWVBTVZtVEJSemZXajFiOWhpWXJkaGRKNWZPSzNYNlNYZ3hRazl3Rg?oc=5",
+      "title": "부산공동어시장 새해 첫 경매...'풍어 기원' - 부산경남대표방송 KNN 뉴스",
+      "published": "2027-01-02T18:23:00+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
     {
       "id": "29a1d837deadea22369e",
       "source": "경남일보",
@@ -14258,6 +14298,16 @@
       "regions": [
         "거창군"
       ]
+    },
+    {
+      "id": "dbb48f376dba66e2a64d",
+      "source": "경남신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tODU5Qk96Z3JscWhJUkhvVHU0Rk94VGh4eldPTmZnbDI2eTFNOGlLQU1icFlUUWtaYnFzZWdvQzUwOU1aYnM3YmhpYWFrUjZLaGp4Z0R1MWEtdw?oc=5",
+      "title": "사랑을 나누는 사람들, 희망나눔성금 500만원",
+      "published": "2026-12-29T17:37:18+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": []
     },
     {
       "id": "68755b16dbe65e04a60f",
