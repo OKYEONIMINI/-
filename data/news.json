@@ -1,7 +1,8 @@
 {
-  "updatedAt": "2027-01-02T23:26:54+09:00",
+  "updatedAt": "2027-01-03T01:27:00+09:00",
   "refreshIntervalMinutes": 120,
   "dates": [
+    "2027-01-03",
     "2027-01-02",
     "2027-01-01",
     "2026-12-31",
@@ -76,18 +77,18 @@
       "name": "투데이서경",
       "url": "https://www.todayscs.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 255건 병합 (중복 제거 후 86건)",
-      "checked": "2027-01-02T23:26:54+09:00",
-      "lastSuccess": "2027-01-02T23:26:54+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 258건 병합 (중복 제거 후 86건)",
+      "checked": "2027-01-03T01:27:00+09:00",
+      "lastSuccess": "2027-01-03T01:27:00+09:00",
       "completeDate": null
     },
     {
       "name": "경남일보",
       "url": "https://www.gnnews.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 373건 병합 (중복 제거 후 209건)",
-      "checked": "2027-01-02T23:26:54+09:00",
-      "lastSuccess": "2027-01-02T23:26:54+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 271건 병합 (중복 제거 후 184건)",
+      "checked": "2027-01-03T01:27:00+09:00",
+      "lastSuccess": "2027-01-03T01:27:00+09:00",
       "completeDate": null
     },
     {
@@ -95,53 +96,53 @@
       "url": "https://www.knnews.co.kr/autoi/index.php",
       "status": "partial",
       "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 239건)",
-      "checked": "2027-01-02T23:26:54+09:00",
-      "lastSuccess": "2027-01-02T23:26:54+09:00",
+      "checked": "2027-01-03T01:27:00+09:00",
+      "lastSuccess": "2027-01-03T01:27:00+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민신문",
       "url": "http://www.gndomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 234건)",
-      "checked": "2027-01-02T23:26:54+09:00",
-      "lastSuccess": "2027-01-02T23:26:54+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 400건 병합 (중복 제거 후 229건)",
+      "checked": "2027-01-03T01:27:00+09:00",
+      "lastSuccess": "2027-01-03T01:27:00+09:00",
       "completeDate": null
     },
     {
       "name": "뉴스경남",
       "url": "https://www.newsgn.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 364건 병합 (중복 제거 후 186건)",
-      "checked": "2027-01-02T23:26:54+09:00",
-      "lastSuccess": "2027-01-02T23:26:54+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 362건 병합 (중복 제거 후 185건)",
+      "checked": "2027-01-03T01:27:00+09:00",
+      "lastSuccess": "2027-01-03T01:27:00+09:00",
       "completeDate": null
     },
     {
       "name": "경남미디어",
       "url": "https://www.mediagn.co.kr/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 245건 병합 (중복 제거 후 70건)",
-      "checked": "2027-01-02T23:26:54+09:00",
-      "lastSuccess": "2027-01-02T23:26:54+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 237건 병합 (중복 제거 후 70건)",
+      "checked": "2027-01-03T01:27:00+09:00",
+      "lastSuccess": "2027-01-03T01:27:00+09:00",
       "completeDate": null
     },
     {
       "name": "경남매일",
       "url": "https://www.gnmaeil.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 296건 병합 (중복 제거 후 170건)",
-      "checked": "2027-01-02T23:26:54+09:00",
-      "lastSuccess": "2027-01-02T23:26:54+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 392건 병합 (중복 제거 후 171건)",
+      "checked": "2027-01-03T01:27:00+09:00",
+      "lastSuccess": "2027-01-03T01:27:00+09:00",
       "completeDate": null
     },
     {
       "name": "경남도민일보",
       "url": "https://www.idomin.com/",
       "status": "partial",
-      "detail": "원문 50건 + 구글뉴스 보강 363건 병합 (중복 제거 후 239건)",
-      "checked": "2027-01-02T23:26:54+09:00",
-      "lastSuccess": "2027-01-02T23:26:54+09:00",
+      "detail": "원문 50건 + 구글뉴스 보강 362건 병합 (중복 제거 후 235건)",
+      "checked": "2027-01-03T01:27:00+09:00",
+      "lastSuccess": "2027-01-03T01:27:00+09:00",
       "completeDate": null
     },
     {
@@ -149,8 +150,8 @@
       "url": "https://www.iscs.co.kr/",
       "status": "partial",
       "detail": "원문 15건 + 구글뉴스 보강 29건 병합 (중복 제거 후 26건)",
-      "checked": "2027-01-02T23:26:54+09:00",
-      "lastSuccess": "2027-01-02T23:26:54+09:00",
+      "checked": "2027-01-03T01:27:00+09:00",
+      "lastSuccess": "2027-01-03T01:27:00+09:00",
       "completeDate": null
     },
     {
@@ -158,39 +159,65 @@
       "url": "https://mbcgn.kr/",
       "status": "partial",
       "detail": "구글뉴스 보강 145건 병합 (중복 제거 후 15건)",
-      "checked": "2027-01-02T23:26:54+09:00",
-      "lastSuccess": "2027-01-02T23:26:54+09:00",
+      "checked": "2027-01-03T01:27:00+09:00",
+      "lastSuccess": "2027-01-03T01:27:00+09:00",
       "completeDate": null
     },
     {
       "name": "KBS창원",
       "url": "https://news.kbs.co.kr/",
       "status": "partial",
-      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 296건)",
-      "checked": "2027-01-02T23:26:54+09:00",
-      "lastSuccess": "2027-01-02T23:26:54+09:00",
+      "detail": "구글뉴스 보강 400건 병합 (중복 제거 후 294건)",
+      "checked": "2027-01-03T01:27:00+09:00",
+      "lastSuccess": "2027-01-03T01:27:00+09:00",
       "completeDate": null
     },
     {
       "name": "KNN",
       "url": "https://news.knn.co.kr/",
       "status": "partial",
-      "detail": "원문 21건 + 구글뉴스 보강 270건 병합 (중복 제거 후 138건)",
-      "checked": "2027-01-02T23:26:54+09:00",
-      "lastSuccess": "2027-01-02T23:26:54+09:00",
+      "detail": "원문 21건 + 구글뉴스 보강 270건 병합 (중복 제거 후 137건)",
+      "checked": "2027-01-03T01:27:00+09:00",
+      "lastSuccess": "2027-01-03T01:27:00+09:00",
       "completeDate": null
     },
     {
       "name": "LG헬로비전 경남",
       "url": "https://news.lghellovision.net/",
       "status": "partial",
-      "detail": "원문 31건 + 구글뉴스 보강 307건 병합 (중복 제거 후 156건)",
-      "checked": "2027-01-02T23:26:54+09:00",
-      "lastSuccess": "2027-01-02T23:26:54+09:00",
+      "detail": "원문 31건 + 구글뉴스 보강 304건 병합 (중복 제거 후 154건)",
+      "checked": "2027-01-03T01:27:00+09:00",
+      "lastSuccess": "2027-01-03T01:27:00+09:00",
       "completeDate": null
     }
   ],
   "articles": [
+    {
+      "id": "1c6b9357322e9dce3c50",
+      "source": "LG헬로비전 경남",
+      "url": "https://news.lghellovision.net/news/articleView.html?idxno=567561",
+      "title": "경남도, 새해 첫 '1월 경남픽' 5곳 선정…겨울 즐길거리 풍성 경남도가 새해 첫 '1월 경남픽' 5곳을 선정했습니다.진주 야외스케이트장은 다음 달 14일까지, 창원 로봇랜드의 '원더 윈터 축제'는 오는31일까지 운영됩니다.함안에서는 15일부터 사흘간 곶감축제가 열리고, 남해에서는 겨울철 별미인 새꼬막을 맛볼 수 있습니다.양산 황산공원 불빛정원은 3월 1일까지 불을 밝힙니다.경남도는 매달 지역의 특산물과 관광명소 등을 '월간 경남픽'으로 소개할 계획입니다.",
+      "published": "2027-01-03T01:27:36+09:00",
+      "category": "문화",
+      "jinju": true,
+      "regions": [
+        "진주시",
+        "창원시",
+        "양산시",
+        "함안군",
+        "남해군"
+      ]
+    },
+    {
+      "id": "c4c24e37da9bb6310c3c",
+      "source": "LG헬로비전 경남",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pakJFblhVZXJtdHctUnhFczRZdkJGaUhERkNBLVM4Q2tlY1F1Y3RHX0JPMEdPRHdzemdob3lzQllPOEwzY2ttLXh4alB0SXI3dDBpYjdlS1ZvNTF6dE9JWXhTT1ZkZ05JUTFXckgzX3Y1ZUXSAXZBVV95cUxOa1JLVEN6aXVlMzdpb3VzTjVmcnhqVEVkVVVQU25wMkV1anhOd3R5eXE4RXI4dG1KY1poN2ZsalBvWlBORmpHZTBvQXpyUzAtR1JwRS1UbXFHT2NsUEViTERRelVnbzNKZ3NDZXkwU09kVU8xT2lB?oc=5",
+      "title": "경남도, 새해 첫 '1월 경남픽' 5곳 선정…겨울 즐길거리 풍성 - LG헬로비전",
+      "published": "2027-01-03T00:31:21+09:00",
+      "category": "미분류",
+      "jinju": false,
+      "regions": []
+    },
     {
       "id": "2dfadb61c9a6e86ae9ee",
       "source": "경남신문",
@@ -32419,6 +32446,18 @@
       "jinju": false,
       "regions": [
         "산청군"
+      ]
+    },
+    {
+      "id": "f38f18f1466e8e2926fe",
+      "source": "뉴스경남",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3UVhxMi1IWU96aDhVc0sxdmdPMjlDcXVOdjBJSThWck1STlY1UTRScHZTVnkweGcwVWdKRjlLZVZJMlZ0R1RBcmo3Z1BINkhsLS1jN21nNWdIOGI1Z3FFUnBRSjM4UExN?oc=5",
+      "title": "의령군, 주민참여예산 전국 군 단위 1위 최우수기관 선정",
+      "published": "2026-12-27T10:23:00+09:00",
+      "category": "지역",
+      "jinju": false,
+      "regions": [
+        "의령군"
       ]
     },
     {
